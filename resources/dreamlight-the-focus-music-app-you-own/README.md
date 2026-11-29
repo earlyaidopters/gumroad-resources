@@ -1,6 +1,8 @@
 # Dreamlight, the Focus Music App You Own
 
-![cover](https://public-files.gumroad.com/i4hku2k92y9iq0ro28xzx9w6mwt1)
+[![watch on YouTube](https://i.ytimg.com/vi/ekzc-mCrtdQ/maxresdefault.jpg)](https://youtu.be/ekzc-mCrtdQ)
+
+**▶ Watch the video → https://youtu.be/ekzc-mCrtdQ**
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/dreamlight**
 

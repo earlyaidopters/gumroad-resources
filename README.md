@@ -5,7 +5,7 @@ Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in
 **207 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: November 28, 2026 at 03:14 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/46185087807) · 207/207 published resources accounted for; 374 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: November 28, 2026 at 10:02 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/46218312929) · 207/207 published resources accounted for; 374 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,7 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-| <a href="https://markkashef.gumroad.com/l/dreamlight"><img src="https://public-files.gumroad.com/i4hku2k92y9iq0ro28xzx9w6mwt1" width="200"></a> | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | - | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
+| <a href="https://youtu.be/ekzc-mCrtdQ"><img src="https://i.ytimg.com/vi/ekzc-mCrtdQ/maxresdefault.jpg" width="200"></a> | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 | <a href="https://youtu.be/3tBcdC3UmSo"><img src="https://i.ytimg.com/vi/3tBcdC3UmSo/maxresdefault.jpg" width="200"></a> | [Claude + Gemini Workflow Kit](resources/claude-gemini-workflow-kit/) | [▶ Watch](https://youtu.be/3tBcdC3UmSo) | [Gumroad](https://markkashef.gumroad.com/l/claude-gemini-workflow-kit) |
 | <a href="https://youtu.be/jfC6_biJ4Q8"><img src="https://i.ytimg.com/vi/jfC6_biJ4Q8/maxresdefault.jpg" width="200"></a> | [Uncensor Your Own AI with /unlock](resources/uncensor-your-own-ai-with-unlock/) | [▶ Watch](https://youtu.be/jfC6_biJ4Q8) | [Gumroad](https://markkashef.gumroad.com/l/unlock-skill) |
 | <a href="https://markkashef.gumroad.com/l/sf-ig-paperclip-company"><img src="https://public-files.gumroad.com/qxuf2zvofj980xf081gtc9uemg8p" width="200"></a> | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
@@ -194,7 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
-| [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | Your own focus music app, free Dreamlight is the focus music app from my video. | - | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
+| [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | Your own focus music app, free Dreamlight is the focus music app from my video. | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 | [Claude + Gemini Workflow Kit](resources/claude-gemini-workflow-kit/) | Claude + Gemini Workflow Kit If you already use Claude and Gemini, give each one a different part of the job. | [▶ Watch](https://youtu.be/3tBcdC3UmSo) | [Gumroad](https://markkashef.gumroad.com/l/claude-gemini-workflow-kit) |
 | [Uncensor Your Own AI with /unlock](resources/uncensor-your-own-ai-with-unlock/) | Uncensor your own AI, and keep the proof Some open AI models refuse perfectly harmless questions. | [▶ Watch](https://youtu.be/jfC6_biJ4Q8) | [Gumroad](https://markkashef.gumroad.com/l/unlock-skill) |
 | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | Set up one Paperclip agent and give it a first job you can review. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
