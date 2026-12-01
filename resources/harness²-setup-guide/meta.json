@@ -1,0 +1,34 @@
+{
+  "name": "Harness² Setup Guide",
+  "external_id": "ivcBwFhns56zhLsiey5zVg==",
+  "permalink": "sf-ig-google-harness2-setup",
+  "unique_permalink": "sf-ig-google-harness2-setup",
+  "custom_permalink": "sf-ig-google-harness2-setup",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Start with the Harness² local demo, then decide whether to run a model-backed experiment.\n\n- Linux prerequisites and the documented demo commands.\n\n- A copy-and-paste prompt for your coding assistant.\n\n- Model costs, isolation and result checks before adopting changes.\n\nMarkdown guide and plain-text prompt. Free download, with optional contributions. Based on the project’s documentation; installation and paid model runs have not been tested for this guide.",
+  "files": [
+    {
+      "file": "HARNESS2-SETUP.md",
+      "source_revision": "04302b22c04d30c6fb6c97e715d038eaf004dc5f5772ab11947d592e79bad747",
+      "expected_bytes": 4020,
+      "status": "downloaded",
+      "bytes": 4020,
+      "source_sha256": "7063afb03e1c6e2a1cf06f7b871f88c34163c7d376733152852f31b67df10519",
+      "local_sha256": "7063afb03e1c6e2a1cf06f7b871f88c34163c7d376733152852f31b67df10519"
+    },
+    {
+      "file": "HARNESS2-SETUP-PROMPT.txt",
+      "source_revision": "6468be69af99028db81b501bc9e89b329788a2bb563dc2371a8d1fac1f901e48",
+      "expected_bytes": 1102,
+      "status": "downloaded",
+      "bytes": 1102,
+      "source_sha256": "087fd7516a3a0843e1dc14e99625fec0c08763c11c93edba153864b1621d7b00",
+      "local_sha256": "087fd7516a3a0843e1dc14e99625fec0c08763c11c93edba153864b1621d7b00"
+    }
+  ],
+  "has_rich_content": true
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "ivcBwFhns56zhLsiey5zVg==",
+  "fingerprint": "c79a2c4d34458384bb99d293a17d77829ddcf265b1905f39ba076c241b8da75a",
+  "source_saved_at": "2026-12-01T05:13:04.773384+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "HARNESS2-SETUP.md",
+      "source_sha256": "7063afb03e1c6e2a1cf06f7b871f88c34163c7d376733152852f31b67df10519",
+      "mirrored_sha256": "7063afb03e1c6e2a1cf06f7b871f88c34163c7d376733152852f31b67df10519",
+      "status": "downloaded"
+    },
+    {
+      "file": "HARNESS2-SETUP-PROMPT.txt",
+      "source_sha256": "087fd7516a3a0843e1dc14e99625fec0c08763c11c93edba153864b1621d7b00",
+      "mirrored_sha256": "087fd7516a3a0843e1dc14e99625fec0c08763c11c93edba153864b1621d7b00",
+      "status": "downloaded"
+    }
+  ]
+}

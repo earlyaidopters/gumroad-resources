@@ -1,6 +1,21 @@
 {
-  "count": 208,
+  "count": 209,
   "products": [
+    {
+      "slug": "harness²-setup-guide",
+      "permalink": "sf-ig-google-harness2-setup",
+      "numeric_id": 0,
+      "name": "Harness² Setup Guide",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "7ab4175827d429b1",
+      "files": [
+        "HARNESS2-SETUP.md",
+        "HARNESS2-SETUP-PROMPT.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "dreamlight-the-focus-music-app-you-own",
       "permalink": "dreamlight",
@@ -3024,7 +3039,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

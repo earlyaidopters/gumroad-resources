@@ -1,0 +1,9 @@
+Help me assess and set up the local demo from https://github.com/google-research/harness2.
+
+Read the current README, docs/SETUP.md and docs/EXPERIMENTS.md. First check whether I have a separate Linux environment, Python 3.12 and uv. Explain any missing prerequisite in plain language. Do not assume macOS or Windows support.
+
+Use a new isolated folder. Keep my existing agent configuration, personal files and work credentials untouched. Review installation steps with me before running them. Use the local deterministic demo with no model credentials. Stop if a step fails and show the specific error without exposing secrets.
+
+After the demo, show me where the results were saved and explain what they demonstrate. Do not claim the demo proves a paid model improved.
+
+Before any model-backed run, explain the provider access, expected extra model calls, spending limit, executor isolation and network controls. Do not enable a paid run, expose a bridge on the network or disable security protections without my specific instruction. Keep a baseline and review generated changes before adopting them.
