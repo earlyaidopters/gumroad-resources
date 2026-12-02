@@ -15,7 +15,7 @@
       "file": "WIFI-TROUBLESHOOTING-PROMPT.txt",
       "source_revision": "00f932e22beb9a0647264ea233ee4cbbcb4959f3ccfb6dadb3cc256a4d9fd030",
       "expected_bytes": 2308,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 2308,
       "source_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca",
       "local_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca"

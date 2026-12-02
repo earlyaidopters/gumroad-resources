@@ -3053,7 +3053,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": false,
+      "archived": true,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [
