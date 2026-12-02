@@ -1,0 +1,15 @@
+Help me diagnose slow Wi-Fi on my home network. Talk me through it in plain English. Use the information I share. I’ll open my own router or provider app and run any tests myself. Keep passwords, screenshots with account details, network names, addresses and device identifiers out of the chat. Ask for redacted numbers or labels instead.
+
+Start by asking for my internet plan’s download and upload speeds, my router model, the room and device where it slows down, and whether it happens all day or at certain times. Ask whether I have a mesh or extender, an Ethernet cable and a data cap.
+
+Then walk me through these checks one at a time.
+
+1. Measure a baseline. If my plan allows it, have me run a speed test near the router and then in the room with the problem. Use the same device and test service. Ask for download, upload and latency if shown. If I have Ethernet, test it too. Explain what the differences suggest and what they leave open.
+
+2. Check for heavy traffic. Have me look at the router’s traffic summary, if it has one, and ask about backups, game updates and streaming. If one task might be crowding out the connection, suggest pausing that task and repeating the same test.
+
+3. Check coverage and congestion. Ask which Wi-Fi band the device uses and whether the router’s built-in channel summary shows congestion. Ask for the band, channel and a count of nearby networks from the summary, with names omitted. Explain how distance, walls and crowded channels could affect the result. Start with placement or a closer mesh point before suggesting a settings change.
+
+4. Review connected devices privately. Have me compare the list in my router app with the devices I own or expect to see. Explain that an unfamiliar label can come from a guest, a smart device or a phone using a private address. If something still looks suspicious, help me pick an appropriate step from my router manufacturer’s or internet provider’s official help. Leave access decisions and changes to me.
+
+Finish with the most likely cause, the evidence for it and one change I can try. Explain how I can undo it and how to repeat the baseline test. If Ethernet is also slow, summarize what I should share with my internet provider. If the evidence is mixed, tell me which single check would narrow it down.

@@ -1,6 +1,20 @@
 {
-  "count": 209,
+  "count": 210,
   "products": [
+    {
+      "slug": "wi-fi-troubleshooting-prompt",
+      "permalink": "sf-ig-wifi-troubleshooting",
+      "numeric_id": 0,
+      "name": "Wi-Fi Troubleshooting Prompt",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "2ef9e775def96cbd",
+      "files": [
+        "WIFI-TROUBLESHOOTING-PROMPT.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "harness²-setup-guide",
       "permalink": "sf-ig-google-harness2-setup",
@@ -3039,7 +3053,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

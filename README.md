@@ -2,7 +2,7 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**208 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**210 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
 [**Last verified sync: December 01, 2026 at 09:45 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/46797149573) · 208/208 published resources accounted for; 376 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
@@ -15,16 +15,16 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+|  | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 |  | [Harness² Setup Guide](resources/harness²-setup-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup) |
 | <a href="https://youtu.be/ekzc-mCrtdQ"><img src="https://i.ytimg.com/vi/ekzc-mCrtdQ/maxresdefault.jpg" width="200"></a> | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 | <a href="https://youtu.be/3tBcdC3UmSo"><img src="https://i.ytimg.com/vi/3tBcdC3UmSo/maxresdefault.jpg" width="200"></a> | [Claude + Gemini Workflow Kit](resources/claude-gemini-workflow-kit/) | [▶ Watch](https://youtu.be/3tBcdC3UmSo) | [Gumroad](https://markkashef.gumroad.com/l/claude-gemini-workflow-kit) |
 | <a href="https://youtu.be/jfC6_biJ4Q8"><img src="https://i.ytimg.com/vi/jfC6_biJ4Q8/maxresdefault.jpg" width="200"></a> | [Uncensor Your Own AI with /unlock](resources/uncensor-your-own-ai-with-unlock/) | [▶ Watch](https://youtu.be/jfC6_biJ4Q8) | [Gumroad](https://markkashef.gumroad.com/l/unlock-skill) |
-| <a href="https://markkashef.gumroad.com/l/sf-ig-paperclip-company"><img src="https://public-files.gumroad.com/qxuf2zvofj980xf081gtc9uemg8p" width="200"></a> | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
+|  | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
 | <a href="https://youtu.be/5cZontQjBH4"><img src="https://i.ytimg.com/vi/5cZontQjBH4/maxresdefault.jpg" width="200"></a> | [Build Your Bot with Fable](resources/lil-token-build-your-own-little-sidekick/) | [▶ Watch](https://youtu.be/5cZontQjBH4) | [Gumroad](https://markkashef.gumroad.com/l/lil-token-build-kit) |
 | <a href="https://youtu.be/uox59Sj4z4k"><img src="https://i.ytimg.com/vi/uox59Sj4z4k/maxresdefault.jpg" width="200"></a> | [Gratis Starter Kit: Source, Prompts & Setup Guide](resources/gratis-starter-kit-source-prompts-setup-guide/) | [▶ Watch](https://youtu.be/uox59Sj4z4k) | [Gumroad](https://markkashef.gumroad.com/l/gratis-starter-kit) |
-| <a href="https://markkashef.gumroad.com/l/sf-ig-human-writer"><img src="https://public-files.gumroad.com/tpsjk5ygsqfnq5l47j67oygoqbrb" width="200"></a> | [Human Writer: StoryScope Paper + Prompt](resources/human-writer-storyscope-paper-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-human-writer) |
-| <a href="https://markkashef.gumroad.com/l/sf-ig-claude-five-tools-install"><img src="https://public-files.gumroad.com/ba9hydymrkece07o5wjik8ox89x6" width="200"></a> | [Claude Five Tools Installation Guide](resources/claude-five-tools-installation-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-five-tools-install) |
-| <a href="https://markkashef.gumroad.com/l/sf-ig-hindsight-shared-memory"><img src="https://public-files.gumroad.com/omhtsxs924xg7brluectkb48lvs5" width="200"></a> | [Hindsight: Shared Memory for Claude Code and Codex](resources/hindsight-shared-memory-for-claude-code-and-codex/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-hindsight-shared-memory) |
+|  | [Human Writer: StoryScope Paper + Prompt](resources/human-writer-storyscope-paper-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-human-writer) |
+|  | [Claude Five Tools Installation Guide](resources/claude-five-tools-installation-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-five-tools-install) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (78)
+- [Other](#other) (80)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | Paste this prompt into Claude and work out why your home Wi Fi is slow. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 | [Harness² Setup Guide](resources/harness²-setup-guide/) | Start with the Harness² local demo, then decide whether to run a model backed experiment. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup) |
 | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | Your own focus music app, free Dreamlight is the focus music app from my video. | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 | [Claude + Gemini Workflow Kit](resources/claude-gemini-workflow-kit/) | Claude + Gemini Workflow Kit If you already use Claude and Gemini, give each one a different part of the job. | [▶ Watch](https://youtu.be/3tBcdC3UmSo) | [Gumroad](https://markkashef.gumroad.com/l/claude-gemini-workflow-kit) |
@@ -272,15 +273,7 @@ The newest resources with their videos. Updates automatically on every sync.
 | [Custom GPT Pinecone Power Pack](resources/custom-gpt-pinecone-power-pack/) | Revolutionize your AI document interactions with this comprehensive Pinecone Assistant toolkit. | - | [Gumroad](https://markkashef.gumroad.com/l/pineconeassistant) |
 | [OpenAI Zero-to-Hero Guides (Slides + 43 Sample Prompts)](resources/openai-zero-to-hero-guides-slides-43-sample-prompts/) | What's Included: 1. | - | [Gumroad](https://markkashef.gumroad.com/l/o1zerotohero) |
 | [Mermaid Cheat Sheet (with 43 sample flowcharts + prompts)](resources/mermaid-cheat-sheet-with-43-sample-flowcharts-prompts/) | What's Included? | - | [Gumroad](https://markkashef.gumroad.com/l/mermaidcheatsheet) |
-
-<details>
-<summary>Archived resources</summary>
-
-| Resource | What it is | Video | Get it |
-|---|---|---|---|
 | [Claude Connectors Setup Guide](resources/claude-connectors-setup-guide/) | Set up the five Claude connections from the video in one guided session. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-connectors-setup) |
-
-</details>
 
 ---
 _Grouped by topic (from the Skool YouTube Resources classroom), newest-first within each. Managed by `.github/workflows/sync.yml`._

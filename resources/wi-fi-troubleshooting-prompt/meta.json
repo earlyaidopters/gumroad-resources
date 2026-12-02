@@ -1,0 +1,25 @@
+{
+  "name": "Wi-Fi Troubleshooting Prompt",
+  "external_id": "cbB9tVEepdxmhPnkzD9ZFQ==",
+  "permalink": "sf-ig-wifi-troubleshooting",
+  "unique_permalink": "sf-ig-wifi-troubleshooting",
+  "custom_permalink": "sf-ig-wifi-troubleshooting",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Paste this prompt into Claude and work out why your home Wi-Fi is slow. Compare speeds close to the router and in the room where you get drops, then check which devices and tasks are using the connection. You run the checks in your own router app and share only the numbers Claude needs. Free copyable text file.",
+  "files": [
+    {
+      "file": "WIFI-TROUBLESHOOTING-PROMPT.txt",
+      "source_revision": "00f932e22beb9a0647264ea233ee4cbbcb4959f3ccfb6dadb3cc256a4d9fd030",
+      "expected_bytes": 2308,
+      "status": "downloaded",
+      "bytes": 2308,
+      "source_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca",
+      "local_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca"
+    }
+  ],
+  "has_rich_content": true
+}

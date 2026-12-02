@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "product_id": "cbB9tVEepdxmhPnkzD9ZFQ==",
+  "fingerprint": "e9622565967d6907203c2fa723f62fc809787fcbf0e98ee997e9c02cd4974e9a",
+  "source_saved_at": "2026-12-02T04:48:12.598024+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "WIFI-TROUBLESHOOTING-PROMPT.txt",
+      "source_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca",
+      "mirrored_sha256": "23bd3d27c4ce016ef0d3094cbd63a811e83374c9b83c88934460c298494075ca",
+      "status": "downloaded"
+    }
+  ]
+}
