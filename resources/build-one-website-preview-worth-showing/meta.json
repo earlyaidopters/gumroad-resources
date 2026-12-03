@@ -15,7 +15,7 @@
       "file": "rebuild-one-site-preview.pdf",
       "source_revision": "cd01b1bc271ec2714f7543e13c3f4c7bb3271f961b1d037eaee21b2b005d8ba5",
       "expected_bytes": 3222,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 3222,
       "source_sha256": "7a7af9f6c6955ed4c9eabe97a3fb428c20d3652929e25eb5a3947ed40b9b2845",
       "local_sha256": "7a7af9f6c6955ed4c9eabe97a3fb428c20d3652929e25eb5a3947ed40b9b2845"
@@ -24,7 +24,7 @@
       "file": "rebuild-prompt-pack.txt",
       "source_revision": "7fe365f0828ff8b25996e59b1836d4b600c9f7d61e6b4938ba85a308b3f4c35f",
       "expected_bytes": 2473,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 2473,
       "source_sha256": "7aa64f4f1cbcc6e57ce7bd5ce6686977c2055422748820c2eab8f50a86766fa7",
       "local_sha256": "7aa64f4f1cbcc6e57ce7bd5ce6686977c2055422748820c2eab8f50a86766fa7"

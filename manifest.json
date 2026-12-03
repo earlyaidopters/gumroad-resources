@@ -2,21 +2,6 @@
   "count": 212,
   "products": [
     {
-      "slug": "turn-a-spare-android-into-a-desk-panel",
-      "permalink": "sf-ig-phonebox-setup",
-      "numeric_id": 0,
-      "name": "Turn a Spare Android Into a Desk Panel",
-      "status": "published",
-      "archived": false,
-      "category": "Other",
-      "content_hash": "1aa6ea7db2c5e396",
-      "files": [
-        "phonebox-first-dashboard.pdf",
-        "phonebox-setup-prompt.txt"
-      ],
-      "has_content": true
-    },
-    {
       "slug": "build-one-website-preview-worth-showing",
       "permalink": "sf-ig-rebuild-website-preview",
       "numeric_id": 0,
@@ -28,6 +13,21 @@
       "files": [
         "rebuild-one-site-preview.pdf",
         "rebuild-prompt-pack.txt"
+      ],
+      "has_content": true
+    },
+    {
+      "slug": "turn-a-spare-android-into-a-desk-panel",
+      "permalink": "sf-ig-phonebox-setup",
+      "numeric_id": 0,
+      "name": "Turn a Spare Android Into a Desk Panel",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "1aa6ea7db2c5e396",
+      "files": [
+        "phonebox-first-dashboard.pdf",
+        "phonebox-setup-prompt.txt"
       ],
       "has_content": true
     },
@@ -3083,7 +3083,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": false,
+      "archived": true,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

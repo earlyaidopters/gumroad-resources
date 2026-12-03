@@ -15,7 +15,7 @@
       "file": "phonebox-first-dashboard.pdf",
       "source_revision": "e6e77ad2adace7f7fb727958d692d6ff8bbc1d83057ed1cdbe5a2a878dfd70d8",
       "expected_bytes": 3729,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 3729,
       "source_sha256": "e9e530bea68d8897b1c2b69d4450a9d62fb84a6f65222fbda52e2715fcd852ee",
       "local_sha256": "e9e530bea68d8897b1c2b69d4450a9d62fb84a6f65222fbda52e2715fcd852ee"
@@ -24,7 +24,7 @@
       "file": "phonebox-setup-prompt.txt",
       "source_revision": "2fec73a95a30fc9ace232886b52d5d6c40255e09bea6f57c6d240dbe0879b8ca",
       "expected_bytes": 1419,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 1419,
       "source_sha256": "ec23e3be2843371995d226c720e765a1c52afb273be835af957e208b3ab3873a",
       "local_sha256": "ec23e3be2843371995d226c720e765a1c52afb273be835af957e208b3ab3873a"
