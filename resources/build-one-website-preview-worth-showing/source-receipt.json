@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "PZ0fLDg5mP67LpLA8lYKJg==",
+  "fingerprint": "850612ae3d2ebce850d89189b51b2c63bcf062bcf78c3f1ed519bce473d7c14d",
+  "source_saved_at": "2026-12-03T22:44:03.542843+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "rebuild-one-site-preview.pdf",
+      "source_sha256": "7a7af9f6c6955ed4c9eabe97a3fb428c20d3652929e25eb5a3947ed40b9b2845",
+      "mirrored_sha256": "7a7af9f6c6955ed4c9eabe97a3fb428c20d3652929e25eb5a3947ed40b9b2845",
+      "status": "downloaded"
+    },
+    {
+      "file": "rebuild-prompt-pack.txt",
+      "source_sha256": "7aa64f4f1cbcc6e57ce7bd5ce6686977c2055422748820c2eab8f50a86766fa7",
+      "mirrored_sha256": "7aa64f4f1cbcc6e57ce7bd5ce6686977c2055422748820c2eab8f50a86766fa7",
+      "status": "downloaded"
+    }
+  ]
+}

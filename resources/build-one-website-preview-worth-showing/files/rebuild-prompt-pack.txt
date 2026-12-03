@@ -1,0 +1,36 @@
+REBUILD | THE ONE-SITE PREVIEW
+Mark Kashef | AI for Founders
+
+Start in an empty project folder with Claude Code. For a first run, use your own site or the fictional example below. Run each prompt after reviewing the previous result. Replace the input lines with your own.
+
+1. FIND ONE CHANGE WORTH SHOWING
+
+Source URL or notes =
+Target page and its main action =
+Business facts I have confirmed =
+Assets I have permission to use =
+
+Review this one page at mobile width. Pick a friction point I can show in a side-by-side screenshot, such as a hidden booking button or a service page that is hard to read on a phone. Give me a short table of the facts used and where each one came from. Put missing facts under Ask the owner. Suggest one page and one design change. Wait for me to confirm the brief.
+
+2. BUILD THE LOCAL PREVIEW
+
+Approved brief =
+
+Build a small static preview for the approved brief in this folder. Make the layout original and use only the confirmed details and approved assets. Use placeholders where facts or assets are missing. Label the page Concept preview. Keep forms and payment controls inert. Start a local preview and tell me how to open it. Show me any dependency or command that needs my approval. Leave hosting, account creation and messaging to me.
+
+3. CHECK WHAT THE OWNER WILL SEE
+
+Review the local preview at about 390 pixels and at desktop width. Look for clipped text, weak contrast, sideways scrolling, broken links and a main action a visitor can find. Verify all addresses, hours, phone numbers and services against the approved brief. Check that the concept label is visible and forms remain inactive. Capture one screenshot and list the tests you actually performed. Leave unresolved checks marked for me to review.
+
+4. DRAFT A PERSONAL NOTE
+
+I have permission to share this preview with =
+One improvement I can point to =
+Approved access-controlled link or screenshot =
+
+Draft a short note for me to review and send myself. Identify me, say that I made a concept, point out the specific change and offer the preview. Use an approved channel and leave the draft unsent.
+
+FIRST RUN
+Try a fictional bike shop with two confirmed services, flat repair and tune-ups. Make the service list and the main booking action easy to find on a phone. Use a placeholder for the address and disable booking in the concept. Test the flow locally, then repeat it with an authorized site.
+
+Claude Code setup: https://code.claude.com/docs/en/quickstart

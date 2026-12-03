@@ -1,6 +1,21 @@
 {
-  "count": 210,
+  "count": 211,
   "products": [
+    {
+      "slug": "build-one-website-preview-worth-showing",
+      "permalink": "sf-ig-rebuild-website-preview",
+      "numeric_id": 0,
+      "name": "Build One Website Preview Worth Showing",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "17f0330785c71e08",
+      "files": [
+        "rebuild-one-site-preview.pdf",
+        "rebuild-prompt-pack.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "wi-fi-troubleshooting-prompt",
       "permalink": "sf-ig-wifi-troubleshooting",
@@ -3053,7 +3068,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [
