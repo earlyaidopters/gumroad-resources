@@ -1,6 +1,21 @@
 {
-  "count": 211,
+  "count": 212,
   "products": [
+    {
+      "slug": "turn-a-spare-android-into-a-desk-panel",
+      "permalink": "sf-ig-phonebox-setup",
+      "numeric_id": 0,
+      "name": "Turn a Spare Android Into a Desk Panel",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "1aa6ea7db2c5e396",
+      "files": [
+        "phonebox-first-dashboard.pdf",
+        "phonebox-setup-prompt.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "build-one-website-preview-worth-showing",
       "permalink": "sf-ig-rebuild-website-preview",

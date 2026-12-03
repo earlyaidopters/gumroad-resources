@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "DKOM2JFnsm9fILwiaXEljA==",
+  "fingerprint": "ab7f6e19ae11ddf9b10b75d8a813de40ac41d44ffda74ac0c6cbbacfb26b351a",
+  "source_saved_at": "2026-12-03T22:44:03.999104+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "phonebox-first-dashboard.pdf",
+      "source_sha256": "e9e530bea68d8897b1c2b69d4450a9d62fb84a6f65222fbda52e2715fcd852ee",
+      "mirrored_sha256": "e9e530bea68d8897b1c2b69d4450a9d62fb84a6f65222fbda52e2715fcd852ee",
+      "status": "downloaded"
+    },
+    {
+      "file": "phonebox-setup-prompt.txt",
+      "source_sha256": "ec23e3be2843371995d226c720e765a1c52afb273be835af957e208b3ab3873a",
+      "mirrored_sha256": "ec23e3be2843371995d226c720e765a1c52afb273be835af957e208b3ab3873a",
+      "status": "downloaded"
+    }
+  ]
+}

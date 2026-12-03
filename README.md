@@ -2,7 +2,7 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**211 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**212 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
 [**Last verified sync: December 03, 2026 at 10:08 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47134393600) · 209/209 published resources accounted for; 377 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
@@ -15,6 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+|  | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
 |  | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 |  | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 |  | [Harness² Setup Guide](resources/harness²-setup-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup) |
@@ -24,7 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 |  | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
 | <a href="https://youtu.be/5cZontQjBH4"><img src="https://i.ytimg.com/vi/5cZontQjBH4/maxresdefault.jpg" width="200"></a> | [Build Your Bot with Fable](resources/lil-token-build-your-own-little-sidekick/) | [▶ Watch](https://youtu.be/5cZontQjBH4) | [Gumroad](https://markkashef.gumroad.com/l/lil-token-build-kit) |
 | <a href="https://youtu.be/uox59Sj4z4k"><img src="https://i.ytimg.com/vi/uox59Sj4z4k/maxresdefault.jpg" width="200"></a> | [Gratis Starter Kit: Source, Prompts & Setup Guide](resources/gratis-starter-kit-source-prompts-setup-guide/) | [▶ Watch](https://youtu.be/uox59Sj4z4k) | [Gumroad](https://markkashef.gumroad.com/l/gratis-starter-kit) |
-|  | [Human Writer: StoryScope Paper + Prompt](resources/human-writer-storyscope-paper-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-human-writer) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (81)
+- [Other](#other) (82)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | Turn a spare Android phone into a desk panel for the computer you already use. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
 | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | Make one website preview that shows a business owner a specific improvement. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | Paste this prompt into Claude and work out why your home Wi Fi is slow. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 | [Harness² Setup Guide](resources/harness²-setup-guide/) | Start with the Harness² local demo, then decide whether to run a model backed experiment. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup) |

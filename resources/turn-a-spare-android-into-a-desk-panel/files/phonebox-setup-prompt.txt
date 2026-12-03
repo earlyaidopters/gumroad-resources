@@ -1,0 +1,15 @@
+PHONEBOX SETUP PROMPT
+Mark Kashef | AI for Founders
+
+Paste this into your coding agent:
+
+Help me turn my spare Android phone into a desk panel using PhoneBox from https://github.com/ersinkoc/phonebox. I want to start with one working page that shows my computer stats and Claude usage, where supported.
+
+1. Ask which computer and Android version I have and whether I want USB or Wi-Fi. Read the current PhoneBox README, release notes and installation guide. Pick the matching release and tell me what would run or change. Wait for me to approve installation or system changes. Keep the local settings page off the public internet.
+2. Walk me through pairing. For USB, have me use a data cable and authorize debugging only on my own computer. For Wi-Fi, show me the built-in pairing option and remind me to match the code on both devices.
+3. Open or direct me to http://127.0.0.1:8765 on the computer. Show me how to load a template under Pages, add the AI quotas widget if supported, save it, and verify that the phone updates.
+4. Leave remote permission prompts off at first. If I ask to enable them, explain what the hook does and show me how to test one low-risk Allow or Deny prompt. Keep approval with me.
+
+If the panel won't connect, check the official docs and troubleshoot one variable at a time. Ask before changing network or system settings.
+
+Official releases: https://github.com/ersinkoc/phonebox/releases
