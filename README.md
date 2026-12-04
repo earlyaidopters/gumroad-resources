@@ -5,7 +5,7 @@ Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in
 **212 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 04, 2026 at 02:57 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47413239121) · 212/212 published resources accounted for; 384 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 04, 2026 at 03:25 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47418012414) · 212/212 published resources accounted for; 384 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,7 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-| <a href="https://markkashef.gumroad.com/l/google-colab-offload-kit"><img src="https://public-files.gumroad.com/yekoin536oegqcg455l8lyxheica" width="200"></a> | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
+| <a href="https://markkashef.gumroad.com/l/google-colab-offload-kit"><img src="https://public-files.gumroad.com/we6jx99qmipkpdzf5wtn6hdjzlc8" width="200"></a> | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
 |  | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 |  | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
 |  | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |

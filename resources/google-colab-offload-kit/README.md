@@ -1,6 +1,6 @@
 # Google Colab Offload Kit
 
-![cover](https://public-files.gumroad.com/yekoin536oegqcg455l8lyxheica)
+![cover](https://public-files.gumroad.com/we6jx99qmipkpdzf5wtn6hdjzlc8)
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/google-colab-offload-kit**
 

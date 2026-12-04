@@ -15,7 +15,7 @@
       "file": "01-Google-Colab-Offload-Guide.pdf",
       "source_revision": "778075044dae5f1394bf4d18c66674b0c1616f9ce196435cb132894800ab0389",
       "expected_bytes": 3726148,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 3726148,
       "source_sha256": "78527b8ed075958ec18cb4ea955b3f811a146ffbbba4348f02f5c235e2eb1706",
       "local_sha256": "78527b8ed075958ec18cb4ea955b3f811a146ffbbba4348f02f5c235e2eb1706"
@@ -24,7 +24,7 @@
       "file": "02-All-Prompts-Copy-Paste.txt",
       "source_revision": "2dc1fb4298a400b6c852eb093c22246c57fc401fd4b1dd970dc295cb595974c3",
       "expected_bytes": 6563,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 6563,
       "source_sha256": "b7dbdfb71913d2558866de4727f7b4a7a5dbe638da7ee216496750dcd87195cb",
       "local_sha256": "b7dbdfb71913d2558866de4727f7b4a7a5dbe638da7ee216496750dcd87195cb"
@@ -33,7 +33,7 @@
       "file": "03-Google-Colab-Offload-Kit.zip",
       "source_revision": "7fb18769e653421e3e66811241f1bad69b324b2b5dd275e9d1295e334c6bba75",
       "expected_bytes": 36735,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 36735,
       "source_sha256": "393c90a25459ada83d41a1af2c6dd660bf4111853012d106e9653aa63cdcd15b",
       "local_sha256": "393c90a25459ada83d41a1af2c6dd660bf4111853012d106e9653aa63cdcd15b",
