@@ -1,0 +1,77 @@
+GOOGLE COLAB OFFLOAD KIT - ALL PROMPTS (COPY-PASTE READY)
+By Mark Kashef
+
+HOW TO USE
+1. Unzip 03-Google-Colab-Offload-Kit.zip
+2. Open the unzipped google-colab-offload-kit/ folder in Antigravity, Claude Code, or Codex
+3. Paste Prompt 0 first to wire everything up end to end
+4. Paste any workflow prompt below
+
+========================================================================
+PROMPT 0: END-TO-END SETUP (START HERE FIRST)
+========================================================================
+
+You are setting up my Google Colab Offload Kit inside this folder so I can use the cloud NVIDIA GPUs included in my Google AI plan directly from chat.
+
+Read START-HERE.md, CLAUDE.md, and mcp-configs/mcp-setup-reference.md first, then walk me through setup end to end in plain English:
+
+1. Check if `colab` (google-colab-cli) is installed and authenticated. If it's missing, install it (`uv tool install google-colab-cli` or `pip install google-colab-cli`). If it needs login, give me the exact one-time sign-in command and wait for me to finish.
+2. Connect Google Colab MCP (`https://colaboratory.googleapis.com/mcp`) if my app supports remote MCPs, and verify my cloud GPU balance with `colab usage`. Convert my compute units into dollars (`100 CU = $9.99`).
+3. Run a fast 3-second verification test: boot a starter cloud GPU (`T4`), run `scripts/gpu_speed_test.py`, shut the GPU right back down, and verify `Active assignments: 0`.
+4. Ask me if I also want to connect Blender MCP and Higgsfield MCP for the 3D-to-cinema pipeline, and give me the exact 3-step checklist if I say yes.
+5. Finish with a clean summary table showing: My Google GPU Balance in Dollars, Starter GPU Boot Time, Active GPUs Remaining (must be 0), and which of the 3 workflows I want to run first (Private Uncensored AI, Batch Transcription, or 3D Blender Cinema).
+
+========================================================================
+PROMPT 1: CHECK YOUR GPU BUDGET & 3-SECOND BOOT TEST
+========================================================================
+
+Check how much Google Colab GPU time I have left in dollars, spin up a starter cloud GPU, open the live Google Colab dashboard so I can see the GPU meter turn green, and then shut the cloud computer right back down. Show me a short summary table with my balance and how many seconds it took to boot.
+
+========================================================================
+PROMPT 2A: USE CASE 1 - PRIVATE UNCENSORED AI (24 GB CLOUD GPU)
+========================================================================
+
+Spin up a mid-size Google cloud GPU with 24 GB of video memory, load an uncensored Qwen 14B model privately so nobody else can access it, and open my local chat window. When it's ready, show me a quick table with boot time, memory used, and estimated cost per 10 minutes in cents.
+
+========================================================================
+PROMPT 2B: ADD A SECOND UNCENSORED MODEL ON THE SAME GPU (LIVE SWITCH)
+========================================================================
+
+Download a second uncensored model (dolphin-llama3:8b) onto the exact same Google cloud GPU session so both models stay loaded in memory and I can switch back and forth between them inside my private chat app.
+
+(When done chatting, say: "Shut down my uncensored cloud GPU session now and confirm 0 active GPUs.")
+
+========================================================================
+PROMPT 3: USE CASE 2 - BATCH VIDEO & AUDIO TRANSCRIPTION
+========================================================================
+(First drop any .mp3, .wav, .m4a, or .mp4 files into raw_recordings/)
+
+Take every recording inside my raw_recordings folder and process them on a Google cloud GPU. Transcribe each one into clean subtitle files, run a fast GPU 1080p video export, save the finished files into finished_media, shut the cloud GPU down automatically when done, and print a simple table showing each file, how fast it ran, and the total cost in cents.
+
+========================================================================
+PROMPT 4: USE CASE 3A - LIVE 3D BLENDER SHOT ON GOOGLE COLAB GPU
+========================================================================
+
+Using my Google cloud GPU, build a clean 5-second animated 3D camera shot in Blender of a flat architectural blueprint rising up into a sunlit modern coffee shop, render all 120 frames on Google's GPU, download the finished video to my folder, and shut the cloud GPU down. When you're done, print a simple summary table showing: Prompt, Frames Rendered, Total Render Time, and Estimated Cost in Cents.
+
+========================================================================
+PROMPT 5A: USE CASE 3B - BLENDER BLUEPRINT TO CINEMA VIDEO (HIGGSFIELD MCP)
+========================================================================
+
+Take that 3D Blender video we just rendered on Colab and send it to Higgsfield using the MAGI-2 model as a video reference. Turn the 3D blueprint into a warm sunlit artisan bakery with golden morning light, espresso steam, and fresh pastries while locking the camera path 1-to-1. Show me the finished video inline, and if I want to change the lighting or time of day, let's iterate right here.
+
+========================================================================
+PROMPT 5B: GENERATE A NEW OVERHEAD ANGLE FROM THE SAME BLENDER SCENE
+========================================================================
+
+Using that exact same Blender asset and bakery look as context, generate a new overhead drone camera shot looking down into the space so it keeps the exact same architecture, lighting, and proportions.
+
+========================================================================
+PROMPT 6: BONUS - DOCS-TO-GRANULAR VIDEO PROMPTING (TORONTO EXAMPLE)
+========================================================================
+
+Read the official documentation at [PASTE MODEL DOCS URL] to check its supported parameters (mode, duration, resolution, aspect ratio, audio, and camera prompt structure).
+
+I want to create a 3D overhead drone shot zooming through Toronto, seeing the CN Tower and everything around that vicinity during crisp late afternoon golden hour under a clear sky with a light harbor haze.
+
+Create a tailored, second-by-second video prompt (broken down into exact time ranges like 0 to 3 seconds, 3 to 7 seconds, and 7 to 10 seconds) built specifically for this model's strengths, and then use my Google Colab cloud GPU to render a matching 3D Blender camera pass I can feed in as a video reference.

@@ -1,6 +1,22 @@
 {
-  "count": 212,
+  "count": 213,
   "products": [
+    {
+      "slug": "google-colab-offload-kit",
+      "permalink": "google-colab-offload-kit",
+      "numeric_id": 0,
+      "name": "Google Colab Offload Kit",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "8157683f877e1c2c",
+      "files": [
+        "01-Google-Colab-Offload-Guide.pdf",
+        "02-All-Prompts-Copy-Paste.txt",
+        "03-Google-Colab-Offload-Kit.zip"
+      ],
+      "has_content": true
+    },
     {
       "slug": "build-one-website-preview-worth-showing",
       "permalink": "sf-ig-rebuild-website-preview",

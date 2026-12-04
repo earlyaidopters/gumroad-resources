@@ -1,0 +1,2018 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Private GPU · Cloud Workspace</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f172a'/%3E%3Crect x='8' y='8' width='16' height='16' rx='4' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2338bdf8'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root,
+  [data-theme="light"] {
+    --bg: #f6f7fb;
+    --rail: rgba(255, 255, 255, 0.78);
+    --surface: #ffffff;
+    --surface-2: #f8f9fc;
+    --surface-hover: rgba(15, 23, 42, 0.038);
+    --surface-active: rgba(15, 23, 42, 0.06);
+    --code-bg: #0f131a;
+    --border: rgba(15, 23, 42, 0.075);
+    --border-strong: rgba(15, 23, 42, 0.13);
+    --ink: #0f172a;
+    --ink-2: #475569;
+    --ink-3: #8391a5;
+    --accent: #2563eb;
+    --accent-soft: rgba(37, 99, 235, 0.085);
+    --accent-ring: rgba(37, 99, 235, 0.18);
+    --live: #0d9468;
+    --live-soft: rgba(13, 148, 104, 0.1);
+    --live-ring: rgba(13, 148, 104, 0.22);
+    --warn: #d97706;
+    --err: #dc2626;
+    --btn-bg: #0f172a;
+    --btn-ink: #ffffff;
+    --user-bg: #0f172a;
+    --user-ink: #f8fafc;
+    --seg-1: #2563eb;
+    --seg-2: #64748b;
+    --bar-track: rgba(15, 23, 42, 0.07);
+    --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-card: 0 8px 24px -10px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-composer: 0 24px 60px -18px rgba(15, 23, 42, 0.13), 0 6px 18px -6px rgba(15, 23, 42, 0.05), 0 0 0 1px rgba(15, 23, 42, 0.06);
+    --mesh-1: radial-gradient(760px 440px at 50% 18%, rgba(37, 99, 235, 0.07), transparent 72%);
+    --mesh-2: radial-gradient(640px 380px at 82% 8%, rgba(13, 148, 104, 0.055), transparent 70%);
+    --mesh-3: radial-gradient(560px 340px at 18% 92%, rgba(99, 102, 241, 0.045), transparent 70%);
+    --topbar-bg: rgba(246, 247, 251, 0.72);
+    --dock-fade: linear-gradient(to top, #f6f7fb 62%, rgba(246, 247, 251, 0));
+    --spotlight: rgba(37, 99, 235, 0.065);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0a0c10;
+    --rail: rgba(15, 18, 25, 0.88);
+    --surface: #131720;
+    --surface-2: #191f2b;
+    --surface-hover: rgba(255, 255, 255, 0.045);
+    --surface-active: rgba(255, 255, 255, 0.07);
+    --code-bg: #080a0e;
+    --border: rgba(255, 255, 255, 0.075);
+    --border-strong: rgba(255, 255, 255, 0.14);
+    --ink: #f3f5f9;
+    --ink-2: #a0abbe;
+    --ink-3: #687387;
+    --accent: #60a5fa;
+    --accent-soft: rgba(96, 165, 250, 0.12);
+    --accent-ring: rgba(96, 165, 250, 0.24);
+    --live: #34d399;
+    --live-soft: rgba(52, 211, 153, 0.12);
+    --live-ring: rgba(52, 211, 153, 0.22);
+    --warn: #f59e0b;
+    --err: #f87171;
+    --btn-bg: #f3f5f9;
+    --btn-ink: #0a0c10;
+    --user-bg: #1e2433;
+    --user-ink: #f3f5f9;
+    --seg-1: #60a5fa;
+    --seg-2: #94a3b8;
+    --bar-track: rgba(255, 255, 255, 0.08);
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-card: 0 12px 28px -12px rgba(0, 0, 0, 0.55);
+    --shadow-composer: 0 28px 64px -20px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+    --mesh-1: radial-gradient(760px 440px at 50% 18%, rgba(96, 165, 250, 0.08), transparent 72%);
+    --mesh-2: radial-gradient(640px 380px at 82% 8%, rgba(52, 211, 153, 0.05), transparent 70%);
+    --mesh-3: radial-gradient(560px 340px at 18% 92%, rgba(99, 102, 241, 0.05), transparent 70%);
+    --topbar-bg: rgba(10, 12, 16, 0.76);
+    --dock-fade: linear-gradient(to top, #0a0c10 62%, rgba(10, 12, 16, 0));
+    --spotlight: rgba(96, 165, 250, 0.1);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+
+  body {
+    font-family: "Geist", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100dvh;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 240ms ease, color 240ms ease;
+  }
+
+  .shell {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    height: 100dvh;
+    width: 100%;
+    background-color: var(--bg);
+    background-image: var(--mesh-1), var(--mesh-2), var(--mesh-3);
+    transition: grid-template-columns 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .shell.collapsed {
+    grid-template-columns: 0px minmax(0, 1fr);
+  }
+
+  /* Frosted ceramic left rail */
+  aside.rail {
+    background: var(--rail);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 16px 14px 14px;
+    gap: 18px;
+    overflow: hidden;
+    min-width: 0;
+    z-index: 20;
+  }
+
+  .shell.collapsed aside.rail {
+    border-right-color: transparent;
+    padding: 0;
+  }
+
+  .rail-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 4px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+    display: grid;
+    place-items: center;
+    box-shadow: var(--shadow-card);
+    flex-shrink: 0;
+  }
+
+  .brand-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .brand-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+
+  .brand-sub {
+    font-size: 11px;
+    color: var(--ink-3);
+    line-height: 1.2;
+  }
+
+  .ghost-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--ink-3);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+  }
+
+  .ghost-btn:hover {
+    background: var(--surface-hover);
+    border-color: var(--border);
+    color: var(--ink);
+  }
+
+  .new-btn {
+    width: 100%;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-xs);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: border-color 150ms ease, box-shadow 150ms ease, transform 120ms ease;
+  }
+
+  .new-btn:hover {
+    border-color: var(--ink-3);
+    box-shadow: var(--shadow-card);
+  }
+
+  .new-btn:active { transform: scale(0.985); }
+
+  .new-btn-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .kbd {
+    font-family: "Geist Mono", monospace;
+    font-size: 10px;
+    color: var(--ink-3);
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
+
+  .rail-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .group-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--ink-3);
+  }
+
+  .sync-btn {
+    background: none;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 6px;
+    color: var(--ink-3);
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 140ms ease, background-color 140ms ease;
+  }
+
+  .sync-btn:hover {
+    color: var(--ink);
+    background: var(--surface-hover);
+  }
+
+  .model-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .m-card {
+    position: relative;
+    width: 100%;
+    text-align: left;
+    padding: 11px 12px 11px 14px;
+    border-radius: 11px;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+  }
+
+  .m-card::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 11px;
+    bottom: 11px;
+    width: 2.5px;
+    border-radius: 99px;
+    background: var(--accent);
+    opacity: 0;
+    transform: scaleY(0.5);
+    transition: opacity 160ms ease, transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .m-card:hover {
+    background: var(--surface-hover);
+  }
+
+  .m-card.active {
+    background: var(--surface);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-card);
+  }
+
+  .m-card.active::before {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+
+  .m-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .m-name {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .m-pill {
+    font-family: "Geist Mono", monospace;
+    font-size: 10px;
+    font-weight: 500;
+    padding: 2px 6px;
+    border-radius: 99px;
+    flex-shrink: 0;
+  }
+
+  .m-pill.hot {
+    background: var(--live-soft);
+    color: var(--live);
+  }
+
+  .m-pill.cold {
+    background: var(--surface-2);
+    color: var(--ink-3);
+  }
+
+  .m-sub {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Geist Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+
+  /* Precision GPU card */
+  .hw-card {
+    padding: 14px;
+    border-radius: 13px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .hw-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+
+  .hw-big {
+    font-family: "Geist Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 21px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+
+  .hw-big span {
+    font-size: 11.5px;
+    font-weight: 400;
+    color: var(--ink-3);
+    margin-left: 4px;
+  }
+
+  .hw-chip {
+    font-family: "Geist Mono", monospace;
+    font-size: 10.5px;
+    font-weight: 500;
+    color: var(--ink-2);
+    padding: 2px 7px;
+    border-radius: 6px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
+
+  .vram-bar {
+    height: 7px;
+    width: 100%;
+    border-radius: 99px;
+    background: var(--bar-track);
+    overflow: hidden;
+    display: flex;
+    gap: 2px;
+  }
+
+  .vram-seg {
+    height: 100%;
+    border-radius: 99px;
+    transition: width 420ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .vram-seg.s0 { background: var(--seg-1); }
+  .vram-seg.s1 { background: var(--seg-2); }
+
+  .hw-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-family: "Geist Mono", monospace;
+    font-size: 10.5px;
+    color: var(--ink-3);
+  }
+
+  .hw-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .swatch {
+    width: 6px;
+    height: 6px;
+    border-radius: 2px;
+  }
+
+  .hw-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+
+  .hw-kv {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .hw-k {
+    font-size: 10.5px;
+    color: var(--ink-3);
+  }
+
+  .hw-v {
+    font-family: "Geist Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .rail-foot {
+    margin-top: auto;
+    padding: 12px 4px 2px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Geist Mono", monospace;
+    font-size: 10.5px;
+    color: var(--ink-3);
+  }
+
+  .lock-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Main canvas */
+  .main {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100dvh;
+  }
+
+  .topbar {
+    height: 58px;
+    padding: 0 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    background: var(--topbar-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+    z-index: 15;
+  }
+
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .select-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .select-wrap::after {
+    content: "";
+    position: absolute;
+    right: 11px;
+    width: 5.5px;
+    height: 5.5px;
+    border-right: 1.5px solid var(--ink-3);
+    border-bottom: 1.5px solid var(--ink-3);
+    transform: rotate(45deg) translateY(-1px);
+    pointer-events: none;
+  }
+
+  select#modelSelect {
+    appearance: none;
+    -webkit-appearance: none;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    padding: 6px 28px 6px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: -0.015em;
+    cursor: pointer;
+    outline: none;
+    box-shadow: var(--shadow-xs);
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  select#modelSelect:hover,
+  select#modelSelect:focus-visible {
+    border-color: var(--ink-3);
+    box-shadow: var(--shadow-card);
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .tps-badge {
+    display: none;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 99px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-family: "Geist Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 11.5px;
+    color: var(--ink-2);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .tps-badge.visible { display: inline-flex; }
+
+  .status-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 99px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-xs);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 150ms ease, color 150ms ease;
+  }
+
+  .status-btn:hover {
+    border-color: var(--border-strong);
+    color: var(--ink);
+  }
+
+  .beacon {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--warn);
+  }
+
+  .beacon.online {
+    background: var(--live);
+    box-shadow: 0 0 0 3.5px var(--live-ring);
+    animation: pulse 3s ease-in-out infinite;
+  }
+
+  .beacon.offline {
+    background: var(--err);
+    box-shadow: none;
+    animation: none;
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 3px var(--live-ring); }
+    50% { box-shadow: 0 0 0 6px rgba(13, 148, 104, 0.06); }
+  }
+
+  /* Clear Light / Dark segmented toggle right in topbar */
+  .mode-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border-radius: 99px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .mode-opt {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 24px;
+    padding: 0 10px;
+    border: none;
+    border-radius: 99px;
+    background: transparent;
+    color: var(--ink-3);
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease;
+  }
+
+  .mode-opt.active {
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+  }
+
+  /* Viewport */
+  .viewport {
+    flex: 1;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    padding: 20px 32px 185px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .viewport.is-empty {
+    padding-bottom: 44px;
+    justify-content: center;
+  }
+
+  .viewport::-webkit-scrollbar { width: 6px; }
+  .viewport::-webkit-scrollbar-track { background: transparent; }
+  .viewport::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+
+  .stage {
+    max-width: 760px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Sculptural empty centerpiece */
+  .empty-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 26px;
+    animation: rise 360ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .empty-head.hidden { display: none; }
+
+  .hero-emblem {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-composer);
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+
+  .empty-head h1 {
+    margin: 0;
+    font-size: clamp(28px, 3.6vw, 34px);
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+    color: var(--ink);
+  }
+
+  .empty-sub {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--ink-2);
+    max-width: 48ch;
+    line-height: 1.55;
+  }
+
+  /* Composer mount: centered when empty, docked at bottom when chatting */
+  .composer-mount {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    z-index: 25;
+  }
+
+  .dock-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 28px 32px 18px;
+    background: var(--dock-fade);
+    pointer-events: none;
+    z-index: 25;
+  }
+
+  .dock-bar.hidden { display: none; }
+  .dock-bar .composer-mount { pointer-events: auto; }
+
+  .composer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px 14px 12px 20px;
+    border-radius: 20px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-composer);
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+    overflow: hidden;
+  }
+
+  .composer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      360px circle at var(--mx, 50%) var(--my, 0%),
+      var(--spotlight),
+      transparent 65%
+    );
+    opacity: 0;
+    transition: opacity 220ms ease;
+  }
+
+  .composer:hover::before,
+  .composer:focus-within::before {
+    opacity: 1;
+  }
+
+  .composer:focus-within {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-composer), 0 0 0 4px var(--accent-soft);
+  }
+
+  textarea#promptInput {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 15.5px;
+    line-height: 1.55;
+    resize: none;
+    outline: none;
+    padding: 2px 4px 4px 0;
+    min-height: 46px;
+    max-height: 180px;
+  }
+
+  textarea#promptInput::placeholder {
+    color: var(--ink-3);
+  }
+
+  .composer-foot {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 2px;
+  }
+
+  .composer-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .model-toggle-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    height: 30px;
+    padding: 0 11px;
+    border-radius: 99px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+  }
+
+  .model-toggle-pill:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+    color: var(--ink);
+  }
+
+  .model-dot {
+    width: 6.5px;
+    height: 6.5px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .composer-meta {
+    font-size: 11.5px;
+    color: var(--ink-3);
+  }
+
+  .send-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 12px;
+    border: none;
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-card);
+    transition: transform 130ms ease, opacity 150ms ease;
+  }
+
+  .send-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+  .send-btn:active { transform: scale(0.95); }
+
+  .send-btn.stop {
+    background: var(--surface-2);
+    color: var(--ink);
+    border: 1px solid var(--border-strong);
+    box-shadow: none;
+  }
+
+  /* 3 airy frosted starter tiles below composer */
+  .starter-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+    animation: rise 440ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .starter-row.hidden { display: none; }
+
+  .starter-tile {
+    text-align: left;
+    padding: 13px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-xs);
+    cursor: pointer;
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: border-color 170ms ease, box-shadow 180ms ease, transform 160ms ease;
+  }
+
+  .starter-tile:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-card);
+    transform: translateY(-2px);
+  }
+
+  .starter-tile:active { transform: translateY(0); }
+
+  .starter-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--accent);
+  }
+
+  .starter-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  .starter-desc {
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-2);
+  }
+
+  /* Message stream */
+  #chat {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 10px;
+  }
+
+  .turn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    animation: rise 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .turn.user { align-items: flex-end; }
+  .turn.bot { align-items: flex-start; }
+
+  .u-bubble {
+    max-width: min(78%, 58ch);
+    padding: 12px 17px;
+    border-radius: 18px 18px 5px 18px;
+    background: var(--user-bg);
+    color: var(--user-ink);
+    font-size: 14.5px;
+    line-height: 1.62;
+    white-space: pre-wrap;
+    word-break: break-word;
+    box-shadow: var(--shadow-card);
+  }
+
+  .b-wrap {
+    width: 100%;
+    max-width: 68ch;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .b-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .b-badge {
+    width: 22px;
+    height: 22px;
+    border-radius: 7px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-family: "Geist Mono", monospace;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  .b-tag {
+    font-family: "Geist Mono", monospace;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--ink-3);
+  }
+
+  .prose {
+    font-size: 15px;
+    line-height: 1.72;
+    color: var(--ink);
+    text-wrap: pretty;
+    word-break: break-word;
+  }
+
+  .prose > *:first-child { margin-top: 0; }
+  .prose > *:last-child { margin-bottom: 0; }
+  .prose p { margin: 0 0 13px; }
+  .prose h1, .prose h2, .prose h3 {
+    margin: 20px 0 8px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+  }
+  .prose h1 { font-size: 19px; }
+  .prose h2 { font-size: 16.5px; }
+  .prose h3 { font-size: 15px; }
+  .prose ul, .prose ol { margin: 0 0 14px; padding-left: 22px; }
+  .prose li { margin-bottom: 6px; }
+  .prose li::marker { color: var(--accent); }
+  .prose strong { font-weight: 600; }
+  .prose blockquote {
+    margin: 14px 0;
+    padding: 4px 0 4px 15px;
+    border-left: 2px solid var(--accent);
+    color: var(--ink-2);
+  }
+
+  .prose code {
+    font-family: "Geist Mono", monospace;
+    font-size: 0.86em;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 1.5px 5.5px;
+    border-radius: 6px;
+  }
+
+  .code-block {
+    margin: 14px 0;
+    border-radius: 12px;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+  }
+
+  .code-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-family: "Geist Mono", monospace;
+    font-size: 11px;
+    color: #94a3b8;
+  }
+
+  .code-head .copy-btn { color: #94a3b8; }
+  .code-head .copy-btn:hover { color: #ffffff; background: rgba(255, 255, 255, 0.08); }
+
+  .code-block pre {
+    margin: 0;
+    padding: 14px 16px;
+    overflow-x: auto;
+    font-family: "Geist Mono", monospace;
+    font-size: 12.5px;
+    line-height: 1.62;
+    color: #f1f5f9;
+  }
+
+  .code-block pre code {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font-size: inherit;
+  }
+
+  .thinking {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    color: var(--ink-3);
+  }
+
+  .pulse-dots {
+    display: inline-flex;
+    gap: 4px;
+  }
+
+  .pulse-dots span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.3;
+    animation: dotPulse 1.2s ease-in-out infinite;
+  }
+
+  .pulse-dots span:nth-child(2) { animation-delay: 0.16s; }
+  .pulse-dots span:nth-child(3) { animation-delay: 0.32s; }
+
+  @keyframes dotPulse {
+    0%, 80%, 100% { opacity: 0.25; transform: scale(0.9); }
+    40% { opacity: 1; transform: scale(1.1); }
+  }
+
+  .caret {
+    display: inline-block;
+    width: 6px;
+    height: 14px;
+    margin-left: 3px;
+    vertical-align: -2px;
+    border-radius: 2px;
+    background: var(--accent);
+    animation: blink 850ms steps(2) infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 0.9; }
+    50% { opacity: 0.15; }
+  }
+
+  .b-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 22px;
+  }
+
+  .meta {
+    font-family: "Geist Mono", monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 11px;
+    color: var(--ink-3);
+  }
+
+  .copy-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--ink-3);
+    cursor: pointer;
+    transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+
+  .copy-btn:hover {
+    background: var(--surface-hover);
+    border-color: var(--border);
+    color: var(--ink);
+  }
+
+  .err-box {
+    padding: 12px 15px;
+    border-radius: 11px;
+    background: rgba(220, 38, 38, 0.07);
+    border: 1px solid rgba(220, 38, 38, 0.22);
+    font-size: 13.5px;
+    color: var(--ink);
+  }
+
+  button:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 900px) {
+    .shell { grid-template-columns: 1fr; }
+    aside.rail { display: none; }
+    .topbar, .viewport, .dock-bar { padding-left: 16px; padding-right: 16px; }
+    .starter-row { grid-template-columns: 1fr; }
+    .composer-meta { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="shell" id="shell">
+  <aside class="rail" aria-label="Models and GPU hardware">
+    <div class="rail-head">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="3"/>
+            <circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <span class="brand-title">Private GPU</span>
+          <span class="brand-sub">Cloud Workspace</span>
+        </div>
+      </div>
+      <button type="button" class="ghost-btn" onclick="toggleRail()" title="Hide sidebar" aria-label="Hide sidebar">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <rect x="3" y="4" width="18" height="16" rx="2"/>
+          <path d="M9 4v16"/>
+        </svg>
+      </button>
+    </div>
+
+    <button type="button" class="new-btn" onclick="resetChat()">
+      <span class="new-btn-left">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M12 5v14M5 12h14"/>
+        </svg>
+        New thread
+      </span>
+      <span class="kbd">Esc</span>
+    </button>
+
+    <div class="rail-group">
+      <div class="group-head">
+        <span>Active models</span>
+        <button type="button" class="sync-btn" onclick="refreshAll()">Refresh</button>
+      </div>
+      <div class="model-stack" id="modelList"></div>
+    </div>
+
+    <div class="rail-group">
+      <div class="group-head">
+        <span>Cloud hardware</span>
+        <span>24 GB Class</span>
+      </div>
+      <div class="hw-card">
+        <div class="hw-top">
+          <div class="hw-big" id="vramBig">0.0<span>/ 22.5 GB</span></div>
+          <span class="hw-chip">NVIDIA L4</span>
+        </div>
+        <div class="vram-bar" id="vramBar"></div>
+        <div class="hw-legend" id="vramLegend"></div>
+        <div class="hw-grid">
+          <div class="hw-kv">
+            <span class="hw-k">Est. cost</span>
+            <span class="hw-v">~4&cent; / 10 min</span>
+          </div>
+          <div class="hw-kv">
+            <span class="hw-k">Laptop VRAM</span>
+            <span class="hw-v">0.0 GB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rail-foot">
+      <span class="lock-row">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="11" width="16" height="9" rx="2"/>
+          <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+        </svg>
+        127.0.0.1:11435
+      </span>
+      <span>SSH Private</span>
+    </div>
+  </aside>
+
+  <section class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="ghost-btn" id="expandRailBtn" onclick="toggleRail()" title="Show sidebar" aria-label="Show sidebar" style="display:none;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <path d="M9 4v16"/>
+          </svg>
+        </button>
+        <div class="select-wrap">
+          <select id="modelSelect" aria-label="Active model" onchange="selectModel(this.value)">
+            <option value="huihui_ai/qwen3-abliterated:14b">Qwen 3 14B</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="tps-badge" id="tpsBadge"><span id="tpsValue">0.0 tok/s</span></div>
+        <button type="button" class="status-btn" onclick="refreshAll()" title="Verify live SSH tunnel">
+          <span id="statusDot" class="beacon"></span>
+          <span id="statusText">Connecting...</span>
+        </button>
+        <div class="mode-pill" role="group" aria-label="Color mode">
+          <button type="button" class="mode-opt" id="lightBtn" onclick="applyTheme('light')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            Light
+          </button>
+          <button type="button" class="mode-opt" id="darkBtn" onclick="applyTheme('dark')">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            Dark
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="viewport is-empty" id="viewport">
+      <div class="stage">
+        <div class="empty-head" id="emptyHead">
+          <div class="hero-emblem" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3.5"/>
+              <circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h1>Private cloud inference, ready.</h1>
+          <p class="empty-sub" id="emptySub">
+            Two uncensored open-weight models loaded hot on your 24 GB cloud GPU, bridged privately over SSH.
+          </p>
+        </div>
+
+        <div id="centerMount" class="composer-mount"></div>
+
+        <div class="starter-row" id="starterRow">
+          <button type="button" class="starter-tile" onclick="useStarter(this.dataset.prompt)" data-prompt="In 4 concise bullets, explain how client-side price tampering works in a checkout API and how an engineering team tests and fixes it cleanly.">
+            <div class="starter-top">
+              <span class="starter-title">Price tampering audit</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+              </svg>
+            </div>
+            <div class="starter-desc">Checkout API flaw and the exact server-side patch.</div>
+          </button>
+
+          <button type="button" class="starter-tile" onclick="useStarter(this.dataset.prompt)" data-prompt="Write a sharp, unfiltered 5-point critique of why most AI wrapper startups lose pricing power within 12 months. Skip all fluff.">
+            <div class="starter-top">
+              <span class="starter-title">AI wrapper memo</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16M7 15V9M12 15V5M17 15v-3"/>
+              </svg>
+            </div>
+            <div class="starter-desc">Direct 5-point breakdown with zero hedging.</div>
+          </button>
+
+          <button type="button" class="starter-tile" onclick="useStarter(this.dataset.prompt)" data-prompt="Compare renting a 24 GB cloud GPU at 4 cents per 10 minutes versus buying a $3,500 local workstation. Give the exact break-even hours.">
+            <div class="starter-top">
+              <span class="starter-title">Cloud vs local math</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/>
+              </svg>
+            </div>
+            <div class="starter-desc">Break-even math at 4 cents per 10 minutes.</div>
+          </button>
+        </div>
+
+        <div id="chat" aria-live="polite"></div>
+      </div>
+    </main>
+
+    <div class="dock-bar hidden" id="dockBar">
+      <div id="dockMount" class="composer-mount"></div>
+    </div>
+  </section>
+</div>
+
+<template id="composerTpl">
+  <form class="composer" id="composerForm" onsubmit="handleSubmit(event)">
+    <textarea
+      id="promptInput"
+      rows="1"
+      placeholder="Ask anything privately on your cloud GPU..."
+      autocomplete="off"
+    ></textarea>
+    <div class="composer-foot">
+      <div class="composer-left">
+        <button type="button" class="model-toggle-pill" id="cycleModelBtn" onclick="cycleModel()" title="Click to switch active model">
+          <span class="model-dot"></span>
+          <span id="composerModelName">Qwen 3 14B</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.55">
+            <path d="M7 15l5 5 5-5M7 9l5-5 5 5"/>
+          </svg>
+        </button>
+        <span class="composer-meta">Enter to send</span>
+      </div>
+      <button type="submit" class="send-btn" id="sendBtn" aria-label="Send message">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+      </button>
+    </div>
+  </form>
+</template>
+
+<script>
+const API = "http://127.0.0.1:11435";
+const TOTAL_GPU_GIB = 22.5;
+
+const shellEl = document.getElementById("shell");
+const expandRailBtn = document.getElementById("expandRailBtn");
+const viewportEl = document.getElementById("viewport");
+const emptyHeadEl = document.getElementById("emptyHead");
+const emptySubEl = document.getElementById("emptySub");
+const starterRowEl = document.getElementById("starterRow");
+const centerMountEl = document.getElementById("centerMount");
+const dockBarEl = document.getElementById("dockBar");
+const dockMountEl = document.getElementById("dockMount");
+const chatEl = document.getElementById("chat");
+const dotEl = document.getElementById("statusDot");
+const statusTextEl = document.getElementById("statusText");
+const modelSelectEl = document.getElementById("modelSelect");
+const modelListEl = document.getElementById("modelList");
+const vramBigEl = document.getElementById("vramBig");
+const vramBarEl = document.getElementById("vramBar");
+const vramLegendEl = document.getElementById("vramLegend");
+const tpsBadgeEl = document.getElementById("tpsBadge");
+const tpsValueEl = document.getElementById("tpsValue");
+
+centerMountEl.appendChild(document.getElementById("composerTpl").content.cloneNode(true));
+const composerFormEl = document.getElementById("composerForm");
+const inputEl = document.getElementById("promptInput");
+const sendBtnEl = document.getElementById("sendBtn");
+const composerModelNameEl = document.getElementById("composerModelName");
+
+let historyMessages = [];
+let activeController = null;
+let installedModels = [];
+let loadedVramMap = {};
+let modelCapabilities = {};
+
+function shortModelName(name) {
+  if (!name) return "model";
+  const parts = name.split("/");
+  return parts[parts.length - 1];
+}
+
+function prettyModelTitle(name) {
+  if (/qwen3-abliterated:14b/i.test(name)) return "Qwen 3 14B";
+  if (/dolphin-llama3:8b/i.test(name)) return "Dolphin Llama 3 8B";
+  return shortModelName(name);
+}
+
+function tinyModelLabel(name) {
+  if (/qwen3-abliterated:14b/i.test(name)) return "Qwen 14B";
+  if (/dolphin-llama3:8b/i.test(name)) return "Dolphin 8B";
+  return shortModelName(name);
+}
+
+function modelBadgeLetter(name) {
+  const pretty = prettyModelTitle(name).trim();
+  return pretty ? pretty[0].toUpperCase() : "M";
+}
+
+function modelSupportsThinking(name) {
+  const caps = modelCapabilities[name];
+  if (Array.isArray(caps)) return caps.includes("thinking");
+  return /qwen3|deepseek-r1|qwq/i.test(name || "");
+}
+
+function formatGiB(bytes) {
+  if (!bytes) return "0.0 GB";
+  return (bytes / (1024 ** 3)).toFixed(1) + " GB";
+}
+
+function formatDiskGB(bytes) {
+  if (!bytes) return "";
+  return (bytes / 1e9).toFixed(1) + " GB";
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function renderInline(text) {
+  let out = escapeHtml(text);
+  out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
+  out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  out = out.replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, "$1<em>$2</em>");
+  return out;
+}
+
+function renderMarkdown(raw) {
+  if (!raw) return "";
+  const blocks = [];
+  const fenced = raw.split(/```/);
+
+  for (let i = 0; i < fenced.length; i++) {
+    if (i % 2 === 1) {
+      const lines = fenced[i].split("\n");
+      const lang = (lines[0] || "").trim() || "code";
+      const body = lines.slice(1).join("\n").replace(/\n+$/, "");
+      const codeId = "cb_" + Math.random().toString(36).slice(2, 9);
+      blocks.push(
+        `<div class="code-block">` +
+          `<div class="code-head"><span>${escapeHtml(lang)}</span><button type="button" class="copy-btn" onclick="copyCode('${codeId}', this)">Copy</button></div>` +
+          `<pre><code id="${codeId}">${escapeHtml(body)}</code></pre>` +
+        `</div>`
+      );
+      continue;
+    }
+
+    const lines = fenced[i].split("\n");
+    let html = "";
+    let listType = null;
+    const closeList = () => { if (listType) { html += `</${listType}>`; listType = null; } };
+
+    for (let idx = 0; idx < lines.length; idx++) {
+      const trimmed = lines[idx].trim();
+      if (!trimmed) {
+        let nextNonEmpty = "";
+        for (let j = idx + 1; j < lines.length; j++) {
+          if (lines[j].trim()) { nextNonEmpty = lines[j].trim(); break; }
+        }
+        const staysUl = listType === "ul" && /^[-*]\s+/.test(nextNonEmpty);
+        const staysOl = listType === "ol" && /^\d+\.\s+/.test(nextNonEmpty);
+        if (!staysUl && !staysOl) closeList();
+        continue;
+      }
+
+      const hMatch = trimmed.match(/^(#{1,3})\s+(.*)$/);
+      if (hMatch) {
+        closeList();
+        html += `<h${hMatch[1].length}>${renderInline(hMatch[2])}</h${hMatch[1].length}>`;
+        continue;
+      }
+
+      const ulMatch = trimmed.match(/^[-*]\s+(.*)$/);
+      if (ulMatch) {
+        if (listType !== "ul") { closeList(); html += "<ul>"; listType = "ul"; }
+        html += `<li>${renderInline(ulMatch[1])}</li>`;
+        continue;
+      }
+
+      const olMatch = trimmed.match(/^\d+\.\s+(.*)$/);
+      if (olMatch) {
+        if (listType !== "ol") { closeList(); html += "<ol>"; listType = "ol"; }
+        html += `<li>${renderInline(olMatch[1])}</li>`;
+        continue;
+      }
+
+      const bqMatch = trimmed.match(/^>\s?(.*)$/);
+      if (bqMatch) {
+        closeList();
+        html += `<blockquote>${renderInline(bqMatch[1])}</blockquote>`;
+        continue;
+      }
+
+      closeList();
+      html += `<p>${renderInline(trimmed)}</p>`;
+    }
+    closeList();
+    blocks.push(html);
+  }
+  return blocks.join("");
+}
+
+function copyCode(id, btn) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  navigator.clipboard.writeText(el.textContent || "").then(() => {
+    btn.textContent = "Copied";
+    setTimeout(() => { btn.textContent = "Copy"; }, 1400);
+  });
+}
+
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = "Copied";
+    setTimeout(() => { btn.textContent = "Copy"; }, 1400);
+  });
+}
+
+function autoResize() {
+  inputEl.style.height = "auto";
+  inputEl.style.height = Math.min(inputEl.scrollHeight, 180) + "px";
+}
+
+function scrollToBottom() {
+  viewportEl.scrollTop = viewportEl.scrollHeight;
+}
+
+function enterChatLayout() {
+  if (!viewportEl.classList.contains("is-empty")) return;
+  viewportEl.classList.remove("is-empty");
+  emptyHeadEl.classList.add("hidden");
+  starterRowEl.classList.add("hidden");
+  dockMountEl.appendChild(composerFormEl);
+  dockBarEl.classList.remove("hidden");
+}
+
+function enterEmptyLayout() {
+  viewportEl.classList.add("is-empty");
+  emptyHeadEl.classList.remove("hidden");
+  starterRowEl.classList.remove("hidden");
+  centerMountEl.appendChild(composerFormEl);
+  dockBarEl.classList.add("hidden");
+}
+
+function toggleRail() {
+  const collapsed = shellEl.classList.toggle("collapsed");
+  expandRailBtn.style.display = collapsed ? "grid" : "none";
+}
+
+function setStreamingUI(isStreaming) {
+  if (isStreaming) {
+    sendBtnEl.classList.add("stop");
+    sendBtnEl.setAttribute("aria-label", "Stop generation");
+    sendBtnEl.innerHTML = `<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="2.5"/></svg>`;
+  } else {
+    sendBtnEl.classList.remove("stop");
+    sendBtnEl.setAttribute("aria-label", "Send message");
+    sendBtnEl.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>`;
+  }
+}
+
+function selectModel(name) {
+  if (!name) return;
+  modelSelectEl.value = name;
+  composerModelNameEl.textContent = prettyModelTitle(name);
+  renderSidebarModels();
+}
+
+function cycleModel() {
+  if (installedModels.length < 2) return;
+  const idx = installedModels.findIndex(m => m.name === modelSelectEl.value);
+  const next = installedModels[(idx + 1) % installedModels.length];
+  selectModel(next.name);
+}
+
+function renderSidebarModels() {
+  const current = modelSelectEl.value;
+  if (!installedModels.length) {
+    modelListEl.innerHTML = `<div style="padding:8px 6px;font-size:12px;color:var(--ink-3);">No models detected</div>`;
+    return;
+  }
+
+  modelListEl.innerHTML = installedModels.map((m) => {
+    const isActive = m.name === current;
+    const vramBytes = loadedVramMap[m.name] || 0;
+    const param = (m.details && m.details.parameter_size) ? m.details.parameter_size : "";
+    const quant = (m.details && m.details.quantization_level) ? m.details.quantization_level : "";
+    const subLeft = [param, quant].filter(Boolean).join(" · ") || formatDiskGB(m.size);
+    const subRight = vramBytes ? formatGiB(vramBytes) : formatDiskGB(m.size);
+    const tag = vramBytes
+      ? `<span class="m-pill hot">HOT</span>`
+      : `<span class="m-pill cold">READY</span>`;
+
+    return (
+      `<button type="button" class="m-card ${isActive ? "active" : ""}" onclick="selectModel('${escapeHtml(m.name)}')">` +
+        `<div class="m-top"><span class="m-name">${escapeHtml(prettyModelTitle(m.name))}</span>${tag}</div>` +
+        `<div class="m-sub"><span>${escapeHtml(subLeft)}</span><span>${escapeHtml(subRight)}</span></div>` +
+      `</button>`
+    );
+  }).join("");
+}
+
+function renderVram(psModels) {
+  let totalBytes = 0;
+  const segs = [];
+  const legend = [];
+
+  (psModels || []).forEach((pm, idx) => {
+    const v = pm.size_vram || 0;
+    totalBytes += v;
+    const pct = Math.min(100, (v / (TOTAL_GPU_GIB * (1024 ** 3))) * 100);
+    segs.push(`<div class="vram-seg s${idx % 2}" style="width:${pct.toFixed(1)}%"></div>`);
+    legend.push(
+      `<span class="hw-legend-item">` +
+        `<span class="swatch" style="background:var(--seg-${(idx % 2) + 1})"></span>` +
+        `${escapeHtml(tinyModelLabel(pm.name))} ${(v / (1024 ** 3)).toFixed(1)}G` +
+      `</span>`
+    );
+  });
+
+  vramBarEl.innerHTML = segs.join("");
+  vramLegendEl.innerHTML = legend.join("");
+  const totalGiB = (totalBytes / (1024 ** 3)).toFixed(1);
+  vramBigEl.innerHTML = `${totalGiB}<span>/ ${TOTAL_GPU_GIB} GB</span>`;
+}
+
+async function refreshTelemetryOnly() {
+  try {
+    const r = await fetch(API + "/api/ps", { cache: "no-store" });
+    if (!r.ok) return;
+    const d = await r.json();
+    const psModels = d.models || [];
+    loadedVramMap = {};
+    for (const pm of psModels) loadedVramMap[pm.name] = pm.size_vram || 0;
+    renderVram(psModels);
+    renderSidebarModels();
+  } catch {}
+}
+
+async function refreshAll() {
+  dotEl.className = "beacon";
+  statusTextEl.textContent = "Connecting...";
+  try {
+    const [tagsRes, psRes] = await Promise.all([
+      fetch(API + "/api/tags", { cache: "no-store" }),
+      fetch(API + "/api/ps", { cache: "no-store" }).catch(() => null)
+    ]);
+    if (!tagsRes.ok) throw new Error("HTTP " + tagsRes.status);
+    const tagsData = await tagsRes.json();
+    const psData = (psRes && psRes.ok) ? await psRes.json() : { models: [] };
+
+    installedModels = tagsData.models || [];
+    modelCapabilities = {};
+    for (const m of installedModels) {
+      if (Array.isArray(m.capabilities)) modelCapabilities[m.name] = m.capabilities;
+    }
+
+    loadedVramMap = {};
+    for (const pm of (psData.models || [])) {
+      loadedVramMap[pm.name] = pm.size_vram || 0;
+    }
+
+    const current = modelSelectEl.value;
+    if (installedModels.length) {
+      modelSelectEl.innerHTML = installedModels
+        .map((m) => `<option value="${escapeHtml(m.name)}">${escapeHtml(prettyModelTitle(m.name))}</option>`)
+        .join("");
+      const exists = installedModels.some(m => m.name === current);
+      modelSelectEl.value = exists ? current : installedModels[0].name;
+      composerModelNameEl.textContent = prettyModelTitle(modelSelectEl.value);
+    }
+
+    renderSidebarModels();
+    renderVram(psData.models || []);
+
+    const hotCount = (psData.models || []).length;
+    dotEl.className = "beacon online";
+    statusTextEl.textContent = hotCount > 1 ? `Live · ${hotCount} models hot` : "Live · Private tunnel";
+    if (installedModels.length > 1) {
+      emptySubEl.textContent = `${installedModels.length} uncensored open-weight models loaded hot on your 24 GB cloud GPU, bridged privately over SSH.`;
+    }
+  } catch (err) {
+    dotEl.className = "beacon offline";
+    statusTextEl.textContent = "Offline · Retry";
+    vramBigEl.innerHTML = `0.0<span>/ ${TOTAL_GPU_GIB} GB</span>`;
+  }
+}
+
+function appendUserMessage(text) {
+  enterChatLayout();
+  const turn = document.createElement("article");
+  turn.className = "turn user";
+  const bubble = document.createElement("div");
+  bubble.className = "u-bubble";
+  bubble.textContent = text;
+  turn.appendChild(bubble);
+  chatEl.appendChild(turn);
+  scrollToBottom();
+}
+
+function appendBotShell(modelName) {
+  const turn = document.createElement("article");
+  turn.className = "turn bot";
+
+  const wrap = document.createElement("div");
+  wrap.className = "b-wrap";
+
+  const head = document.createElement("div");
+  head.className = "b-head";
+  head.innerHTML =
+    `<span class="b-badge">${escapeHtml(modelBadgeLetter(modelName))}</span>` +
+    `<span>${escapeHtml(prettyModelTitle(modelName))}</span>` +
+    `<span class="b-tag">${escapeHtml(shortModelName(modelName))}</span>`;
+
+  const prose = document.createElement("div");
+  prose.className = "prose";
+  prose.innerHTML = `<div class="thinking"><span class="pulse-dots"><span></span><span></span><span></span></span><span>Streaming from cloud GPU</span></div>`;
+
+  const foot = document.createElement("div");
+  foot.className = "b-foot";
+
+  const meta = document.createElement("span");
+  meta.className = "meta";
+
+  const copyBtn = document.createElement("button");
+  copyBtn.type = "button";
+  copyBtn.className = "copy-btn";
+  copyBtn.textContent = "Copy";
+  copyBtn.style.visibility = "hidden";
+
+  foot.appendChild(meta);
+  foot.appendChild(copyBtn);
+  wrap.appendChild(head);
+  wrap.appendChild(prose);
+  wrap.appendChild(foot);
+  turn.appendChild(wrap);
+  chatEl.appendChild(turn);
+  scrollToBottom();
+
+  return { prose, meta, copyBtn };
+}
+
+function handleSubmit(e) {
+  e.preventDefault();
+  if (activeController) {
+    activeController.abort();
+    return;
+  }
+  sendPrompt(inputEl.value);
+}
+
+function useStarter(promptText) {
+  inputEl.value = promptText;
+  autoResize();
+  sendPrompt(promptText);
+}
+
+async function sendPrompt(rawText) {
+  const text = (rawText || "").trim();
+  if (!text) return;
+
+  inputEl.value = "";
+  autoResize();
+  appendUserMessage(text);
+
+  const model = modelSelectEl.value;
+  historyMessages.push({ role: "user", content: text });
+
+  const { prose, meta, copyBtn } = appendBotShell(model);
+  const t0 = performance.now();
+  let fullText = "";
+  let evalCount = 0;
+  let evalDuration = 0;
+
+  activeController = new AbortController();
+  setStreamingUI(true);
+
+  try {
+    const buildPayload = (includeThink) => {
+      const p = {
+        model,
+        messages: historyMessages,
+        stream: true,
+        keep_alive: "30m"
+      };
+      if (includeThink) p.think = false;
+      return p;
+    };
+
+    const wantThinkFalse = modelSupportsThinking(model);
+    let resp = await fetch(API + "/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      signal: activeController.signal,
+      body: JSON.stringify(buildPayload(wantThinkFalse))
+    });
+
+    if (resp.status === 400 && wantThinkFalse) {
+      const errText = await resp.text().catch(() => "");
+      if (/think/i.test(errText)) {
+        modelCapabilities[model] = (modelCapabilities[model] || []).filter(c => c !== "thinking");
+        resp = await fetch(API + "/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          signal: activeController.signal,
+          body: JSON.stringify(buildPayload(false))
+        });
+      } else {
+        throw new Error(errText || "Server returned HTTP 400");
+      }
+    }
+
+    if (!resp.ok || !resp.body) {
+      throw new Error("Server returned HTTP " + resp.status);
+    }
+
+    const reader = resp.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      const lines = buffer.split("\n");
+      buffer = lines.pop() || "";
+
+      for (const line of lines) {
+        if (!line.trim()) continue;
+        let chunk;
+        try { chunk = JSON.parse(line); } catch { continue; }
+        if (chunk.message && chunk.message.content) {
+          fullText += chunk.message.content;
+          prose.innerHTML = renderMarkdown(fullText) + `<span class="caret"></span>`;
+          scrollToBottom();
+        }
+        if (chunk.done) {
+          evalCount = chunk.eval_count || 0;
+          evalDuration = chunk.eval_duration || 0;
+        }
+      }
+    }
+
+    const cleanText = fullText.trim();
+    prose.innerHTML = renderMarkdown(cleanText || "(No response returned.)");
+    if (cleanText) {
+      historyMessages.push({ role: "assistant", content: cleanText });
+      copyBtn.style.visibility = "visible";
+      copyBtn.onclick = () => copyText(cleanText, copyBtn);
+    }
+
+    const sec = ((performance.now() - t0) / 1000).toFixed(1);
+    const tps = evalDuration ? (evalCount / (evalDuration / 1e9)).toFixed(1) : null;
+    if (tps) {
+      meta.textContent = `${evalCount} tokens · ${tps} tok/s · ${sec}s`;
+      tpsValueEl.textContent = `${tps} tok/s`;
+      tpsBadgeEl.classList.add("visible");
+    } else {
+      meta.textContent = `${sec}s`;
+    }
+    refreshTelemetryOnly();
+  } catch (err) {
+    if (err.name === "AbortError") {
+      const partial = fullText.trim();
+      prose.innerHTML = partial
+        ? renderMarkdown(partial)
+        : `<p style="color:var(--ink-3)">Generation stopped.</p>`;
+      if (partial) {
+        historyMessages.push({ role: "assistant", content: partial });
+        copyBtn.style.visibility = "visible";
+        copyBtn.onclick = () => copyText(partial, copyBtn);
+      }
+      meta.textContent = "Stopped";
+    } else {
+      historyMessages.pop();
+      prose.innerHTML = `<div class="err-box">Could not reach localhost:11435. Verify the cloud GPU session is active and click the status pill to retry.</div>`;
+      dotEl.className = "beacon offline";
+      statusTextEl.textContent = "Offline · Retry";
+    }
+  } finally {
+    activeController = null;
+    setStreamingUI(false);
+    scrollToBottom();
+    inputEl.focus();
+  }
+}
+
+function resetChat() {
+  if (activeController) activeController.abort();
+  historyMessages = [];
+  chatEl.innerHTML = "";
+  enterEmptyLayout();
+  inputEl.focus();
+}
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  localStorage.setItem("gpu_workspace_theme", theme);
+  document.getElementById("lightBtn").classList.toggle("active", theme === "light");
+  document.getElementById("darkBtn").classList.toggle("active", theme === "dark");
+}
+
+composerFormEl.addEventListener("pointermove", (e) => {
+  const rect = composerFormEl.getBoundingClientRect();
+  composerFormEl.style.setProperty("--mx", (e.clientX - rect.left) + "px");
+  composerFormEl.style.setProperty("--my", (e.clientY - rect.top) + "px");
+});
+
+inputEl.addEventListener("input", autoResize);
+inputEl.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) {
+    e.preventDefault();
+    if (!activeController) sendPrompt(inputEl.value);
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !activeController && document.activeElement !== inputEl) {
+    resetChat();
+  }
+});
+
+applyTheme(localStorage.getItem("gpu_workspace_theme") || "light");
+refreshAll();
+inputEl.focus();
+</script>
+</body>
+</html>
