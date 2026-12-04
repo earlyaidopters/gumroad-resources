@@ -1,6 +1,5 @@
 """
-Use Case 1: Give Your Agent a Cloud GPU
-Quick 5-second GPU verification & speedup benchmark run remotely on Google Colab via `colab run --gpu L4`.
+Quick 5-second GPU verification and speedup benchmark run remotely on Google Colab via `colab run --gpu T4 scripts/gpu_speed_test.py`.
 """
 import subprocess
 import time

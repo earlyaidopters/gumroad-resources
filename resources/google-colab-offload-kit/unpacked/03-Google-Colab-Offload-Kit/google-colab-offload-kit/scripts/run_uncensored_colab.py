@@ -1,9 +1,9 @@
 """
-Use Case 2: Heavy Uncensored Open-Weight Models on Google Colab GPU (Zero Local RAM/VRAM Used)
-Spins up a Colab L4 (24GB VRAM) or T4 (15GB VRAM) GPU, installs Ollama inside the remote VM,
-pulls an uncensored/abliterated open-weight model, runs a real timed GPU inference benchmark
-with VRAM telemetry, saves the receipt JSON, and prints the exact `colab url --open` + `colab ssh`
-tunnel command if `--keep` is passed for live filming!
+Private Uncensored Open-Weight Models on a Google Colab Cloud GPU (Zero Local VRAM Used)
+Spins up a Colab L4 (24 GB VRAM) or T4 (15 GB VRAM) GPU, installs Ollama inside the remote VM,
+pulls an abliterated open-weight model, runs a timed GPU inference benchmark with VRAM telemetry,
+saves uncensored_receipt.json, and prints the Colab dashboard URL plus SSH tunnel command
+when `--keep` is passed for live chat.
 """
 import argparse
 import json
@@ -148,11 +148,12 @@ def main():
 
         if args.keep:
             url = subprocess.run(["colab", "url", "-s", args.session], capture_output=True, text=True).stdout.strip()
-            print("\n=== LIVE SESSION KEPT OPEN FOR FILMING ===")
+            print("\n=== LIVE SESSION READY FOR PRIVATE CHAT ===")
             print("Open Colab Browser UI:", url)
-            print(f"Connect local chat UI via SSH tunnel:")
-            print(f"  ssh -o ProxyCommand='colab ssh -s {args.session} --proxy-mode' -L 11434:127.0.0.1:11434 root@colab -N")
-            print(f"When done, run: colab stop -s {args.session}")
+            print("Connect local scripts/chat_ui.html via SSH tunnel (uses local port 11435 to avoid clashing with local Ollama):")
+            print(f"  ssh -f -N -o StrictHostKeyChecking=no -o ExitOnForwardFailure=yes -o ProxyCommand='colab ssh -s {args.session} --proxy-mode' -L 11435:127.0.0.1:11434 root@colab")
+            print("Verify tunnel: curl -s http://127.0.0.1:11435/api/tags")
+            print(f"When finished, shut down the cloud GPU: colab stop -s {args.session}")
     finally:
         if not args.keep:
             subprocess.run(["colab", "stop", "-s", args.session], capture_output=True)

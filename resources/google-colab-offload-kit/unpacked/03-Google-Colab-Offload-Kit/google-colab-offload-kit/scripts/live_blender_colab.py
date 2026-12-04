@@ -1,12 +1,11 @@
 """
-Turnkey Demo 3A: Live 5-Second (120-Frame, 24fps) 3D Blender Animation on Google Colab GPU
-Uses battle-tested Blender 5.2.1 LTS Cycles OPTIX setup (no local Mac GPU/CPU needed):
+Headless 3D Blender Animation on a Google Colab Cloud GPU (5 Seconds, 120 Frames at 24 fps)
+Runs Blender 5.2.1 LTS with Cycles OptiX remotely so your laptop stays silent:
 - Boots a starter Google Colab GPU (Tesla T4)
-- Installs Blender 5.2.1 LTS if not cached
-- Renders 120 animated frames (5s @ 24fps) of a flat architectural blueprint physically rising
-  into a warm modern coffee shop with smooth camera dolly-in
-- Encodes live_coffee_shop_3d.mp4 on Colab, downloads it locally, stops the GPU cleanly
-- Prints a clean Markdown summary table (Prompt | Frames | Render Time | Cost in Cents)
+- Downloads Blender 5.2.1 LTS on the remote VM if not cached
+- Renders 120 animated frames of an architectural blueprint rising into a modern coffee shop
+- Encodes live_coffee_shop_3d.mp4 on Colab, downloads it locally, shuts down the GPU cleanly
+- Prints a Markdown summary table (Prompt | Frames Rendered | Render Time | Total Cloud Time | Estimated Cost)
 """
 import argparse
 import os

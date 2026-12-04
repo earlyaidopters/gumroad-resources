@@ -1,13 +1,12 @@
 """
-Turnkey Demo 2: Batch Media Transcription + GPU Video Export on Google Colab
-Automatically scans ./raw_recordings/, uploads every audio/video file to a Google Colab cloud GPU,
-transcribes each clip with OpenAI Whisper large-v3-turbo, runs a hardware GPU 1080p export test,
-downloads every clean .srt transcript into ./finished_media/, shuts down the cloud GPU cleanly,
-and prints a plain-English summary table with exact timing and cost in cents.
+Batch Audio & Video Transcription on a Google Colab Cloud GPU
+Scans ./raw_recordings/ for audio/video files (.mp3, .wav, .m4a, .mp4, .mov, .mkv, .flac, .ogg, .webm),
+uploads them to a Google Colab cloud GPU, transcribes each file with OpenAI Whisper large-v3-turbo,
+downloads clean .srt subtitle files plus batch_receipt.json into ./finished_media/, shuts down the
+cloud GPU cleanly, and prints a summary table with speed and estimated cost in cents.
 """
 import argparse
 import glob
-import json
 import os
 import subprocess
 import sys
@@ -16,10 +15,23 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW_DIR = os.path.join(BASE_DIR, "raw_recordings")
 OUT_DIR = os.path.join(BASE_DIR, "finished_media")
 
+MEDIA_EXTS = {".mp3", ".wav", ".m4a", ".mp4", ".mov", ".mkv", ".flac", ".ogg", ".webm", ".aac"}
+
+
+def list_media_files(folder):
+    matches = []
+    for p in sorted(glob.glob(os.path.join(folder, "*"))):
+        if os.path.isfile(p) and os.path.splitext(p)[1].lower() in MEDIA_EXTS:
+            matches.append(p)
+    return matches
+
+
 REMOTE_SCRIPT = r'''
 import glob, json, os, subprocess, time
 import numpy as np, torch
 from transformers import AutoModelForSpeechSeq2Seq, AutoProcessor, pipeline
+
+MEDIA_EXTS = {".mp3", ".wav", ".m4a", ".mp4", ".mov", ".mkv", ".flac", ".ogg", ".webm", ".aac"}
 
 def sh(cmd):
     r = subprocess.run(cmd, shell=True, text=True, capture_output=True)
@@ -29,9 +41,12 @@ def sh(cmd):
 
 t_start = time.time()
 gpu = sh("nvidia-smi --query-gpu=name,memory.total --format=csv,noheader").stdout.strip()
-files = sorted(glob.glob("/content/raw_recordings/*"))
+files = [
+    p for p in sorted(glob.glob("/content/raw_recordings/*"))
+    if os.path.isfile(p) and os.path.splitext(p)[1].lower() in MEDIA_EXTS
+]
 if not files:
-    raise RuntimeError("No files found in /content/raw_recordings")
+    raise RuntimeError("No supported audio/video files found in /content/raw_recordings")
 
 model_id = "openai/whisper-large-v3-turbo"
 model = AutoModelForSpeechSeq2Seq.from_pretrained(model_id, torch_dtype=torch.float16, low_cpu_mem_usage=True).to("cuda")
@@ -91,18 +106,6 @@ for path in files:
         "srt_file": f"{stem}.srt",
     })
 
-# GPU 1080p60 export benchmark
-t_enc = time.time()
-nv = subprocess.run("ffmpeg -hide_banner -encoders | grep h264_nvenc", shell=True, capture_output=True, text=True)
-enc = "h264_nvenc" if nv.returncode == 0 else "libx264"
-try:
-    sh(f"ffmpeg -y -f lavfi -i testsrc2=size=1920x1080:rate=60:duration=20 -pix_fmt yuv420p -c:v {enc} -b:v 8M /content/finished_media/gpu_export_1080p.mp4")
-except RuntimeError:
-    enc = "libx264"
-    t_enc = time.time()
-    sh(f"ffmpeg -y -f lavfi -i testsrc2=size=1920x1080:rate=60:duration=20 -pix_fmt yuv420p -c:v {enc} -b:v 8M /content/finished_media/gpu_export_1080p.mp4")
-enc_s = round(time.time() - t_enc, 2)
-
 wall_s = round(time.time() - t_start, 1)
 gpu_upper = gpu.upper()
 if "L4" in gpu_upper:
@@ -113,7 +116,7 @@ elif "H100" in gpu_upper:
     cu_per_hr = 11.77
 else:
     cu_per_hr = 1.24
-# Google PAYG 1P rate: 100 CU = $9.99 -> 1 CU = 9.99 cents
+# Google PAYG rate: 100 CU = $9.99 -> 1 CU = 9.99 cents
 cents = round((wall_s / 3600.0) * cu_per_hr * 9.99, 2)
 
 receipt = {
@@ -123,8 +126,6 @@ receipt = {
     "total_audio_s": round(total_audio_s, 1),
     "total_transcribe_s": round(total_tx_s, 2),
     "avg_speed_x": round(total_audio_s / max(total_tx_s, 0.01), 1),
-    "gpu_export_encoder": enc,
-    "gpu_export_20s_sec": enc_s,
     "total_wall_s": wall_s,
     "est_cost_cents": cents,
 }
@@ -147,9 +148,13 @@ def main():
     ap.add_argument("--session", default="media-batch")
     args = ap.parse_args()
 
-    inputs = sorted(glob.glob(os.path.join(args.input_dir, "*")))
+    inputs = list_media_files(args.input_dir)
     if not inputs:
-        print(f"No media files found in {args.input_dir}", file=sys.stderr)
+        print(
+            f"No supported media files ({', '.join(sorted(MEDIA_EXTS))}) found in {args.input_dir}. "
+            "Drop one or more recordings into raw_recordings/ and run again.",
+            file=sys.stderr,
+        )
         sys.exit(1)
 
     os.makedirs(args.output_dir, exist_ok=True)
@@ -180,7 +185,6 @@ def main():
         for p in inputs:
             stem = os.path.splitext(os.path.basename(p))[0]
             subprocess.run(["colab", "download", "-s", args.session, f"/content/finished_media/{stem}.srt", os.path.join(args.output_dir, f"{stem}.srt")], check=True)
-        subprocess.run(["colab", "download", "-s", args.session, "/content/finished_media/gpu_export_1080p.mp4", os.path.join(args.output_dir, "gpu_export_1080p.mp4")], check=True)
         subprocess.run(["colab", "download", "-s", args.session, "/content/finished_media/batch_receipt.json", os.path.join(args.output_dir, "batch_receipt.json")], check=True)
         os.remove(remote_py)
     finally:
