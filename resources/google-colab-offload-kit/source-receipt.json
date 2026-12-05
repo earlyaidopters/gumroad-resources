@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "product_id": "_B2WfHKffFWF52TQ0-OD1Q==",
+  "fingerprint": "d15f08bd35fa2bdd64d808ccfbfd95770d740b748e350576a6a661f46c6b6f1a",
+  "source_saved_at": "2026-12-05T05:15:44.173411+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "01-Google-Colab-Offload-Guide.pdf",
+      "source_sha256": "c270b3786012e45294d1dc51fabf46aabe0127a5feae7cb45b731c69a91a5437",
+      "mirrored_sha256": "c270b3786012e45294d1dc51fabf46aabe0127a5feae7cb45b731c69a91a5437",
+      "status": "downloaded"
+    },
+    {
+      "file": "02-All-Prompts-Copy-Paste.txt",
+      "source_sha256": "e8669479e9ba4f355f97bf532d2fbbfaddb5a0434f315f144f4e20178f3e3138",
+      "mirrored_sha256": "e8669479e9ba4f355f97bf532d2fbbfaddb5a0434f315f144f4e20178f3e3138",
+      "status": "downloaded"
+    },
+    {
+      "file": "03-Google-Colab-Offload-Kit.zip",
+      "source_sha256": "86a856be8733fa09b3cf01cf9069e86ee52b718112a36388c749d4b9aa82d2df",
+      "mirrored_sha256": "86a856be8733fa09b3cf01cf9069e86ee52b718112a36388c749d4b9aa82d2df",
+      "status": "downloaded"
+    }
+  ]
+}
