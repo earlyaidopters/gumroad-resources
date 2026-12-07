@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**212 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**214 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 07, 2026 at 03:26 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47779927953) · 212/212 published resources accounted for; 384 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 07, 2026 at 11:30 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47866663488) · 214/214 published resources accounted for; 388 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,6 +15,8 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+|  | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
+|  | [10 Claude Code Tools Worth a First Run](resources/10-claude-code-tools-worth-a-first-run/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links) |
 | <a href="https://youtu.be/nOk4XbwZvwE"><img src="https://i.ytimg.com/vi/nOk4XbwZvwE/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | [▶ Watch](https://youtu.be/nOk4XbwZvwE) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
 |  | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 |  | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
@@ -23,8 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 | <a href="https://youtu.be/ekzc-mCrtdQ"><img src="https://i.ytimg.com/vi/ekzc-mCrtdQ/maxresdefault.jpg" width="200"></a> | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 | <a href="https://youtu.be/3tBcdC3UmSo"><img src="https://i.ytimg.com/vi/3tBcdC3UmSo/maxresdefault.jpg" width="200"></a> | [Claude + Gemini Workflow Kit](resources/claude-gemini-workflow-kit/) | [▶ Watch](https://youtu.be/3tBcdC3UmSo) | [Gumroad](https://markkashef.gumroad.com/l/claude-gemini-workflow-kit) |
 | <a href="https://youtu.be/jfC6_biJ4Q8"><img src="https://i.ytimg.com/vi/jfC6_biJ4Q8/maxresdefault.jpg" width="200"></a> | [Uncensor Your Own AI with /unlock](resources/uncensor-your-own-ai-with-unlock/) | [▶ Watch](https://youtu.be/jfC6_biJ4Q8) | [Gumroad](https://markkashef.gumroad.com/l/unlock-skill) |
-| <a href="https://markkashef.gumroad.com/l/sf-ig-paperclip-company"><img src="https://public-files.gumroad.com/qxuf2zvofj980xf081gtc9uemg8p" width="200"></a> | [Set Up Your First Paperclip Agent](resources/set-up-your-first-paperclip-agent/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-paperclip-company) |
-| <a href="https://youtu.be/5cZontQjBH4"><img src="https://i.ytimg.com/vi/5cZontQjBH4/maxresdefault.jpg" width="200"></a> | [Build Your Bot with Fable](resources/lil-token-build-your-own-little-sidekick/) | [▶ Watch](https://youtu.be/5cZontQjBH4) | [Gumroad](https://markkashef.gumroad.com/l/lil-token-build-kit) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (82)
+- [Other](#other) (84)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,8 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | Pick one of the seven skills from the reel and try it on a small project. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
+| [10 Claude Code Tools Worth a First Run](resources/10-claude-code-tools-worth-a-first-run/) | Find the original install pages for all ten tools from the reel. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links) |
 | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | If you already pay for a Google AI plan (AI Plus, AI Pro, or Ultra), Google quietly bundles cloud NVIDIA GPU time worth roughly your entire monthly… | [▶ Watch](https://youtu.be/nOk4XbwZvwE) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
 | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | Make one website preview that shows a business owner a specific improvement. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | Turn a spare Android phone into a desk panel for the computer you already use. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |

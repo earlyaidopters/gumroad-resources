@@ -1,0 +1,34 @@
+{
+  "name": "7 Claude Code Skills to Try on One Project",
+  "external_id": "waTMYxcKmY4N0uyNd6KaRQ==",
+  "permalink": "sf-ig-seven-claude-code-skills",
+  "unique_permalink": "sf-ig-seven-claude-code-skills",
+  "custom_permalink": "sf-ig-seven-claude-code-skills",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Pick one of the seven skills from the reel and try it on a small project. The guide pairs upstream install directions with a concrete first task, from checking a landing page to reviewing code you own.\n\nIncludes a mobile-friendly PDF and a Markdown copy for easy command copying. Free download.",
+  "files": [
+    {
+      "file": "seven-claude-code-skills.pdf",
+      "source_revision": "11a8a5a83009ef7462fde931ca234e0792409e7084e761dd0a27d3f62036521f",
+      "expected_bytes": 5990,
+      "status": "downloaded",
+      "bytes": 5990,
+      "source_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e",
+      "local_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e"
+    },
+    {
+      "file": "seven-claude-code-skills.md",
+      "source_revision": "535ff3cf34048252c95b03b8d50d5740281b9ad7c3953145393992c0f4ad63ec",
+      "expected_bytes": 2340,
+      "status": "downloaded",
+      "bytes": 2340,
+      "source_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943",
+      "local_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943"
+    }
+  ],
+  "has_rich_content": true
+}

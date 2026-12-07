@@ -1,6 +1,36 @@
 {
-  "count": 213,
+  "count": 215,
   "products": [
+    {
+      "slug": "7-claude-code-skills-to-try-on-one-project",
+      "permalink": "sf-ig-seven-claude-code-skills",
+      "numeric_id": 0,
+      "name": "7 Claude Code Skills to Try on One Project",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "171ef185c0561a46",
+      "files": [
+        "seven-claude-code-skills.pdf",
+        "seven-claude-code-skills.md"
+      ],
+      "has_content": true
+    },
+    {
+      "slug": "10-claude-code-tools-worth-a-first-run",
+      "permalink": "sf-ig-claude-code-install-links",
+      "numeric_id": 0,
+      "name": "10 Claude Code Tools Worth a First Run",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "cce501b5e5883e90",
+      "files": [
+        "claude-code-install-links.pdf",
+        "claude-code-install-links.md"
+      ],
+      "has_content": true
+    },
     {
       "slug": "google-colab-offload-kit",
       "permalink": "google-colab-offload-kit",

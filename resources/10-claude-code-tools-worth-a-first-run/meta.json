@@ -1,0 +1,34 @@
+{
+  "name": "10 Claude Code Tools Worth a First Run",
+  "external_id": "8jwUJrlSjvDLlWj4GwEgrw==",
+  "permalink": "sf-ig-claude-code-install-links",
+  "unique_permalink": "sf-ig-claude-code-install-links",
+  "custom_permalink": "sf-ig-claude-code-install-links",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Find the original install pages for all ten tools from the reel. Each entry gives you one small task to try, so you can see whether the tool earns a place in your Claude Code setup.\n\nIncludes a mobile-friendly PDF with clickable links and an editable Markdown copy. Free download.",
+  "files": [
+    {
+      "file": "claude-code-install-links.pdf",
+      "source_revision": "79b376a6414f9cc3066e77b0c6234c3a2c3a635872ce8493852b61d03f462774",
+      "expected_bytes": 6581,
+      "status": "downloaded",
+      "bytes": 6581,
+      "source_sha256": "8bbae571e103f9da076d51333c83d25e6f7217cd63336b704b4a2f3c75c03c97",
+      "local_sha256": "8bbae571e103f9da076d51333c83d25e6f7217cd63336b704b4a2f3c75c03c97"
+    },
+    {
+      "file": "claude-code-install-links.md",
+      "source_revision": "1a8bf6c727771c03b7695c3f34905053240bc5555a61eda55827ad2e70127b66",
+      "expected_bytes": 2691,
+      "status": "downloaded",
+      "bytes": 2691,
+      "source_sha256": "a5b48543ad635f9a5c13e151526b13119bd969dd6ca127c0a1064fa5b3fd5a00",
+      "local_sha256": "a5b48543ad635f9a5c13e151526b13119bd969dd6ca127c0a1064fa5b3fd5a00"
+    }
+  ],
+  "has_rich_content": true
+}
