@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**215 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**214 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 07, 2026 at 11:30 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47866663488) · 214/214 published resources accounted for; 388 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 07, 2026 at 12:35 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/47879011633) · 214/214 published resources accounted for; 388 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (85)
+- [Other](#other) (84)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -278,7 +278,15 @@ The newest resources with their videos. Updates automatically on every sync.
 | [Custom GPT Pinecone Power Pack](resources/custom-gpt-pinecone-power-pack/) | Revolutionize your AI document interactions with this comprehensive Pinecone Assistant toolkit. | - | [Gumroad](https://markkashef.gumroad.com/l/pineconeassistant) |
 | [OpenAI Zero-to-Hero Guides (Slides + 43 Sample Prompts)](resources/openai-zero-to-hero-guides-slides-43-sample-prompts/) | What's Included: 1. | - | [Gumroad](https://markkashef.gumroad.com/l/o1zerotohero) |
 | [Mermaid Cheat Sheet (with 43 sample flowcharts + prompts)](resources/mermaid-cheat-sheet-with-43-sample-flowcharts-prompts/) | What's Included? | - | [Gumroad](https://markkashef.gumroad.com/l/mermaidcheatsheet) |
+
+<details>
+<summary>Archived resources</summary>
+
+| Resource | What it is | Video | Get it |
+|---|---|---|---|
 | [Claude Connectors Setup Guide](resources/claude-connectors-setup-guide/) | Set up the five Claude connections from the video in one guided session. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-connectors-setup) |
+
+</details>
 
 ---
 _Grouped by topic (from the Skool YouTube Resources classroom), newest-first within each. Managed by `.github/workflows/sync.yml`._

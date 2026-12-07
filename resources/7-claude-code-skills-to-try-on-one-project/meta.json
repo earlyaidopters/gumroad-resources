@@ -15,7 +15,7 @@
       "file": "seven-claude-code-skills.pdf",
       "source_revision": "11a8a5a83009ef7462fde931ca234e0792409e7084e761dd0a27d3f62036521f",
       "expected_bytes": 5990,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 5990,
       "source_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e",
       "local_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e"
@@ -24,7 +24,7 @@
       "file": "seven-claude-code-skills.md",
       "source_revision": "535ff3cf34048252c95b03b8d50d5740281b9ad7c3953145393992c0f4ad63ec",
       "expected_bytes": 2340,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 2340,
       "source_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943",
       "local_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943"
