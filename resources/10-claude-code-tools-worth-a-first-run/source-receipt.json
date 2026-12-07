@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "8jwUJrlSjvDLlWj4GwEgrw==",
+  "fingerprint": "06fce1cc4076e9419a1f505558f82e20b43948b07fd9868202b9e9cdbabcf3a4",
+  "source_saved_at": "2026-12-07T17:30:37.148484+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "claude-code-install-links.pdf",
+      "source_sha256": "8bbae571e103f9da076d51333c83d25e6f7217cd63336b704b4a2f3c75c03c97",
+      "mirrored_sha256": "8bbae571e103f9da076d51333c83d25e6f7217cd63336b704b4a2f3c75c03c97",
+      "status": "downloaded"
+    },
+    {
+      "file": "claude-code-install-links.md",
+      "source_sha256": "a5b48543ad635f9a5c13e151526b13119bd969dd6ca127c0a1064fa5b3fd5a00",
+      "mirrored_sha256": "a5b48543ad635f9a5c13e151526b13119bd969dd6ca127c0a1064fa5b3fd5a00",
+      "status": "downloaded"
+    }
+  ]
+}
