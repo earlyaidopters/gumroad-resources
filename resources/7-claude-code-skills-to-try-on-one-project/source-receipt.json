@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "waTMYxcKmY4N0uyNd6KaRQ==",
+  "fingerprint": "c36690b9bf0e365cd274b895d9327d05c80d088f03dc87711fe7e5a34632466f",
+  "source_saved_at": "2026-12-07T17:30:37.518094+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "seven-claude-code-skills.pdf",
+      "source_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e",
+      "mirrored_sha256": "8a3a2637ecd227dadce7ade5fa1916c36f841450c6f714064dfa45df6ca3ad0e",
+      "status": "downloaded"
+    },
+    {
+      "file": "seven-claude-code-skills.md",
+      "source_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943",
+      "mirrored_sha256": "ac4c50cf7640d3a255b2c759049e94772fb5832fd57c703340193cce93679943",
+      "status": "downloaded"
+    }
+  ]
+}
