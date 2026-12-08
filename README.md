@@ -5,7 +5,7 @@ Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in
 **215 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 08, 2026 at 08:31 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/48070667741) · 215/215 published resources accounted for; 391 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 08, 2026 at 06:38 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/48188278416) · 215/215 published resources accounted for; 391 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,7 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-| <a href="https://markkashef.gumroad.com/l/google-colab-offload-kit-v2"><img src="https://public-files.gumroad.com/sqnfhvc0bs74od2iibqvl6wp55ys" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | - | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
+| <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
 |  | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
 |  | [10 Claude Code Tools Worth a First Run](resources/10-claude-code-tools-worth-a-first-run/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links) |
 | <a href="https://youtu.be/nOk4XbwZvwE"><img src="https://i.ytimg.com/vi/nOk4XbwZvwE/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | [▶ Watch](https://youtu.be/nOk4XbwZvwE) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
@@ -194,7 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
-| [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | If you pay for a Gemini plan (Google AI Plus, AI Pro, or AI Ultra) and only use the chat model, you are leaving cloud NVIDIA GPUs worth roughly your… | - | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
+| [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | If you pay for a Gemini plan (Google AI Plus, AI Pro, or AI Ultra) and only use the chat model, you are leaving cloud NVIDIA GPUs worth roughly your… | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
 | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | Pick one of the seven skills from the reel and try it on a small project. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
 | [10 Claude Code Tools Worth a First Run](resources/10-claude-code-tools-worth-a-first-run/) | Find the original install pages for all ten tools from the reel. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links) |
 | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | If you already pay for a Google AI plan (AI Plus, AI Pro, or Ultra), Google quietly bundles cloud NVIDIA GPU time worth roughly your entire monthly… | [▶ Watch](https://youtu.be/nOk4XbwZvwE) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
