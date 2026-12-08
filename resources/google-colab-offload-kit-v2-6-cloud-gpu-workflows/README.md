@@ -1,5 +1,7 @@
 # Google Colab Offload Kit v2 (6 Cloud GPU Workflows)
 
+![cover](https://public-files.gumroad.com/sqnfhvc0bs74od2iibqvl6wp55ys)
+
 **Get it on Gumroad → https://markkashef.gumroad.com/l/google-colab-offload-kit-v2**
 
 `published` · CAD$0+
