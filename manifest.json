@@ -1,6 +1,22 @@
 {
-  "count": 215,
+  "count": 216,
   "products": [
+    {
+      "slug": "google-colab-offload-kit-v2-6-cloud-gpu-workflows",
+      "permalink": "google-colab-offload-kit-v2",
+      "numeric_id": 0,
+      "name": "Google Colab Offload Kit v2 (6 Cloud GPU Workflows)",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "de09651bb3a96ebc",
+      "files": [
+        "01-Google-Colab-Part-2-Guide.pdf",
+        "02-All-Prompts-Copy-Paste.txt",
+        "03-Google-Colab-Part-2-Kit.zip"
+      ],
+      "has_content": true
+    },
     {
       "slug": "7-claude-code-skills-to-try-on-one-project",
       "permalink": "sf-ig-seven-claude-code-skills",
@@ -3129,7 +3145,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [
