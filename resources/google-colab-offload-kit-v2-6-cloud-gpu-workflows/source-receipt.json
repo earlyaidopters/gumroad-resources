@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "product_id": "fToXFmVQoQ5nTd8BnRLXOw==",
-  "fingerprint": "e0890dccaeaa08d3d2638ec3a7a3a32fd3f07df057ed68fba3e29ea49083dc9d",
-  "source_saved_at": "2026-12-08T00:05:50.609914+00:00",
+  "product_id": "WHyi8D78X7SGMLs0c3zuxg==",
+  "fingerprint": "43f890bb527d8ee0d8fda040d72517c0cb30267e8bf6268ed2cf18478489c491",
+  "source_saved_at": "2026-12-08T01:44:00.483480+00:00",
   "source": "private-original-package",
   "files": [
     {
-      "file": "01-Google-Colab-Part-2-Guide.pdf",
-      "source_sha256": "21f5cceeb54bf12eff16fe8ad4989bb263180c0529cfee98c96a314d97a062cd",
-      "mirrored_sha256": "21f5cceeb54bf12eff16fe8ad4989bb263180c0529cfee98c96a314d97a062cd",
+      "file": "01-Google-Colab-Offload-Kit-v2-Guide.pdf",
+      "source_sha256": "a2e0afb8a61d637af41ca03e200b0203561d1e497c43c81cc50f5135ac0ed3ba",
+      "mirrored_sha256": "a2e0afb8a61d637af41ca03e200b0203561d1e497c43c81cc50f5135ac0ed3ba",
       "status": "downloaded"
     },
     {
       "file": "02-All-Prompts-Copy-Paste.txt",
-      "source_sha256": "74c606cc2c637fe9095d2b1b04ea949ca0debe8c055a8eeee1e35bbec53c042b",
-      "mirrored_sha256": "74c606cc2c637fe9095d2b1b04ea949ca0debe8c055a8eeee1e35bbec53c042b",
+      "source_sha256": "38be484c29c1df93f03f1f85480221dda07f2a398d6171cf28b2fc6537c09b7e",
+      "mirrored_sha256": "38be484c29c1df93f03f1f85480221dda07f2a398d6171cf28b2fc6537c09b7e",
       "status": "downloaded"
     },
     {
-      "file": "03-Google-Colab-Part-2-Kit.zip",
-      "source_sha256": "b3cd1ec7d2b984c5a0cf8ecfde24c620b8581fc0b8a7e69720f16a2567215d82",
-      "mirrored_sha256": "b3cd1ec7d2b984c5a0cf8ecfde24c620b8581fc0b8a7e69720f16a2567215d82",
+      "file": "03-Google-Colab-Offload-Kit-v2.zip",
+      "source_sha256": "a768bd98ce8b8d69d223b07370aa3ef9fda5d1ce0e8f6b9f60eaf49582bbbbe5",
+      "mirrored_sha256": "a768bd98ce8b8d69d223b07370aa3ef9fda5d1ce0e8f6b9f60eaf49582bbbbe5",
       "status": "downloaded"
     }
   ]
