@@ -9,11 +9,11 @@
       "status": "published",
       "archived": false,
       "category": "Other",
-      "content_hash": "de09651bb3a96ebc",
+      "content_hash": "e0d1504763f7c1e2",
       "files": [
-        "01-Google-Colab-Part-2-Guide.pdf",
+        "01-Google-Colab-Offload-Kit-v2-Guide.pdf",
         "02-All-Prompts-Copy-Paste.txt",
-        "03-Google-Colab-Part-2-Kit.zip"
+        "03-Google-Colab-Offload-Kit-v2.zip"
       ],
       "has_content": true
     },

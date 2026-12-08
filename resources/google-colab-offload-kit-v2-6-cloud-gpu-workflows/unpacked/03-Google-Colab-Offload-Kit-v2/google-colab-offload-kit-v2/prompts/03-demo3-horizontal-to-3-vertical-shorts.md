@@ -1,6 +1,6 @@
-# Prompt 03: Demo 3: Horizontal Long-Form Video Into 3 Face-Tracked Vertical 9:16 Shorts
+# Prompt 03: Demo 3: One Horizontal Video Into 3 Vertical 9:16 Shorts
 
-*Drop a horizontal talking-head video into workspace-folders/video/. Verified Colab T4 run: 42s transcribe + 124s render = 2m46s, 0.58 cents.*
+*Drop a horizontal talking-head video into workspace-folders/video/. Verified Colab T4 run: 42s transcribe + 124s render = 2m 46s, 0.58 cents.*
 
 ```text
 Take the horizontal 16:9 video in `workspace-folders/video/` and automatically convert it into 3 ready-to-post vertical 9:16 Shorts (`1080x1920`) strictly on my Google Colab GPU.

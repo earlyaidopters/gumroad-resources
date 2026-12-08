@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Reusable Colab GPU streaming RAFT optical-flow 25fps -> 60fps + 4K (3840x2160) h264_nvenc upscale cell.
+"""Reusable Colab GPU streaming RAFT optical-flow 60fps interpolation + aspect-preserving
+4K (3840x2160) bicubic-sharpen h264_nvenc encoder with automatic audio passthrough.
+
+Note: This script performs GPU optical-flow 60fps interpolation and clean 4K upscaling
+for 1080p renders / AI clips (or as Stage 2 AFTER Real-ESRGAN neural restoration on
+blurry low-res sources). Non-16:9 inputs are aspect-preserved via clean letterboxing.
+
 Usage on Colab VM:
   Set env IN_MP4 and OUT_MP4 (or pass as sys.argv[1], sys.argv[2]), then run this script.
 """
@@ -12,7 +18,7 @@ socket.setdefaulttimeout(30)
 t0 = time.time()
 IN_MP4 = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("IN_MP4", "/content/input_tour_raw.mp4")
 OUT_MP4 = sys.argv[2] if len(sys.argv) > 2 else os.environ.get("OUT_MP4", "/content/out/master_4k_60fps.mp4")
-os.makedirs(os.path.dirname(OUT_MP4), exist_ok=True)
+os.makedirs(os.path.dirname(OUT_MP4) or ".", exist_ok=True)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print("UPSCALE_DEVICE", device, torch.cuda.get_device_name(0) if torch.cuda.is_available() else "CPU", flush=True)
 
@@ -24,7 +30,22 @@ probe = subprocess.check_output([
 W, H = int(probe[0]), int(probe[1])
 num, den = map(int, probe[2].split("/"))
 src_fps = num / den
-print(f"SRC {W}x{H} @ {src_fps:.2f}fps", flush=True)
+
+has_audio = bool(subprocess.check_output([
+    "ffprobe", "-v", "error", "-select_streams", "a:0",
+    "-show_entries", "stream=codec_type", "-of", "csv=p=0", IN_MP4
+], text=True).strip())
+print(f"SRC {W}x{H} @ {src_fps:.2f}fps | audio={has_audio}", flush=True)
+
+# Precompute aspect-preserving target dimensions inside 3840x2160
+TARGET_W, TARGET_H = 3840, 2160
+scale = min(TARGET_W / W, TARGET_H / H)
+scaled_w = max(2, int(round(W * scale)) // 2 * 2)
+scaled_h = max(2, int(round(H * scale)) // 2 * 2)
+pad_l = (TARGET_W - scaled_w) // 2
+pad_r = TARGET_W - scaled_w - pad_l
+pad_t = (TARGET_H - scaled_h) // 2
+pad_b = TARGET_H - scaled_h - pad_t
 
 use_raft = False
 raft = None
@@ -35,6 +56,7 @@ try:
     print("RAFT_LOADED", flush=True)
 except Exception as e:
     print("RAFT_SKIP", repr(e), flush=True)
+
 
 def warp_frame(img, flow):
     _, _, h, w = img.shape
@@ -47,10 +69,15 @@ def warp_frame(img, flow):
     gy = yy.unsqueeze(0) + (flow[:, 1] / ((h - 1) / 2.0))
     return F.grid_sample(img, torch.stack((gx, gy), dim=-1), mode="bilinear", padding_mode="border", align_corners=True)
 
+
 def gpu_upscale_4k(img_t):
-    up = F.interpolate(img_t, size=(2160, 3840), mode="bicubic", align_corners=False).clamp(0.0, 1.0)
+    up = F.interpolate(img_t, size=(scaled_h, scaled_w), mode="bicubic", align_corners=False).clamp(0.0, 1.0)
     blur = F.avg_pool2d(F.pad(up, (1, 1, 1, 1), mode="reflect"), 3, stride=1)
-    return (up + 0.38 * (up - blur)).clamp(0.0, 1.0)
+    sharp = (up + 0.38 * (up - blur)).clamp(0.0, 1.0)
+    if pad_l or pad_r or pad_t or pad_b:
+        sharp = F.pad(sharp, (pad_l, pad_r, pad_t, pad_b), mode="constant", value=0.0)
+    return sharp
+
 
 def compute_flows(f0, f1):
     if not use_raft:
@@ -68,6 +95,7 @@ def compute_flows(f0, f1):
         return None, None
     return fl01, fl10
 
+
 enc_check = subprocess.run(["ffmpeg", "-hide_banner", "-encoders"], capture_output=True, text=True).stdout
 if "h264_nvenc" in enc_check:
     vcodec = ["-c:v", "h264_nvenc", "-preset", "p5", "-cq", "18", "-pix_fmt", "yuv420p"]
@@ -79,19 +107,26 @@ dec = subprocess.Popen([
     "ffmpeg", "-v", "error", "-i", IN_MP4,
     "-f", "rawvideo", "-pix_fmt", "rgb24", "pipe:1"
 ], stdout=subprocess.PIPE)
-enc = subprocess.Popen([
+
+enc_cmd = [
     "ffmpeg", "-y", "-v", "error",
     "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "3840x2160", "-r", "60", "-i", "pipe:0",
-    *vcodec, "-movflags", "+faststart", OUT_MP4
-], stdin=subprocess.PIPE)
+]
+if has_audio:
+    enc_cmd += ["-i", IN_MP4, "-map", "0:v:0", "-map", "1:a:0", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest"]
+enc_cmd += [*vcodec, "-movflags", "+faststart", OUT_MP4]
+enc = subprocess.Popen(enc_cmd, stdin=subprocess.PIPE)
 
 frame_bytes = W * H * 3
+
+
 def read_next_gpu():
     buf = dec.stdout.read(frame_bytes)
     if len(buf) < frame_bytes:
         return None
     arr = np.frombuffer(buf, dtype=np.uint8).reshape(H, W, 3).copy()
     return torch.from_numpy(arr).to(device).permute(2, 0, 1).unsqueeze(0).float() / 255.0
+
 
 out_fps = 60.0
 f_curr = read_next_gpu()
@@ -136,4 +171,4 @@ enc.stdin.close()
 rc = enc.wait()
 if rc != 0:
     raise RuntimeError(f"ffmpeg encoder failed with {rc}")
-print(f"UPSCALE_4K60_DONE {OUT_MP4} frames={k} bytes={os.path.getsize(OUT_MP4)} total_s={time.time()-t0:.1f}", flush=True)
+print(f"UPSCALE_4K60_DONE {OUT_MP4} frames={k} audio={has_audio} bytes={os.path.getsize(OUT_MP4)} total_s={time.time()-t0:.1f}", flush=True)

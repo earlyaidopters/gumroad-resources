@@ -1,6 +1,6 @@
-# MCP & Toolchain Setup Reference (Google Colab v2 + T3 Code + Forma + Higgsfield + Blender)
+# MCP & Toolchain Setup Reference (Google Colab v2 + T3 Code + Sculta + OmniVoice + Higgsfield)
 
-Every connector, CLI, and open-source repo used across Video 216, with exact copy-paste commands.
+Every connector, CLI, and open-source repo used across all 6 workflows, with exact copy-paste commands.
 
 ---
 
@@ -8,7 +8,7 @@ Every connector, CLI, and open-source repo used across Video 216, with exact cop
 
 - `google-colab-cli` runs on **macOS and Linux** and requires **Python 3.12+** (or `uv`).
 - On **Windows**, run `google-colab-cli` inside **WSL** (Windows Subsystem for Linux), or connect Google's remote Colab MCP URL directly inside any MCP-compatible AI app.
-- **Forma 3D** (`wrong-nebula/forma`) runs locally on macOS, Linux, or Windows via `npx -y forma-3d` (Node.js 18+, zero GPU required).
+- **Sculta 3D** (formerly Forma, `wrong-nebula/sculta`) runs locally on macOS, Linux, or Windows via `npx -y sculta-3d` (Node.js 18+, zero GPU required).
 
 ---
 
@@ -49,7 +49,7 @@ colab --auth=adc usage
 - `colab exec -s my-gpu -f scripts/gpu_speed_test.py` : Execute a local Python script on Colab
 - `colab upload -s my-gpu local_file.mp4 /content/local_file.mp4` : Upload media to Colab
 - `colab download -s my-gpu /content/out.mp4 ./out.mp4` : Download finished results
-- `colab ssh -s my-gpu --proxy-mode` : Open an encrypted SSH tunnel (used for VoiceStudio port 3900)
+- `colab ssh -s my-gpu --proxy-mode` : Open an encrypted SSH tunnel (e.g. for private web UIs)
 - `colab stop -s my-gpu` : Shut down immediately (there is no `--all` flag; check `colab sessions` and stop each active name)
 - Isolated parallel state: pass `--config /tmp/colab_<tag>.json` when running concurrent jobs
 
@@ -58,40 +58,45 @@ colab --auth=adc usage
 ## 2. T3 Code (Multi-Model Workspace + Inherited MCPs)
 
 **T3 Code** is a free open-source desktop app that lets you run Gemini, Claude, and Codex interchangeably inside one clean project workspace.
-- T3 Code does not require re-registering plugins separately: it automatically inherits MCP connectors (such as **Google Colab MCP** and **Higgsfield MCP**) already configured in your Claude, Antigravity, or Codex environments.
+- T3 Code automatically inherits MCP connectors (such as **Google Colab MCP** and **Higgsfield MCP**) already configured in your Claude, Antigravity, or Codex environments.
 - Combine T3 Code with `scripts/colab_slot_lock.py` when running multiple threads in parallel so at most 2 Colab GPUs allocate simultaneously.
 
 ---
 
-## 3. Forma 3D (Free Open-Source Zero-GPU CAD Engine)
+## 3. Sculta 3D, Formerly Forma (Free Open-Source Zero-GPU CAD Engine)
 
-- Repository: [github.com/wrong-nebula/forma](https://github.com/wrong-nebula/forma)
-- Runs completely locally in milliseconds (~1.7 MB native binary, zero GPU required).
+- Repository: [github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) *(Note: Forma was renamed Sculta on GitHub and npm; `forma-3d` is deprecated in favor of `sculta-3d`.)*
+- Runs completely locally in milliseconds (~1.2 MB native binary, zero GPU required).
 - Quick verification:
 ```bash
-npx -y forma-3d --version
+npx -y sculta-3d --version
 ```
-- Standard evaluation command (produces watertight GLB, 4-view render PNG, and 3-view SVG):
+- Standard evaluation command (produces watertight GLB, 4-view render PNG, and 3-view SVG from `work/model_3d.forma`):
 ```bash
-npx -y forma-3d eval --strict --unit m --scene \
+npx -y sculta-3d eval --strict --unit m --scene \
   --out output/model_3d.glb \
   --render output/model_4view.png \
-  --draw output/work/model_3view.svg \
-  output/work/model_3d.forma
+  --draw work/model_3view.svg \
+  work/model_3d.forma
 ```
 
 ---
 
-## 4. VoiceStudio (Demo 2 Private Voice Cloning on Colab)
+## 4. OmniVoice (Demo 2 Private Voice Cloning on Colab)
 
-- Repository: [github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-- Default `k2-fsa/OmniVoice` engine runs comfortably on a starter Tesla T4 (~2.5 GB VRAM).
-- Always install backend requirements with `deploy/torch-constraints.txt` and `deploy/security-constraints.txt` so Colab's CUDA PyTorch is preserved.
-- Tunnel local port `3900` privately over SSH:
+- Repository: [github.com/k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) *(Note: The third-party VoiceStudio UI wrapper shown on camera was removed from GitHub after filming. OmniVoice is the live official model & built-in web UI that powered it.)*
+- Official Colab Notebook: [Open OmniVoice in Colab](https://colab.research.google.com/github/k2-fsa/OmniVoice/blob/master/docs/OmniVoice.ipynb)
+- Runs comfortably on a starter Tesla T4 (~2.5 GB VRAM, 600+ languages, ~40x real-time inference):
+```bash
+pip install omnivoice
+# Optional private web UI on Colab port 8001:
+omnivoice-demo --ip 127.0.0.1 --port 8001
+```
+- Tunnel local port `8001` privately over SSH:
 ```bash
 ssh -f -N -o StrictHostKeyChecking=no -o ExitOnForwardFailure=yes \
   -o ProxyCommand='colab ssh -s demo2-audio --proxy-mode' \
-  -L 3900:127.0.0.1:3900 root@colab
+  -L 8001:127.0.0.1:8001 root@colab
 ```
 - License note: default OmniVoice weights are `CC-BY-NC` (free for personal use; verify commercial licensing before client work).
 
@@ -110,7 +115,7 @@ ssh -f -N -o StrictHostKeyChecking=no -o ExitOnForwardFailure=yes \
 ## 6. Blender 4.2.3 LTS on Colab (Zero Local Install Required)
 
 Headless Colab rendering installs official **Blender 4.2.3 LTS** directly onto the cloud VM (see `scripts/blender_colab_423_template.py`). Local Blender is optional, or install free at [blender.org/download](https://www.blender.org/download/).
-- **Critical Colab GPU Rule:** Enable ONLY ONE compute device (`OPTIX` on L4/A100 or `CUDA` on T4) and ALWAYS set `sc.cycles.denoiser = "OPENIMAGEDENOISE"` with `denoising_use_gpu = True` (never `OPTIX` denoiser, which crashes Colab T4).
+- **Critical Colab GPU Rule:** Enable ONLY ONE compute device (`CUDA` on T4, `OPTIX` on L4/A100) and ALWAYS set `sc.cycles.denoiser = "OPENIMAGEDENOISE"` with `denoising_use_gpu = True` (never `OPTIX` denoiser, which crashes Colab T4).
 
 ---
 

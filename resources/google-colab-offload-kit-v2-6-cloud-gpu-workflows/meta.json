@@ -1,6 +1,6 @@
 {
   "name": "Google Colab Offload Kit v2 (6 Cloud GPU Workflows)",
-  "external_id": "fToXFmVQoQ5nTd8BnRLXOw==",
+  "external_id": "WHyi8D78X7SGMLs0c3zuxg==",
   "permalink": "google-colab-offload-kit-v2",
   "unique_permalink": "google-colab-offload-kit-v2",
   "custom_permalink": "google-colab-offload-kit-v2",
@@ -9,35 +9,35 @@
   "archived": false,
   "kind": "products",
   "price_formatted": "CAD$0+",
-  "description_md": "# What You Get\n\nIf you pay for a Gemini plan (Google AI Plus, AI Pro, or AI Ultra) and only use the chat model, you are leaving cloud NVIDIA GPUs worth roughly your entire subscription sitting unused inside Google Colab. This free v2 kit gives you every ultra-detailed production prompt, runnable Colab GPU script, Forma 3D + Blender 4.2.3 setup, and live showcase output from all 6 real workflows in my video.\n\n14-page visual playbook (PDF): Step-by-step setup for Google Colab MCP, google-colab-cli, T3 Code, Forma 3D, VoiceStudio, and Higgsfield MCP, verified cost receipts (~18 cents bundled Colab compute across all 6 demos), real before/after visual proofs, all 10 full master prompts, troubleshooting checklists, and clickable links throughout.\n\n10 ultra-detailed master prompts (TXT + Markdown): Battle-tested, engineering-grade copy-paste prompts (far deeper than the short on-camera summaries) covering Master Setup & Billing Guardrail, 4K 60fps Video & Face Restoration, Private VoiceStudio Cloning & Broadcast Audio Cleanup, Horizontal-to-3-Shorts Face Tracking, Private Scanned Invoice OCR to Verified CSV/Excel, Cloud Video Editing with Auto Privacy Blur, Two-Stage Forma + Blender 4.2.3 + Photoreal + Higgsfield Commercial Pipeline, 6 Commercial Vertical Plug-In Briefs, and Flat-Pack IKEA Manual to 4K 3D Assembly Animation.\n\n- \nReady-to-run starter kit (ZIP): Includes auto-loaded workspace instructions (CLAUDE.md and AGENTS.md), GPU verification benchmark (gpu_speed_test.py), parallel Colab concurrency guard (colab_slot_lock.py), streaming PyTorch RAFT 4K 60fps upscaler (shared_upscale_4k60.py), proven Blender 4.2.3 LTS Colab GPU template using GPU OpenImageDenoise so you never hit the T4 OptiX crash, plus ready-made drop folders.\n\n- \nPublic read-only Demo Showcase (Google Drive): Direct link inside the guide and kit to inspect all 6 finished showcase folders yourself, including 4K 60fps restored clips, cloned and cleaned WAV audio, 3 vertical Shorts, verified invoice CSV outputs, cloud-edited 4K footage, and 8 commercial 3D-to-photoreal renders.\n\n- \nWhat you need: Mac or Linux (Windows via WSL for the CLI, or direct remote Google Colab MCP), Python 3.12+ (or uv), Node.js 18+ for optional local Forma 3D, an AI app (Antigravity, Claude Code, Codex, or T3 Code), and any paid Google AI plan (or free Colab to test). Optional OpenAI API key and Higgsfield account for the paid photoreal commercial steps in Demo 6.\n\nEnter 0 at checkout to get the complete kit completely free.",
+  "description_md": "If you pay for a Gemini plan (Google AI Plus, AI Pro, or AI Ultra) and only use the chat model, you are leaving cloud NVIDIA GPUs worth roughly your entire subscription sitting unused inside Google Colab. This free v2 kit gives you every ultra-detailed production prompt, runnable Colab GPU script, the Sculta 3D (formerly Forma) + Blender 4.2.3 setup, and live showcase outputs from all 6 real workflows.\n\n- \n14-page visual playbook (PDF): Step-by-step setup for Google Colab MCP, google-colab-cli, T3 Code, Sculta 3D (formerly Forma), OmniVoice, and Higgsfield MCP, verified cost receipts (~18 cents bundled Colab compute across all 6 demos), real before/after visual proofs, all 10 full master prompts, troubleshooting checklists, and clickable links throughout.\n\n- \n10 ultra-detailed master prompts: Engineering-grade copy-paste prompts (far deeper than short on-camera summaries) covering Master Setup & Billing Guardrail, 4K 60fps Video & Face Restoration, Private OmniVoice Cloning & Broadcast Audio Cleanup, Horizontal-to-3-Shorts Face Tracking, Private Scanned Invoice OCR to Verified CSV/Excel, Cloud Video Editing with Auto Privacy Blur, Two-Stage Sculta + Blender 4.2.3 + Photoreal + Higgsfield Commercial Pipeline, 6 Commercial Vertical Plug-In Briefs, and Flat-Pack Cabinet Manual to 4K 3D Assembly Animation.\n\n- \nReady-to-run starter kit (ZIP): Auto-loaded workspace instructions (CLAUDE.md and AGENTS.md), GPU verification benchmark (gpu_speed_test.py), parallel Colab concurrency guard (colab_slot_lock.py), streaming PyTorch RAFT 4K 60fps upscaler with audio passthrough (shared_upscale_4k60.py), proven 6-plate Blender 4.2.3 LTS Colab GPU template using GPU OpenImageDenoise so you never hit the T4 OptiX crash, plus ready-made drop folders.\n\n- \nPublic read-only Demo Showcase: Direct link inside the guide and kit to inspect all 6 finished showcase folders on Google Drive, including 4K 60fps restored clips, cleaned and cloned WAV audio, 3 vertical Shorts, verified invoice CSV outputs, cloud-edited 4K and 1080p footage, 7 commercial 3D-to-photoreal projects, plus a 4K 3D flat-pack assembly animation.\n\n- \nWhat you need: Mac or Linux (Windows via WSL for the CLI, or direct remote Google Colab MCP), Python 3.12+ (or uv), Node.js 18+ for optional local Sculta 3D, an AI app (Antigravity, Claude Code, Codex, or T3 Code), and any paid Google AI plan (or free Colab to test). Optional OpenAI API key and Higgsfield account for the paid photoreal commercial steps in Demo 6.\n\nEnter 0 at checkout to download the kit free.",
   "files": [
     {
-      "file": "01-Google-Colab-Part-2-Guide.pdf",
-      "source_revision": "e9f6eb740e445414c1b2c35a32418158572a50c278f63fd5087140fddda08cf7",
-      "expected_bytes": 5729128,
-      "status": "cached",
-      "bytes": 5729128,
-      "source_sha256": "21f5cceeb54bf12eff16fe8ad4989bb263180c0529cfee98c96a314d97a062cd",
-      "local_sha256": "21f5cceeb54bf12eff16fe8ad4989bb263180c0529cfee98c96a314d97a062cd"
+      "file": "01-Google-Colab-Offload-Kit-v2-Guide.pdf",
+      "source_revision": "c6efd9d2d874896b91498cdcdf717817b10ec42368ba8016698315de23ef50ff",
+      "expected_bytes": 4324739,
+      "status": "downloaded",
+      "bytes": 4324739,
+      "source_sha256": "a2e0afb8a61d637af41ca03e200b0203561d1e497c43c81cc50f5135ac0ed3ba",
+      "local_sha256": "a2e0afb8a61d637af41ca03e200b0203561d1e497c43c81cc50f5135ac0ed3ba"
     },
     {
       "file": "02-All-Prompts-Copy-Paste.txt",
-      "source_revision": "9f34a22ed6f128e999b46d3ed4a7f632ef3468792877120cc05769fb5e9c7ded",
-      "expected_bytes": 39429,
-      "status": "cached",
-      "bytes": 39429,
-      "source_sha256": "74c606cc2c637fe9095d2b1b04ea949ca0debe8c055a8eeee1e35bbec53c042b",
-      "local_sha256": "74c606cc2c637fe9095d2b1b04ea949ca0debe8c055a8eeee1e35bbec53c042b"
+      "source_revision": "972f34a01c3170f0c7d221d00c444d6a62f1e19f864445704ad0139421f07d96",
+      "expected_bytes": 39973,
+      "status": "downloaded",
+      "bytes": 39973,
+      "source_sha256": "38be484c29c1df93f03f1f85480221dda07f2a398d6171cf28b2fc6537c09b7e",
+      "local_sha256": "38be484c29c1df93f03f1f85480221dda07f2a398d6171cf28b2fc6537c09b7e"
     },
     {
-      "file": "03-Google-Colab-Part-2-Kit.zip",
-      "source_revision": "fba26cce18451d282c07ec6be612df21edcafc0bcf49a34e43ef6727166c4cd4",
-      "expected_bytes": 58175,
-      "status": "cached",
-      "bytes": 58175,
-      "source_sha256": "b3cd1ec7d2b984c5a0cf8ecfde24c620b8581fc0b8a7e69720f16a2567215d82",
-      "local_sha256": "b3cd1ec7d2b984c5a0cf8ecfde24c620b8581fc0b8a7e69720f16a2567215d82",
-      "unpacked_sha256": "b3cd1ec7d2b984c5a0cf8ecfde24c620b8581fc0b8a7e69720f16a2567215d82"
+      "file": "03-Google-Colab-Offload-Kit-v2.zip",
+      "source_revision": "c43269bc0aec190daea834dc6383bccd1a1e7a3982869bdfe91921e6a43daf18",
+      "expected_bytes": 60032,
+      "status": "downloaded",
+      "bytes": 60032,
+      "source_sha256": "a768bd98ce8b8d69d223b07370aa3ef9fda5d1ce0e8f6b9f60eaf49582bbbbe5",
+      "local_sha256": "a768bd98ce8b8d69d223b07370aa3ef9fda5d1ce0e8f6b9f60eaf49582bbbbe5",
+      "unpacked_sha256": "a768bd98ce8b8d69d223b07370aa3ef9fda5d1ce0e8f6b9f60eaf49582bbbbe5"
     }
   ],
   "has_rich_content": true

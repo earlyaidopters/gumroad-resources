@@ -4,22 +4,22 @@ By Mark Kashef
 PUBLIC READ-ONLY DEMO SHOWCASE (GOOGLE DRIVE): https://drive.google.com/drive/folders/1TI9UXaZFHikZRF_RIGLFG531XapF_ppu
 
 HOW TO USE
-1. Unzip 03-Google-Colab-Part-2-Kit.zip
+1. Unzip 03-Google-Colab-Offload-Kit-v2.zip
 2. Open google-colab-offload-kit-v2/ in Antigravity, Claude Code, Codex, or T3 Code
-3. Paste Prompt 00 first to wire up Colab MCP/CLI, Forma 3D, slot-lock, and billing guardrails
+3. Paste Prompt 00 first to wire up Colab MCP/CLI, Sculta 3D, slot-lock, and billing guardrails
 4. Drop your files into workspace-folders/ and paste any workflow prompt below
 
 ========================================================================
-PROMPT 00: MASTER SETUP: COLAB MCP, CLI, T3 CODE, FORMA, HIGGSFIELD & BILLING GUARDRAIL
+PROMPT 00: MASTER SETUP, MCP CONNECTORS, SLOT-LOCK & BILLING GUARDRAIL
 ========================================================================
-(Unzip 03-Google-Colab-Part-2-Kit.zip, open google-colab-offload-kit-v2/ in Antigravity, Claude Code, Codex, or T3 Code, and paste this prompt first.)
+(Unzip 03-Google-Colab-Offload-Kit-v2.zip, open google-colab-offload-kit-v2/ in Antigravity, Claude Code, Codex, or T3 Code, and paste this prompt first.)
 
 You are configuring my Google Colab Offload Kit v2 inside this workspace so I can offload heavy GPU workloads directly from chat using the Google Colab compute units already bundled in my Gemini plan.
 
 Read START-HERE.md, CLAUDE.md, and mcp-configs/mcp-setup-reference.md first, then execute this end-to-end onboarding checklist step by step:
 
 1. Environment & Platform Audit:
-   - Check my OS, architecture, Python version (google-colab-cli requires macOS/Linux/WSL with Python 3.12+ or uv), Node.js/npx version (needed for zero-GPU local Forma 3D), and ffmpeg availability.
+   - Check my OS, architecture, Python version (google-colab-cli requires macOS/Linux/WSL with Python 3.12+ or uv), Node.js/npx version (needed for zero-GPU local Sculta 3D, formerly Forma), and ffmpeg availability.
    - If I am on native Windows, guide me cleanly to either WSL or the direct remote Colab MCP URL instead of failing on pip/uv.
 
 2. Google Colab CLI & Remote MCP Setup:
@@ -36,52 +36,52 @@ Read START-HERE.md, CLAUDE.md, and mcp-configs/mcp-setup-reference.md first, the
    - Boot a named test session (`colab new -s verify-kit-v2 --gpu T4`), run `colab exec -s verify-kit-v2 -f scripts/gpu_speed_test.py`, capture the GPU name, VRAM, and FP16 speedup vs CPU, then immediately run `colab stop -s verify-kit-v2` and verify `colab sessions` shows 0 active GPUs.
 
 5. Optional Toolchain Readiness Check:
-   - Test `npx -y forma-3d --version` locally (zero GPU, runs in milliseconds) for Demo 6 CAD modeling.
+   - Test `npx -y sculta-3d --version` locally (Sculta, formerly Forma; zero GPU, runs in milliseconds) for Demo 6 CAD modeling.
    - Ask if I want to connect Higgsfield MCP (for Demo 5 custom B-roll and Demo 6 photoreal video animation) and optional local Blender MCP, and provide the exact connector checklist if yes.
 
-Finish with a clean summary table showing: Remaining Colab Balance (CU and USD), Verified GPU & Speedup, Forma 3D Status, Active GPUs Remaining (must be 0), and which of the 6 workflows I want to run first.
+Finish with a clean summary table showing: Remaining Colab Balance (CU and USD), Verified GPU & Speedup, Sculta 3D Status, Active GPUs Remaining (must be 0), and which of the 6 workflows I want to run first.
 
 ========================================================================
 PROMPT 01: DEMO 1: 4K 60FPS VIDEO UPSCALING & NEURAL FACE RESTORATION
 ========================================================================
-(Drop a low-res or blurry clip into workspace-folders/old-video/ before running. Verified Colab L4 run: 1m59s, 0.8 cents.)
+(Drop a low-res or blurry clip into workspace-folders/old-video/ before running. Verified Colab L4 run: 1m 59s, 0.8 cents.)
 
-Restore the blurry video clip inside `workspace-folders/old-video/` to true 4K (3840x2160) at 60 frames per second strictly on my Google Colab GPU. Do not fall back to local CPU or local GPU resizing.
+Restore the blurry video clip inside `workspace-folders/old-video/` to crisp 4K (3840x2160) at 60 frames per second strictly on my Google Colab GPU. Do not fall back to local CPU or local GPU resizing.
 
 Follow this exact production pipeline:
 
 1. Input Inspection & Audio Preservation:
    - Probe the source clip locally with `ffprobe` and log width, height, frame rate, duration, codec, and audio stream properties.
-   - Preserve the original audio track cleanly (lossless stream copy `-c:a copy` if AAC, or high-bitrate 48kHz stereo AAC re-encode) and verify zero A/V drift on the final mux.
+   - Preserve the original audio track cleanly (lossless stream copy `-c:a copy` if AAC, or 48kHz stereo AAC 192k re-encode) and verify zero A/V drift on the final mux.
 
 2. Colab GPU Allocation & Resilience:
    - Wrap the run with `scripts/colab_slot_lock.py` and an isolated `--config /tmp/colab_demo1_upscale.json`.
    - Request `--gpu L4` (24 GB VRAM) first; if Colab returns temporary capacity/503, retry cleanly and fall back to `--gpu T4` (15 GB VRAM) with tiled inference (`--tile 512`) to prevent CUDA OOM.
    - Always wrap execution in `try/finally` so `colab stop -s demo1-upscale` executes even on error, and confirm 0 active sessions afterward.
 
-3. Neural Super-Resolution + Natural Face Restoration:
+3. Neural Super-Resolution + Natural Face Restoration (Blurry Source Stage):
    - Extract source frames losslessly on the Colab VM.
-   - Upscale every frame with `RealESRGAN_x4plus` on CUDA (real neural detail reconstruction, never plain bicubic resize).
-   - For frames containing human faces, run `GFPGAN v1.4` (or `CodeFormer` with fidelity weight `w=0.7`) and blend restored faces at 80% restored / 20% original upscaled texture so skin pores, eyes, and beard/hair look sharp without plastic AI smoothing.
-   - Scale cleanly to exact `3840x2160` (`yuv420p`) while preserving original aspect ratio.
+   - Restore every blurry frame with `RealESRGAN_x4plus` on CUDA (real neural detail reconstruction rather than plain bicubic scaling).
+   - For frames containing human faces, run `GFPGAN v1.4` (or `CodeFormer` with fidelity weight `w=0.7`) and blend restored faces at 80% restored / 20% original upscaled texture so skin pores, eyes, and hair look sharp without plastic AI smoothing.
+   - Reassemble the restored neural frames preserving aspect ratio (letterbox/pad cleanly if non-16:9).
 
-4. Smooth 60fps Frame Interpolation & Hardware Encode:
-   - Run GPU optical-flow frame interpolation (RIFE or PyTorch RAFT optical flow via `scripts/shared_upscale_4k60.py`, skipping flow-warping across hard scene cuts where mean flow >= 28px to prevent ghosting) to output true constant `60 fps`.
-   - Encode with NVIDIA hardware `h264_nvenc` (`-preset p5 -cq 18 -pix_fmt yuv420p -movflags +faststart`; fallback `libx264 -crf 17`) and mux back the preserved original audio.
+4. Smooth 60fps Optical-Flow Interpolation & Hardware Encode:
+   - Pass the neurally restored clip through GPU optical-flow frame interpolation (RIFE or PyTorch RAFT optical flow via `scripts/shared_upscale_4k60.py`, skipping flow-warping across hard scene cuts where mean flow >= 28px to prevent ghosting, preserving aspect ratio and muxing the source audio track) to output constant `60 fps` at `3840x2160`.
+   - Encode with NVIDIA hardware `h264_nvenc` (`-preset p5 -cq 18 -pix_fmt yuv420p -movflags +faststart`; fallback `libx264 -crf 17`).
 
 5. Visual Proof & Honest Quality Check:
-   - Build a 1080p side-by-side split-screen comparison video (`before_after_comparison.mp4`) with left = original upscaled nearest/bilinear (`Original`) and right = `Restored 4K 60fps`, crisp center divider, and top pill labels.
+   - Build a 1080p side-by-side split-screen comparison video (`before_after_comparison.mp4`) with left = `Original` and right = `Restored 4K 60fps`, crisp center divider, and top pill labels.
    - Build a high-res zoomed crop sheet (`before_after_zoom.png`) showing both a tight face crop and a tight text/UI crop so I can inspect restoration quality and spot any tiny unreadable subtext honestly.
    - Download `restored_4k_60fps.mp4`, `before_after_comparison.mp4`, and `before_after_zoom.png` into `workspace-folders/finished/demo1_upscale/`.
 
 Finish by verifying the final file with `ffprobe`, embedding the zoom sheet inline, and printing a receipt table: Source Specs | Output Specs | GPU Used | Wall Time | Estimated Cost in Cents (`L4 = 23.3c/hr`, `T4 = 12.4c/hr`) | Active GPUs Remaining (0).
 
 ========================================================================
-PROMPT 02: DEMO 2: VOICESTUDIO PRIVATE VOICE CLONING & BROADCAST AUDIO CLEANUP
+PROMPT 02: DEMO 2: PRIVATE OMNIVOICE CLONING & BROADCAST AUDIO CLEANUP
 ========================================================================
-(Place a noisy recording and a clean 30-second voice sample inside workspace-folders/voice/. Verified Colab T4 runs: Demucs 44s (0.15c) + VoiceStudio clone (~2c).)
+(Place a noisy recording and a clean 30-second voice sample inside workspace-folders/voice/. Uses the live official k2-fsa/OmniVoice engine (replacing the removed third-party VoiceStudio wrapper). Verified Colab T4 runs: Demucs 44s (0.15c) + OmniVoice clone (~2c).)
 
-Run a two-part private audio engineering pipeline strictly on my Google Colab GPU using the files in `workspace-folders/voice/`: first rescue my noisy recording into clean broadcast vocals, then deploy the open-source VoiceStudio app (`https://github.com/debpalash/VoiceStudio`) privately on Colab to clone my voice from my 30-second sample and read a custom script.
+Run a two-part private audio engineering pipeline strictly on my Google Colab GPU using the files in `workspace-folders/voice/`: first rescue my noisy recording into clean broadcast vocals, then run the open-source `k2-fsa/OmniVoice` engine (`https://github.com/k2-fsa/OmniVoice`) privately on Colab to clone my voice from my 30-second sample and read a custom script.
 
 Execute these exact stages:
 
@@ -94,25 +94,24 @@ Execute these exact stages:
    - Apply a gentle broadcast vocal chain in ffmpeg: 80 Hz high-pass filter, subtle presence/de-ess control, gentle 2.5:1 dynamic compression, and two-pass EBU R128 loudness normalization targeting `-14.0 LUFS` integrated loudness and `-1.5 dBTP` true peak.
    - Export 48kHz 24-bit PCM `clean_vocals.wav` AND a matching loudness-aligned `before_noisy_reference.wav` so A/B playback comparisons are fair.
 
-3. Stage B: Private VoiceStudio Deployment & Voice Cloning:
-   - Clone `https://github.com/debpalash/VoiceStudio` onto the Colab VM.
-   - Install backend dependencies using `uv pip install --system` while strictly respecting `deploy/torch-constraints.txt` and `deploy/security-constraints.txt` so Colab's preinstalled CUDA PyTorch is never overwritten.
-   - Build the frontend (`bun` / `npm`) if needed and launch `OMNIVOICE_SERVER_MODE=1 uvicorn backend.main:app --host 127.0.0.1 --port 3900` using the default `k2-fsa/OmniVoice` engine (~2.5 GB VRAM on T4).
-   - Open an encrypted local SSH tunnel (`colab ssh -s demo2-audio --proxy-mode`, forwarding local port `3900` to remote `127.0.0.1:3900`) so the web UI stays 100% private to my laptop.
-   - Upload my 30-second reference WAV to create a saved voice profile, synthesize my target script (`[PASTE YOUR SCRIPT HERE]`), apply `-14.0 LUFS` loudness matching, and capture a clean screenshot of the running VoiceStudio UI (`voicestudio_ui.png`).
+3. Stage B: Private OmniVoice Cloning & Optional Web UI on Colab:
+   - Install the official `omnivoice` package (`pip install omnivoice` or `pip install git+https://github.com/k2-fsa/OmniVoice.git`) while keeping Colab's preinstalled CUDA PyTorch intact (~2.5 GB VRAM on T4, 600+ languages).
+   - Using OmniVoice's Python API (`OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cuda:0", dtype=torch.float16)`), encode my 30-second reference WAV once into a reusable saved voice profile (`prompt = model.create_voice_clone_prompt(ref_audio="voice_sample_30s.wav")`, `prompt.save("my_voice_profile.pt")`).
+   - Synthesize my target script (`[PASTE YOUR SCRIPT HERE]`) with `model.generate(...)`, write `cloned_voice_raw.wav` (`24 kHz`), and loudness-match to `-14.0 LUFS` as `cloned_voice.wav`.
+   - Optional interactive UI mode: if I ask to open the live web UI in my browser, run `omnivoice-demo --ip 127.0.0.1 --port 8001` on Colab and open an encrypted local SSH tunnel (`colab ssh -s demo2-audio --proxy-mode`, forwarding local port `8001` to remote `127.0.0.1:8001`) so the UI stays 100% private to my laptop.
 
 4. Download, Cleanup & License Reminder:
-   - Download `clean_vocals.wav`, `before_noisy_reference.wav`, `cloned_voice.wav`, and `voicestudio_ui.png` into `workspace-folders/finished/demo2_audio/`.
+   - Download `clean_vocals.wav`, `before_noisy_reference.wav`, `cloned_voice.wav`, and `my_voice_profile.pt` into `workspace-folders/finished/demo2_audio/`.
    - Verify every WAV file with `ffprobe` (sample rate, channels, duration, LUFS peak check).
-   - Close the SSH tunnel, run `colab stop -s demo2-audio`, and verify 0 active GPUs.
+   - Close any SSH tunnel, run `colab stop -s demo2-audio`, and verify 0 active GPUs.
    - Include an explicit license reminder in the receipt: default OmniVoice weights are licensed `CC-BY-NC` (free for personal use; verify commercial licensing before client delivery).
 
 Print a summary table showing Stage | Input Duration | Colab Time | Loudness (LUFS) | Cost in Cents | Active GPUs (0).
 
 ========================================================================
-PROMPT 03: DEMO 3: HORIZONTAL LONG-FORM VIDEO INTO 3 FACE-TRACKED VERTICAL 9:16 SHORTS
+PROMPT 03: DEMO 3: ONE HORIZONTAL VIDEO INTO 3 VERTICAL 9:16 SHORTS
 ========================================================================
-(Drop a horizontal talking-head video into workspace-folders/video/. Verified Colab T4 run: 42s transcribe + 124s render = 2m46s, 0.58 cents.)
+(Drop a horizontal talking-head video into workspace-folders/video/. Verified Colab T4 run: 42s transcribe + 124s render = 2m 46s, 0.58 cents.)
 
 Take the horizontal 16:9 video in `workspace-folders/video/` and automatically convert it into 3 ready-to-post vertical 9:16 Shorts (`1080x1920`) strictly on my Google Colab GPU.
 
@@ -145,7 +144,7 @@ Execute this complete pipeline with zero shortcuts:
 Embed `shorts_preview.png` inline and print a summary table: Short # | Opening Hook Line | Timestamp Range | Duration | Render Time | Cost in Cents.
 
 ========================================================================
-PROMPT 04: DEMO 4: PRIVATE SCANNED PDFS, CONTRACTS & LEGAL INVOICES TO VERIFIED CSV & EXCEL
+PROMPT 04: DEMO 4: PRIVATE SCANNED PDFS & LEGAL INVOICES TO VERIFIED CSV/EXCEL
 ========================================================================
 (Drop flat unhighlightable scanned PDFs into workspace-folders/invoices/. Verified Colab T4 run: 10 PDFs read in 12.7s / 51.6s total, 0.18 cents.)
 
@@ -183,9 +182,9 @@ Follow this privacy-first extraction and mathematical audit workflow:
 Print a clean Markdown table listing every file, vendor, invoice #, subtotal, tax, total due, math check status, grand total across all PDFs, OCR read time, total wall time, and cost in cents.
 
 ========================================================================
-PROMPT 05: DEMO 5: CLOUD VIDEO EDITING, AUTO PRIVACY BLUR & HIGGSFIELD MCP B-ROLL ON COLAB
+PROMPT 05: DEMO 5: CLOUD VIDEO EDITING, PRIVACY OCR BLUR & HIGGSFIELD MCP B-ROLL
 ========================================================================
-(Modeled on the verified NM6 4-minute 4K Screen Studio Colab L4 benchmark (10.12 cents clean run; 4 min GPU render vs ~21 min CPU-only laptop).)
+(Modeled on a verified 4-minute 4K Screen Studio Colab L4 benchmark (10.12 cents clean run; 4 min active GPU encode vs ~21 min CPU-only laptop).)
 
 Edit and render my multi-track Screen Studio or talking-head recording inside `workspace-folders/video/` into a polished 4K master and 1080p preview by offloading the heavy AI transcription, vocal cleanup, privacy blur sweep, and hardware video compositing onto my Google Colab GPU, while orchestrating custom B-roll via Higgsfield MCP.
 
@@ -209,7 +208,7 @@ Execute this staged production pipeline:
 
 4. Stage 4 (Colab L4/T4): Privacy OCR Sweep + Single-Pass 4K/1080p GPU Render:
    - Upload the 4K webcam and screen recording in chunked SHA-256 verified parts alongside `edit_plan.json`.
-   - Run a CUDA `EasyOCR` privacy sweep across screen frames to automatically detect and Gaussian-blur sensitive tokens (account balances, email addresses, API key prefixes like `sk-`, billing pages, tokens) with padded bounding boxes and temporal hold across neighboring frames.
+   - Run a CUDA `EasyOCR` privacy sweep across screen frames to automatically detect and Gaussian-blur sensitive tokens (account balances, email addresses, API key names, key prefixes like `sk-`, billing rows, tokens) with padded bounding boxes and temporal hold across neighboring frames.
    - Composite all layouts, zooms, blurs, and cards in one CUDA pass encoding BOTH `edited_master_4k.mp4` (`3840x2160`, `h264_nvenc -preset p5 -cq 18`) and `edited_preview_1080p.mp4` (`1920x1080`), muxing the single-pass `-14.0 LUFS` audio master.
    - Generate a 16-frame contact sheet (`edit_qc_sheet.jpg`) covering every layout transition, zoom, card, and privacy blur for visual QC.
 
@@ -218,41 +217,41 @@ Execute this staged production pipeline:
    - Confirm `colab stop` and 0 active sessions. Embed `edit_qc_sheet.jpg` inline and print a stage-by-stage table: Stage | Wall Time | GPU | Cost in Cents | Render Speed vs CPU-Only Laptop.
 
 ========================================================================
-PROMPT 06A: DEMO 6 (STAGES 1 & 2): FORMA ZERO-GPU 3D MODEL + HEADLESS BLENDER 4.2.3 CYCLES ON COLAB
+PROMPT 06A: DEMO 6 (STAGES 1-2): SCULTA 3D CAD (FORMERLY FORMA) + HEADLESS BLENDER 4.2.3 ON COLAB
 ========================================================================
-(Exact production recipe that avoids the Colab T4 OptiX denoiser crash. Forma builds geometry locally in <40ms; Colab renders 6 plates + 2 hero stills + 6 sweeps for ~2.2 cents.)
+(Note: Forma was renamed Sculta (sculta-3d) on GitHub/npm. Exact production recipe avoiding the Colab T4 OptiX denoiser crash. Sculta builds geometry locally in under 40ms; Colab renders 6 plates + 2 hero stills + 6 sweeps for ~2.2 cents.)
 
-Build a 100% original, watermark-free 3D architectural or product scene from my brief or attached floor plan using Forma locally (zero GPU), then render clean 1080p camera plates, hero stills, and animated 3D camera sweeps strictly on my Google Colab GPU using Blender 4.2.3 LTS.
+Build a 100% original, watermark-free 3D architectural or product scene from my brief or attached floor plan using Sculta (formerly Forma, `sculta-3d`) locally with zero GPU, then render clean 1080p camera plates, hero stills, and animated 3D camera sweeps strictly on my Google Colab GPU using Blender 4.2.3 LTS.
 
 Project Brief / Attached Reference: [DESCRIBE YOUR ROOM, BUILDING, BOOTH, OR PRODUCT, OR ATTACH A 2D FLOOR PLAN / SKETCH]
 
 Follow these non-negotiable engineering rules:
 
-1. Stage 1 (Local, Zero GPU): Watertight Forma CAD + 2D Blueprint:
-   - Author clean parametric `Forma-Pipe` source (`work/model_3d.forma`) in real-world meters (`--unit m`) with crisp architectural/industrial proportions, distinct named material groups, and zero intersecting/clipping geometry (verify with `clearance()`).
-   - Evaluate with: `npx -y forma-3d eval --strict --unit m --scene --out output/model_3d.glb --render output/model_4view.png --draw output/work/model_3view.svg output/work/model_3d.forma` and record Forma's millisecond execution time.
-   - Generate a crisp publication-grade 2D technical blueprint (`output/blueprint.png`) with clean dimension labels and zero overlapping text. Visually inspect `model_4view.png` and `blueprint.png` before touching Colab.
+1. Stage 1 (Local, Zero GPU): Watertight Sculta CAD + 2D Blueprint:
+   - Author clean parametric CAD source (`work/model_3d.forma`) in real-world meters (`--unit m`) with crisp architectural/industrial proportions, distinct named material groups, and zero intersecting/clipping geometry (verify with `clearance()`).
+   - Evaluate with: `npx -y sculta-3d eval --strict --unit m --scene --out output/model_3d.glb --render output/model_4view.png --draw work/model_3view.svg work/model_3d.forma` and record local millisecond execution time.
+   - Generate a crisp publication-grade 2D technical blueprint (`output/blueprint.png`) with clean dimension labels and zero overlapping text. Visually inspect `output/model_4view.png` and `output/blueprint.png` before touching Colab.
 
 2. Stage 2 (Colab GPU): Battle-Tested Blender 4.2.3 LTS Cycles Pipeline:
    - Wrap the Colab run with `scripts/colab_slot_lock.py` and an isolated `--config /tmp/colab_demo6_3d.json`, requesting `--gpu L4` first (fallback `--gpu T4`), with `try/finally` guaranteeing `colab stop` and 0 active sessions.
    - Install official Blender 4.2.3 LTS on the Colab VM (`https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz`) using `scripts/blender_colab_423_template.py` as your base.
    - CRITICAL GPU STABILITY RULES (DO NOT DEVIATE):
-     a) Enable ONLY ONE Cycles compute device (`OPTIX` on L4/A100, or `CUDA` on T4; explicitly disable all other devices and CPU so devices never fight).
+     a) Enable ONLY ONE Cycles compute device (`CUDA` on T4, or `OPTIX` on L4/A100; explicitly disable all other devices and CPU so devices never contend).
      b) ALWAYS set `sc.cycles.denoiser = "OPENIMAGEDENOISE"`, `sc.cycles.denoising_use_gpu = True`, `sc.cycles.denoising_prefilter = "FAST"`, and `sc.cycles.denoising_input_passes = "RGB_ALBEDO"`. NEVER set `sc.cycles.denoiser = "OPTIX"` (Colab T4 lacks `libnvoptix` denoiser and crashes immediately).
      c) Set color management to `AgX` (`AgX - Medium High Contrast`), enable `use_persistent_data = True` and `use_adaptive_sampling = True`.
-   - Import `model_3d.glb`, apply clean neutral architectural/studio shaders (warm neutral lighting, crisp glass/wood/stone/metal roughness separation, clean world sky or studio cyclorama), and verify zero wall clipping on every camera frustum.
+   - Import `output/model_3d.glb`, apply clean neutral architectural/studio shaders (warm neutral lighting, crisp glass/wood/stone/metal roughness separation, clean world sky or studio cyclorama), and verify zero wall clipping on every camera frustum.
 
 3. Required 3D Render Outputs:
    - 6 Camera Plates (`plates_3d/plate_01.png` .. `plate_06.png`): `1920x1080` PNG, `64 samples`, `adaptive_threshold = 0.025`, `max_bounces = 5` (covering establishing hero, key interiors/details, and aerial/cutaway angle).
    - 2 Hero 3D Stills (`hero_01.png`, `hero_02.png`): `1920x1080` PNG, `96 samples` (e.g., architectural cutaway dollhouse or exploded product hero).
-   - 6 Animated 3D Sweeps (`sweeps_3d/sweep_01.mp4` .. `sweep_06.mp4` + stitched `all_3d_sweeps.mp4`): `1280x720`, 48 frames @ `24fps` (2.0s smooth dolly/orbit per angle), `10 samples`, `adaptive_threshold = 0.06`, `max_bounces = 3`.
+   - 6 Animated 3D Sweeps (`sweeps_3d/sweep_01.mp4` .. `sweep_06.mp4` + stitched `all_3d_sweeps.mp4`): `1280x720`, 72 frames @ `24fps` (3.0s smooth dolly/orbit per angle matching 3.0s split-screen chapters), `10 samples`, `adaptive_threshold = 0.06`, `max_bounces = 3`.
 
 4. Visual QC Gate & Cost Receipt:
    - Download all plates, hero stills, and sweeps, build a contact sheet (`plates_3d_qc.jpg`), stop the Colab GPU, and inspect EVERY plate for clipping, dark framing, or floating objects before running Prompt 06B.
    - Print a table: Stage | Resolution & Samples | Active Render Time | Total Session Time | Cost in Cents | Active GPUs (0).
 
 ========================================================================
-PROMPT 06B: DEMO 6 (STAGES 3 & 4): HYPER-PHOTOREAL STILLS + HIGGSFIELD MCP MOTION + COLAB 4K 60FPS MASTER
+PROMPT 06B: DEMO 6 (STAGES 3-4): PHOTOREAL STILLS + HIGGSFIELD MAGI-2 + COLAB 4K60
 ========================================================================
 (Run after approving the 6 Blender 3D plates from Prompt 06A. Keeps Colab compute (~2.1c for 4K60) clearly separated from paid image/video API credits.)
 
@@ -273,40 +272,40 @@ Execute Stages 3 and 4 with strict visual QC gates:
 
 3. Stage 4B: Colab GPU 4K 60fps Master + 3D-vs-Photoreal Split-Screen Reel:
    - Upload `photoreal_tour_raw.mp4` and `scripts/shared_upscale_4k60.py` to my Google Colab GPU (wrapped in `scripts/colab_slot_lock.py` + `--config /tmp/colab_demo6_4k60.json`, `--gpu L4` or `T4`, guaranteed `finally: colab stop`).
-   - Run `shared_upscale_4k60.py` to interpolate 25fps -> 60fps via PyTorch RAFT optical flow, sharpen/upscale to `3840x2160`, and encode `master_4k_60fps.mp4` with `h264_nvenc` (`-preset p5 -cq 18`). Download, verify with `ffprobe`, and confirm 0 active Colab sessions.
-   - Build a clean dark-mode `1920x1080` side-by-side comparison reel (`3d_vs_photoreal_split.mp4`, 18s = 6 chapters x 3.0s) pairing each Blender 3D sweep on the left with its matching photoreal `MAGI-2` clip on the right, with clean chapter titles and zero aspect cropping.
+   - Run `shared_upscale_4k60.py` to interpolate 25fps -> 60fps via PyTorch RAFT optical flow, sharpen/upscale cleanly to `3840x2160` preserving aspect ratio, and encode `master_4k_60fps.mp4` with `h264_nvenc` (`-preset p5 -cq 18`). Download, verify with `ffprobe`, and confirm 0 active Colab sessions.
+   - Build a clean dark-mode `1920x1080` side-by-side comparison reel (`3d_vs_photoreal_split.mp4`, 18s = 6 chapters x 3.0s) pairing each 3.0s Blender 3D sweep on the left with the first 3.0s of its matching photoreal `MAGI-2` clip on the right, with clean chapter titles and zero aspect cropping.
 
 Finish with a transparent receipt separating bundled Google Colab cost (cents) from external paid API usage (GPT Image stills + Higgsfield credits used).
 
 ========================================================================
-PROMPT 06C: DEMO 6 COMMERCIAL VERTICALS: 6 READY-TO-SWAP PLUG-IN BRIEFS FOR PROMPTS 06A + 06B
+PROMPT 06C: DEMO 6 COMMERCIAL VERTICAL PLUG-IN BRIEFS (6 READY-TO-SWAP TEMPLATES)
 ========================================================================
-(Paste any single vertical brief below into Prompt 06A + 06B (swap in your brand name, dimensions, or product) to reproduce all 6 commercial showcases from the video.)
+(Paste any single vertical brief below into Prompt 06A + 06B (swap in your brand name, dimensions, or product) to reproduce all 6 commercial showcases.)
 
-Choose ONE commercial vertical brief below and execute it end-to-end using Prompt 06A (Forma local 3D + Blender 4.2.3 on Colab) followed by Prompt 06B (GPT Image photoreal + Higgsfield MAGI-2 + Colab 4K 60fps):
+Choose ONE commercial vertical brief below and execute it end-to-end using Prompt 06A (Sculta local 3D + Blender 4.2.3 on Colab) followed by Prompt 06B (GPT Image photoreal + Higgsfield MAGI-2 + Colab 4K 60fps):
 
 [OPTION 1 - TRADE SHOW BOOTH PRE-VIZ (20x20 FT PAVILION)]
 Build a 20x20 ft (6.1m x 6.1m) island trade show booth for [BRAND NAME] featuring an overhead suspended black-and-LED rigging banner, a hero curved keynote LED demo wall, 4 freestanding interactive kiosk pedestals with angled displays, a front reception desk, and a slatted warm-oak semi-private VIP meeting lounge in the rear. Shoot 6 plates: aisle approach, keynote LED wall, demo kiosks, VIP lounge interior, rear corner sightline, and high aerial island overview. Render convention-hall polished concrete floors, exposed truss ceiling lighting, and subtle background trade-show booths.
 
 [OPTION 2 - REAL ESTATE FLOOR PLAN TO 4K PROPERTY TOUR]
-[Attach 2D floor plan] Build a clean two-level residential home in Forma preserving every room dimension, stair placement, window opening, and exterior massing from the attached blueprint (zero overlapping walls). Render a 3D architectural dollhouse cutaway hero still PLUS 6 camera plates (front exterior facade, living room, dining room + floating stair, kitchen island, primary bedroom, and backyard patio). Stage all 6 plates in cohesive crisp overcast/daytime architectural photography (natural white oak, travertine, matte black window mullions, real foliage outside every window).
+[Attach 2D floor plan] Build a clean two-level residential home in Sculta preserving every room dimension, stair placement, window opening, and exterior massing from the attached blueprint (zero overlapping walls). Render a 3D architectural dollhouse cutaway hero still PLUS 6 camera plates (front exterior facade, living room, dining room + floating stair, kitchen island, primary bedroom, and backyard patio). Stage all 6 plates in cohesive crisp overcast/daytime architectural photography (natural white oak, travertine, matte black window mullions, real foliage outside every window).
 
 [OPTION 3 - CAFE / RETAIL BUILD-OUT WITH 3 FINISH PACKAGES]
-Build a commercial specialty coffee shop lease space in Forma (fluted service bar, pastry vitrine, dual-group espresso bar, wall menu board, slatted acoustic ceiling, communal oak table, storefront glazing). Render 1 hero camera angle on Colab, then generate 3 distinct photoreal finish configurator packages locked to the exact same camera and geometry: Package A (Warm Oak, Honed Travertine, Exposed Brick), Package B (Smoked Walnut, Verde Marble, Charcoal Plaster), Package C (Gallery White Limewash, Honed Concrete, Brushed Steel), and assemble a 3-up client comparison sheet plus a 4K walkthrough of the winning finish.
+Build a commercial specialty coffee shop lease space in Sculta (fluted service bar, pastry vitrine, dual-group espresso bar, wall menu board, slatted acoustic ceiling, communal oak table, storefront glazing). Render 1 hero camera angle on Colab, then generate 3 distinct photoreal finish configurator packages locked to the exact same camera and geometry: Package A (Warm Oak, Honed Travertine, Exposed Brick), Package B (Smoked Walnut, Verde Marble, Charcoal Plaster), Package C (Gallery White Limewash, Honed Concrete, Brushed Steel), and assemble a 3-up client comparison sheet plus a 4K walkthrough of the winning finish.
 
 [OPTION 4 - FURNITURE CATALOG 4-SKU FINISH CONFIGURATOR]
-Model a single architectural lounge chair or furniture piece in Forma with accurate joinery, angled timber legs, and beveled seat/back cushions. Render 1 studio 3/4 Blender plate plus 5 detail/environment plates on Colab. From the single studio plate, generate 4 catalog SKU finishes with zero studio reshoot (SKU A: Natural White Oak + Oat Boucle, SKU B: American Walnut + Cognac Saddle Leather, SKU C: Ebonized Black Ash + Charcoal Wool, SKU D: Natural Cherry + Moss Olive Linen) arranged into a 2x2 e-commerce configurator sheet plus a 4K turntable ad.
+Model a single architectural lounge chair or furniture piece in Sculta with accurate joinery, angled timber legs, and beveled seat/back cushions. Render 1 studio 3/4 Blender plate plus 5 detail/environment plates on Colab. From the single studio plate, generate 4 catalog SKU finishes with zero studio reshoot (SKU A: Natural White Oak + Oat Boucle, SKU B: American Walnut + Cognac Saddle Leather, SKU C: Ebonized Black Ash + Charcoal Wool, SKU D: Natural Cherry + Moss Olive Linen) arranged into a 2x2 e-commerce configurator sheet plus a 4K turntable ad.
 
 [OPTION 5 - HARDWARE / APPLIANCE EXPLODED 3D COMMERCIAL]
-Model a precision countertop espresso machine or hardware product in Forma with separate modular sub-assemblies (chassis, group head, portafilter, drip tray, steam wand, rotary dials, water reservoir). Render both an assembled studio hero AND an exploded-view 3D hero plate showing internal component separation, then run 6 macro/hero photoreal passes (brushed stainless steel, knurled aluminum, walnut handles, real espresso crema and steam) animated into a 4K 60fps launch commercial.
+Model a precision countertop espresso machine or hardware product in Sculta with separate modular sub-assemblies (chassis, group head, portafilter, drip tray, steam wand, rotary dials, water reservoir). Render both an assembled studio hero AND an exploded-view 3D hero plate showing internal component separation, then run 6 macro/hero photoreal passes (brushed stainless steel, knurled aluminum, walnut handles, real espresso crema and steam) animated into a 4K 60fps launch commercial.
 
 [OPTION 6 - LUXURY CPG / SKINCARE BOTTLE COMMERCIAL]
-Model a minimalist sculptural glass dropper bottle and matching ceramic jar in Forma with exact cap proportions, glass wall thickness, and embossed label recess. Shoot 6 macro/editorial Blender lighting plates on Colab (travertine plinth, caustic water ripples, backlit frosted amber/botanical glass, editorial flat-lay), convert to luxury campaign photography with tactile condensation droplets and subtle botanical shadows, and animate into a 4K 60fps commercial.
+Model a minimalist sculptural glass dropper bottle and matching ceramic jar in Sculta with exact cap proportions, glass wall thickness, and embossed label recess. Shoot 6 macro/editorial Blender lighting plates on Colab (travertine plinth, caustic water ripples, backlit frosted amber/botanical glass, editorial flat-lay), convert to luxury campaign photography with tactile condensation droplets and subtle botanical shadows, and animate into a 4K 60fps commercial.
 
 ========================================================================
-PROMPT 06D: DEMO 6 BONUS: FLAT-PACK MANUAL PHOTO TO STEP-BY-STEP 4K 60FPS 3D ASSEMBLY ANIMATION
+PROMPT 06D: DEMO 6 BONUS: FLAT-PACK CABINET MANUAL TO 4K 3D ASSEMBLY VIDEO
 ========================================================================
-(Attach a photo of any flat-pack furniture manual (modeled on the verified IKEA ALEX 5-Drawer run: 86 Forma parts, 0 collisions, 14s 4K 60fps on Colab L4 for 4.59 cents).)
+(Attach a photo of any flat-pack furniture manual (modeled on the verified ALEX-style 5-drawer cabinet run: 86 CAD parts, 0 collisions, 14s 4K 60fps on Colab L4 for 4.59 cents, separate from the ~18c 6-demo total).)
 
 [Attach photo or PDF page of flat-pack cabinet / furniture assembly instructions]
 
@@ -314,14 +313,14 @@ Turn the attached flat-pack assembly manual into a crystal-clear, collision-free
 
 Execute this exact 4-stage pipeline:
 
-1. Manual Spec Extraction & Watertight Forma CAD (Local, Zero GPU):
+1. Manual Spec Extraction & Watertight Sculta CAD (Local, Zero GPU):
    - Read the attached instructions image and extract a structured JSON specification (`spec.json`) listing exact outer dimensions (width, depth, height, panel thickness in mm), every panel, drawer box, steel runner rail, wooden dowel, cam-lock fastener, and the exact physical assembly order.
-   - Build the complete multi-part model in Forma (`npx -y forma-3d eval --strict --unit m --scene`) organizing every movable piece into named assembly groups (e.g., base panel, dowels, left/right side panels, steel drawer runners, back panel in dado slot, top panel, individual drawers 1 to 5).
-   - Verify zero clipping in the assembled state and render `model_4view.png` locally to confirm proportions before rendering.
+   - Build the complete multi-part model in Sculta (`npx -y sculta-3d eval --strict --unit m --scene --out output/model_3d.glb --render output/model_4view.png work/model_3d.forma`) organizing every movable piece into named assembly groups (e.g., base panel, dowels, left/right side panels, steel drawer runners, back panel in dado slot, top panel, individual drawers 1 to 5).
+   - Verify zero clipping in the assembled state and render `output/model_4view.png` locally to confirm proportions before rendering.
 
 2. Collision-Free Step-by-Step Keyframe Animation (Blender 4.2.3 on Colab GPU):
    - Wrap Colab execution with `scripts/colab_slot_lock.py` and `--config /tmp/colab_demo6_assembly.json` (`--gpu L4`, fallback `--gpu T4`, guaranteed `finally: colab stop`).
-   - Install official Blender 4.2.3 LTS on the Colab VM, enable ONE compute device (`OPTIX` on L4 or `CUDA` on T4), and strictly use `sc.cycles.denoiser = "OPENIMAGEDENOISE"` (`denoising_use_gpu = True`, `FAST`, `RGB_ALBEDO`) with `AgX - Medium High Contrast`.
+   - Install official Blender 4.2.3 LTS on the Colab VM, enable ONE compute device (`CUDA` on T4 or `OPTIX` on L4), and strictly use `sc.cycles.denoiser = "OPENIMAGEDENOISE"` (`denoising_use_gpu = True`, `FAST`, `RGB_ALBEDO`) with `AgX - Medium High Contrast`.
    - Place the cabinet on a clean bright studio cyclorama with soft three-point + backdrop wash lighting (avoid dark corner vignette) and realistic matte melamine, raw birch plywood drawer edges, and brushed steel runner shaders.
    - Animate a 14-second (`350 frames @ 25fps`, `1920x1080`, `28 samples`) step-by-step build sequence using ease-out slide trajectories:
      - `0.0s - 2.0s`: Clean exploded flat-pack layout showing every component clearly.

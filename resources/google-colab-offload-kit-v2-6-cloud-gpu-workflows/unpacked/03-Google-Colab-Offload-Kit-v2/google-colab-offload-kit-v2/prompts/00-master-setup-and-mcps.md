@@ -1,6 +1,6 @@
-# Prompt 00: Master Setup: Colab MCP, CLI, T3 Code, Forma, Higgsfield & Billing Guardrail
+# Prompt 00: Master Setup, MCP Connectors, Slot-Lock & Billing Guardrail
 
-*Unzip 03-Google-Colab-Part-2-Kit.zip, open google-colab-offload-kit-v2/ in Antigravity, Claude Code, Codex, or T3 Code, and paste this prompt first.*
+*Unzip 03-Google-Colab-Offload-Kit-v2.zip, open google-colab-offload-kit-v2/ in Antigravity, Claude Code, Codex, or T3 Code, and paste this prompt first.*
 
 ```text
 You are configuring my Google Colab Offload Kit v2 inside this workspace so I can offload heavy GPU workloads directly from chat using the Google Colab compute units already bundled in my Gemini plan.
@@ -8,7 +8,7 @@ You are configuring my Google Colab Offload Kit v2 inside this workspace so I ca
 Read START-HERE.md, CLAUDE.md, and mcp-configs/mcp-setup-reference.md first, then execute this end-to-end onboarding checklist step by step:
 
 1. Environment & Platform Audit:
-   - Check my OS, architecture, Python version (google-colab-cli requires macOS/Linux/WSL with Python 3.12+ or uv), Node.js/npx version (needed for zero-GPU local Forma 3D), and ffmpeg availability.
+   - Check my OS, architecture, Python version (google-colab-cli requires macOS/Linux/WSL with Python 3.12+ or uv), Node.js/npx version (needed for zero-GPU local Sculta 3D, formerly Forma), and ffmpeg availability.
    - If I am on native Windows, guide me cleanly to either WSL or the direct remote Colab MCP URL instead of failing on pip/uv.
 
 2. Google Colab CLI & Remote MCP Setup:
@@ -25,8 +25,8 @@ Read START-HERE.md, CLAUDE.md, and mcp-configs/mcp-setup-reference.md first, the
    - Boot a named test session (`colab new -s verify-kit-v2 --gpu T4`), run `colab exec -s verify-kit-v2 -f scripts/gpu_speed_test.py`, capture the GPU name, VRAM, and FP16 speedup vs CPU, then immediately run `colab stop -s verify-kit-v2` and verify `colab sessions` shows 0 active GPUs.
 
 5. Optional Toolchain Readiness Check:
-   - Test `npx -y forma-3d --version` locally (zero GPU, runs in milliseconds) for Demo 6 CAD modeling.
+   - Test `npx -y sculta-3d --version` locally (Sculta, formerly Forma; zero GPU, runs in milliseconds) for Demo 6 CAD modeling.
    - Ask if I want to connect Higgsfield MCP (for Demo 5 custom B-roll and Demo 6 photoreal video animation) and optional local Blender MCP, and provide the exact connector checklist if yes.
 
-Finish with a clean summary table showing: Remaining Colab Balance (CU and USD), Verified GPU & Speedup, Forma 3D Status, Active GPUs Remaining (must be 0), and which of the 6 workflows I want to run first.
+Finish with a clean summary table showing: Remaining Colab Balance (CU and USD), Verified GPU & Speedup, Sculta 3D Status, Active GPUs Remaining (must be 0), and which of the 6 workflows I want to run first.
 ```

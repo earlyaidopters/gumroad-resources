@@ -1,6 +1,6 @@
-# Prompt 05: Demo 5: Cloud Video Editing, Auto Privacy Blur & Higgsfield MCP B-Roll on Colab
+# Prompt 05: Demo 5: Cloud Video Editing, Privacy OCR Blur & Higgsfield MCP B-Roll
 
-*Modeled on the verified NM6 4-minute 4K Screen Studio Colab L4 benchmark (10.12 cents clean run; 4 min GPU render vs ~21 min CPU-only laptop).*
+*Modeled on a verified 4-minute 4K Screen Studio Colab L4 benchmark (10.12 cents clean run; 4 min active GPU encode vs ~21 min CPU-only laptop).*
 
 ```text
 Edit and render my multi-track Screen Studio or talking-head recording inside `workspace-folders/video/` into a polished 4K master and 1080p preview by offloading the heavy AI transcription, vocal cleanup, privacy blur sweep, and hardware video compositing onto my Google Colab GPU, while orchestrating custom B-roll via Higgsfield MCP.
@@ -25,7 +25,7 @@ Execute this staged production pipeline:
 
 4. Stage 4 (Colab L4/T4): Privacy OCR Sweep + Single-Pass 4K/1080p GPU Render:
    - Upload the 4K webcam and screen recording in chunked SHA-256 verified parts alongside `edit_plan.json`.
-   - Run a CUDA `EasyOCR` privacy sweep across screen frames to automatically detect and Gaussian-blur sensitive tokens (account balances, email addresses, API key prefixes like `sk-`, billing pages, tokens) with padded bounding boxes and temporal hold across neighboring frames.
+   - Run a CUDA `EasyOCR` privacy sweep across screen frames to automatically detect and Gaussian-blur sensitive tokens (account balances, email addresses, API key names, key prefixes like `sk-`, billing rows, tokens) with padded bounding boxes and temporal hold across neighboring frames.
    - Composite all layouts, zooms, blurs, and cards in one CUDA pass encoding BOTH `edited_master_4k.mp4` (`3840x2160`, `h264_nvenc -preset p5 -cq 18`) and `edited_preview_1080p.mp4` (`1920x1080`), muxing the single-pass `-14.0 LUFS` audio master.
    - Generate a 16-frame contact sheet (`edit_qc_sheet.jpg`) covering every layout transition, zoom, card, and privacy blur for visual QC.
 

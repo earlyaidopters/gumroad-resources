@@ -1,5 +1,8 @@
 """
-Quick 5-second GPU verification and speedup benchmark run remotely on Google Colab via `colab run --gpu T4 scripts/gpu_speed_test.py`.
+Quick 5-second GPU verification and speedup benchmark run remotely on Google Colab:
+  colab new -s verify-kit-v2 --gpu T4
+  colab exec -s verify-kit-v2 -f scripts/gpu_speed_test.py
+  colab stop -s verify-kit-v2
 """
 import subprocess
 import time
@@ -16,9 +19,10 @@ print("PyTorch CUDA available:", torch.cuda.is_available())
 if torch.cuda.is_available():
     dev = torch.device("cuda")
     N = 6144
-    # Warmup
     a = torch.randn(N, N, device=dev, dtype=torch.float16)
     b = torch.randn(N, N, device=dev, dtype=torch.float16)
+    # Warmup pass so cuBLAS initializes before timing
+    _ = a @ b
     torch.cuda.synchronize()
 
     t0 = time.perf_counter()

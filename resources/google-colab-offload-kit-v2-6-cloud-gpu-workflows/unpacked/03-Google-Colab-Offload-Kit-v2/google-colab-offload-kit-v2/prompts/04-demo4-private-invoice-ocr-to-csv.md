@@ -1,4 +1,4 @@
-# Prompt 04: Demo 4: Private Scanned PDFs, Contracts & Legal Invoices to Verified CSV & Excel
+# Prompt 04: Demo 4: Private Scanned PDFs & Legal Invoices to Verified CSV/Excel
 
 *Drop flat unhighlightable scanned PDFs into workspace-folders/invoices/. Verified Colab T4 run: 10 PDFs read in 12.7s / 51.6s total, 0.18 cents.*
 

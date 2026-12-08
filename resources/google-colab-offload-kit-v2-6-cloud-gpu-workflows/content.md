@@ -1,27 +1,33 @@
 # Google Colab Offload Kit v2 (6 Cloud GPU Workflows)
-📎 **File:** [`01-Google-Colab-Part-2-Guide.pdf`](files/01-Google-Colab-Part-2-Guide.pdf)
+## Start in 2 minutes
+
+1. Open **01-Google-Colab-Offload-Kit-v2-Guide.pdf** for the 14-page visual playbook, verified ~18c cost receipts, before/after proofs, and clickable setup links.
+2. Unzip **03-Google-Colab-Offload-Kit-v2.zip** and open the folder in Antigravity, Claude Code, Codex, or T3 Code (Mac, Linux, or Windows via WSL).
+3. Copy **Prompt 00** from the PDF or 02-All-Prompts-Copy-Paste.txt and paste it into chat to wire up Colab CLI/MCP, verify Sculta 3D, check your balance in dollars, and run your 5-second GPU test.
+
+📎 **File:** [`01-Google-Colab-Offload-Kit-v2-Guide.pdf`](files/01-Google-Colab-Offload-Kit-v2-Guide.pdf)
 
 📎 **File:** [`02-All-Prompts-Copy-Paste.txt`](files/02-All-Prompts-Copy-Paste.txt)
 
-📎 **File:** [`03-Google-Colab-Part-2-Kit.zip`](files/03-Google-Colab-Part-2-Kit.zip)
+📎 **File:** [`03-Google-Colab-Offload-Kit-v2.zip`](files/03-Google-Colab-Offload-Kit-v2.zip)
 
 ## Public Demo Showcase (Google Drive)
 
-Inspect every finished 4K video, cloned and cleaned WAV audio, vertical Short, verified invoice CSV, and 3D commercial render from all 6 demos.
+Inspect finished 4K videos, cleaned and cloned WAV audio, 3 vertical Shorts, verified invoice CSV, cloud-edited 4K footage, and 3D commercial renders from all 6 demos.
 
 [OPEN DEMO SHOWCASE](https://drive.google.com/drive/folders/1TI9UXaZFHikZRF_RIGLFG531XapF_ppu)
 
-## Forma 3D (Free Open-Source CAD)
+## Sculta 3D, Formerly Forma (Free Open-Source CAD)
 
-Zero-GPU open-source 3D CAD engine that turns AI measurements into watertight 3D models in milliseconds.
+Zero-GPU open-source 3D CAD engine (~1.2 MB native) that turns AI measurements into watertight 3D models in milliseconds.
 
-[VIEW FORMA ON GITHUB](https://github.com/wrong-nebula/forma)
+[VIEW SCULTA ON GITHUB](https://github.com/wrong-nebula/sculta)
 
-## VoiceStudio (Open-Source Voice Cloning)
+## OmniVoice (Open-Source Voice Cloning)
 
-Run a full private voice cloning studio directly on your bundled Google Colab GPU.
+Live official voice-cloning engine and built-in Colab web UI (600+ languages, ~2.5 GB VRAM on Tesla T4).
 
-[VIEW VOICESTUDIO ON GITHUB](https://github.com/debpalash/VoiceStudio)
+[VIEW OMNIVOICE ON GITHUB](https://github.com/k2-fsa/OmniVoice)
 
 ## Higgsfield MCP
 
@@ -37,13 +43,13 @@ Check how many monthly Google Colab Compute Units are bundled inside your curren
 
 ---
 
-## Want more like this? 🧠
+## Want more workflows like this? 🧠
 
-Inside the Early AI Dopters community, you get the full **LIVING** Claude Code Magic course:
+Inside the **Early AI-dopters** community, you get:
 
-- The fundamentals behind this resource taught from zero
-- The exact patterns used to build it, walked through step by step in a dedicated module
-- Direct access to me and my team of coaches when you hit a wall
-- A working group of builders shipping their own versions
+- Weekly live workshops covering real AI setups, MCP workflows, and practical cloud GPU offloads
+- Copy-paste templates, production prompts, scripts, and starter kits from every walkthrough
+- Direct access to Mark and our team of coaches when you hit a wall
+- A working group of builders shipping real AI systems every week
 
-[JOIN US](https://www.skool.com/earlyaidopters/about)
+[JOIN EARLY AI-DOPTERS](https://www.skool.com/earlyaidopters/about)

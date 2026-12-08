@@ -3,13 +3,13 @@
 Proven Blender 4.2.3 LTS Headless Colab GPU Render Template (Demo 6).
 
 Why this template matters:
-1. Enables ONLY ONE Cycles compute device (OPTIX on L4/A100, CUDA on T4) so
-   devices never contend or silently fall back to CPU.
+1. Selects CUDA cleanly on Tesla T4 (and OPTIX on L4/A100/H100) and enables
+   ONLY ONE Cycles compute device so backends never contend or fall back to CPU.
 2. Uses GPU OpenImageDenoise (OPENIMAGEDENOISE) instead of OPTIX denoiser.
    Colab Tesla T4 VMs lack libnvoptix denoiser and crash immediately if
    sc.cycles.denoiser = "OPTIX" is set.
-3. Configures AgX Medium High Contrast, persistent data, and adaptive sampling
-   for crisp 1080p plates (64 samples) and fast 720p sweeps (10 samples).
+3. Renders all 6 standard camera plates (plate_01.png .. plate_06.png) matching
+   Prompt 06A with AgX Medium High Contrast, persistent data, and adaptive sampling.
 
 Run remotely on Colab VM after installing Blender 4.2.3 LTS:
   /opt/blender/blender -b --python blender_colab_423_template.py -- \
@@ -18,6 +18,7 @@ Run remotely on Colab VM after installing Blender 4.2.3 LTS:
 import argparse
 import math
 import os
+import subprocess
 import sys
 import bpy
 from mathutils import Vector
@@ -26,7 +27,7 @@ from mathutils import Vector
 def parse_args():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     p = argparse.ArgumentParser()
-    p.add_argument("--glb", required=True, help="Path to watertight Forma GLB file")
+    p.add_argument("--glb", required=True, help="Path to watertight Sculta/Forma GLB file")
     p.add_argument("--out", default="/content/plates_3d", help="Output directory")
     p.add_argument("--samples", type=int, default=64, help="Cycles samples (64 plates, 96 hero, 10 sweeps)")
     p.add_argument("--width", type=int, default=1920)
@@ -34,13 +35,28 @@ def parse_args():
     return p.parse_args(argv)
 
 
+def detect_gpu_name():
+    try:
+        out = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=name", "--format=csv,noheader"],
+            text=True
+        ).strip()
+        return out
+    except Exception:
+        return ""
+
+
 def configure_colab_cycles_gpu(scene, samples=64, width=1920, height=1080):
     scene.render.engine = "CYCLES"
     scene.cycles.device = "GPU"
 
+    gpu_name = detect_gpu_name().upper()
+    # Use CUDA directly on Tesla T4; prefer OPTIX on Ada/Ampere/Hopper (L4, A100, H100)
+    backend_order = ("CUDA", "OPTIX") if "T4" in gpu_name else ("OPTIX", "CUDA")
+
     prefs = bpy.context.preferences.addons["cycles"].preferences
     chosen_dt = None
-    for dt in ("OPTIX", "CUDA"):
+    for dt in backend_order:
         try:
             prefs.compute_device_type = dt
             prefs.get_devices()
@@ -57,7 +73,7 @@ def configure_colab_cycles_gpu(scene, samples=64, width=1920, height=1080):
     # CRITICAL: Enable ONLY the chosen GPU compute device type (never both CUDA + OPTIX)
     for d in prefs.devices:
         d.use = (d.type == chosen_dt)
-    print(f"[BLENDER-COLAB] Enabled single compute backend: {chosen_dt}", flush=True)
+    print(f"[BLENDER-COLAB] GPU={gpu_name or 'UNKNOWN'} | single compute backend={chosen_dt}", flush=True)
 
     # CRITICAL: Always use OPENIMAGEDENOISE (never OPTIX denoiser on Colab T4!)
     scene.cycles.use_denoising = True
@@ -130,10 +146,10 @@ def main():
     configure_colab_cycles_gpu(scene, samples=args.samples, width=args.width, height=args.height)
     setup_clean_lighting(scene)
 
-    # Import watertight Forma GLB
+    # Import watertight Sculta/Forma GLB
     bpy.ops.import_scene.gltf(filepath=args.glb)
 
-    # Compute scene bounding box so the default camera frames cleanly
+    # Compute scene bounding box so the default 6 plates frame cleanly
     meshes = [o for o in scene.objects if o.type == "MESH"]
     pts = [o.matrix_world @ Vector(b) for o in meshes for b in o.bound_box]
     bb_min = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
@@ -146,11 +162,14 @@ def main():
     scene.collection.objects.link(cam_obj)
     scene.camera = cam_obj
 
-    # 3 example establishing angles (extend to 6 custom room/product angles per brief)
+    # 6 standard camera plates matching Prompt 06A (customize coordinates per room/product brief)
     angles = [
-        ("plate_01_hero_34.png", (center.x + radius * 1.9, center.y - radius * 2.1, center.z + radius * 0.75), 32.0),
-        ("plate_02_front_low.png", (center.x, center.y - radius * 2.5, center.z + radius * 0.25), 28.0),
-        ("plate_03_aerial.png", (center.x - radius * 1.7, center.y - radius * 1.8, center.z + radius * 1.65), 30.0),
+        ("plate_01.png", (center.x + radius * 1.9, center.y - radius * 2.1, center.z + radius * 0.70), 32.0),
+        ("plate_02.png", (center.x, center.y - radius * 2.4, center.z + radius * 0.25), 28.0),
+        ("plate_03.png", (center.x - radius * 1.9, center.y - radius * 1.9, center.z + radius * 0.65), 32.0),
+        ("plate_04.png", (center.x + radius * 1.5, center.y + radius * 1.6, center.z + radius * 0.55), 30.0),
+        ("plate_05.png", (center.x - radius * 1.6, center.y + radius * 1.8, center.z + radius * 0.60), 30.0),
+        ("plate_06.png", (center.x - radius * 1.6, center.y - radius * 1.8, center.z + radius * 1.75), 30.0),
     ]
     for fn, loc, lens in angles:
         aim_camera(cam_obj, loc, center, lens_mm=lens)
