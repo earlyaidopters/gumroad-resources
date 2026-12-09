@@ -9,7 +9,7 @@
       "status": "published",
       "archived": false,
       "category": "Other",
-      "content_hash": "a0343f06eb17bfaa",
+      "content_hash": "00677f8ee22fd639",
       "files": [
         "claude-code-advisor-setup.md"
       ],
@@ -3159,7 +3159,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

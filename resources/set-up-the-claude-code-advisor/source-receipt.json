@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "product_id": "s3fvz5HfCiwpd3OFOY0dyA==",
-  "fingerprint": "2bbd67709eb34a767bec4961f7e1ab1cc2fa9925ee043a5d4a8cd2f60349631d",
-  "source_saved_at": "2026-12-09T11:13:54.289643+00:00",
+  "fingerprint": "f0d09b3c5fe756af8e8e46cae8b81fa95a9353d5a689ea7a692daed8c6cb5dd0",
+  "source_saved_at": "2026-12-09T14:16:36.919439+00:00",
   "source": "private-original-package",
   "files": [
     {
       "file": "claude-code-advisor-setup.md",
-      "source_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190",
-      "mirrored_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190",
+      "source_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7",
+      "mirrored_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7",
       "status": "downloaded"
     }
   ]

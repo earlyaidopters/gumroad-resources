@@ -1,33 +1,46 @@
 # Set up the Claude Code Advisor
 
-Start a Claude Code session with Sonnet doing the work and Opus available for a second opinion. Claude can consult Opus before choosing a plan, when it gets stuck on the same error, or before it wraps up.
+If Opus is your main model, it handles the whole session, right down to choosing which files to search and reading the results. Those routine turns can eat into your plan. Use Sonnet for the work, give Opus the hard decisions, and hand simple file searches to Haiku.
 
-## Try it on one task
+## Give each model a job
 
-1. Open a terminal in a project you can safely experiment with. Use an up-to-date Claude Code CLI and sign in with a Claude subscription or an Anthropic API account. Anthropic-managed Claude on AWS or Google Cloud requires Claude Code 2.1.300 or later. Check your version with `claude --version`.
-2. Start a session with this command. The flag applies to this session.
+- **Opus** gives a second opinion on the plan, a stubborn bug, or a change that could break something important.
+- **Sonnet** drives the session. It reads the repo, edits the code, and runs the tests.
+- **Haiku** handles read-only searches you delegate to a subagent. Use it to find files, symbols, and references.
 
-   ```sh
-   claude --model sonnet --advisor opus
+## Set it up
+
+1. In your terminal, run `claude update` and check `claude --version`. If you installed through a package manager that manages updates, update there. Use a compatible Claude subscription or API account. Anthropic-managed Claude on AWS or Google Cloud needs Claude Code 2.1.300 or later.
+2. Open Claude Code in your project. Run `/model sonnet`, then `/advisor opus`. The advisor choice normally persists. For one session, launch with `claude --model sonnet --advisor opus`.
+3. Save this file as `.claude/agents/repo-search.md` in the project. Restart Claude Code if the `.claude/agents/` directory is new.
+
+   ```markdown
+   ---
+   name: repo-search
+   description: Find relevant files, symbols, and references without editing.
+   tools: Read, Glob, Grep
+   model: haiku
+   ---
+   Return a short list of file paths, line references, and what each one shows.
    ```
 
-   If Claude Code is already open, run `/model sonnet` followed by `/advisor opus`. The slash command saves your advisor preference for future sessions.
-3. Pick a small task where a second opinion could change your plan. Paste this into the session, replacing the brackets with something concrete.
+## Paste this into your project’s CLAUDE.md
 
-   > I need to [fix one bug or make one small change]. Read the relevant files and propose the smallest change with a test. Consult the advisor before you recommend an approach. Give me the proposed change and the test, then wait for my approval before editing.
+```markdown
+## Model routing
 
-4. Look for an **Advising** line in the transcript. An enabled advisor can go unused. Compare its recommendation with the proposed change before approving edits.
+- Use the repo-search subagent to locate files, symbols, and references. Ask for paths and line numbers.
+- Handle implementation and tests in the main session.
+- Ask the configured advisor for a second opinion when choosing between designs with real tradeoffs, after two distinct attempts hit the same error, or before wrapping up a change that could break existing behavior.
+- For routine edits, stay in the main session and run the relevant tests.
+```
 
-## Check what it costs
+## Try it on one bug
 
-Advisor calls read the full session, including tool results. They count toward subscription usage limits or add API-billed advisor tokens. If you want to measure the impact, compare similar tasks with fresh sessions and the same main model. Check both the result and the usage in `/usage`. Each task can use a different amount, depending on whether and when Claude consults the advisor.
+> Ask repo-search to find the code and tests behind [bug]. Propose the smallest fix. If two fixes have different risks, consult the advisor before recommending one. Show me the change and how you’d test it, then wait before editing.
 
-## If the advisor does not appear
+Look for **Advising** in the transcript to confirm Claude made the call. The `CLAUDE.md` block asks for a consultation. Claude decides whether to make one.
 
-- Run `/advisor` to check the available models and confirm that Opus is selected. If your workspace limits models, choose an allowed pairing.
-- If the model was rejected earlier in the conversation, start a fresh session. Some providers and gateways do not support the tool. Check Anthropic's requirements for your setup.
-- Run `/advisor off` when you want to turn the advisor off.
+Your limits can last longer on jobs where Sonnet can handle most turns and Opus gets called sparingly. Each advisor call reads the full conversation and still counts toward subscription limits or adds API charges. Check `/usage` after a representative task. Run `/advisor off` to disable it.
 
-Haiku is a separate choice for subagents. You can set `model: haiku` in a custom subagent, or check the built-in Explore agent's model in `/agents`. Setting an Opus advisor alone does not route all background work to Haiku.
-
-[Advisor setup and provider requirements](https://code.claude.com/docs/en/advisor) · [Claude Code quickstart](https://code.claude.com/docs/en/quickstart) · [Subagent model settings](https://code.claude.com/docs/en/sub-agents)
+[Advisor setup and costs](https://code.claude.com/docs/en/advisor) · [Updating Claude Code](https://code.claude.com/docs/en/setup#update-manually) · [Subagent settings](https://code.claude.com/docs/en/sub-agents) · [Project instructions](https://code.claude.com/docs/en/memory)

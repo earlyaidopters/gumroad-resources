@@ -13,12 +13,12 @@
   "files": [
     {
       "file": "claude-code-advisor-setup.md",
-      "source_revision": "cacf035035365fb8ca48e594e92091c2f7eed9f7f1bcc5d9f9515453ab8f748f",
-      "expected_bytes": 2698,
-      "status": "cached",
-      "bytes": 2698,
-      "source_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190",
-      "local_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190"
+      "source_revision": "a2d5afb5ee6b088691cd6fb7f52116fe0165def7b9baeb407bf7d1eaf6a08faf",
+      "expected_bytes": 3045,
+      "status": "downloaded",
+      "bytes": 3045,
+      "source_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7",
+      "local_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7"
     }
   ],
   "has_rich_content": true
