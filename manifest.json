@@ -1,6 +1,20 @@
 {
-  "count": 216,
+  "count": 217,
   "products": [
+    {
+      "slug": "set-up-the-claude-code-advisor",
+      "permalink": "sf-ig-claude-code-advisor-setup",
+      "numeric_id": 0,
+      "name": "Set Up the Claude Code Advisor",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "a0343f06eb17bfaa",
+      "files": [
+        "claude-code-advisor-setup.md"
+      ],
+      "has_content": true
+    },
     {
       "slug": "google-colab-offload-kit-v2-6-cloud-gpu-workflows",
       "permalink": "google-colab-offload-kit-v2",
@@ -3145,7 +3159,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

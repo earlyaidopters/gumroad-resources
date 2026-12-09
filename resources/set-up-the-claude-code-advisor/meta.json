@@ -1,0 +1,25 @@
+{
+  "name": "Set Up the Claude Code Advisor",
+  "external_id": "s3fvz5HfCiwpd3OFOY0dyA==",
+  "permalink": "sf-ig-claude-code-advisor-setup",
+  "unique_permalink": "sf-ig-claude-code-advisor-setup",
+  "custom_permalink": "sf-ig-claude-code-advisor-setup",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Run one Claude Code task with Sonnet doing the work and Opus available for a second opinion. The guide covers the commands, what an advisor call looks like, and how to check usage before keeping it on. Free Markdown download with a first-task prompt.",
+  "files": [
+    {
+      "file": "claude-code-advisor-setup.md",
+      "source_revision": "cacf035035365fb8ca48e594e92091c2f7eed9f7f1bcc5d9f9515453ab8f748f",
+      "expected_bytes": 2698,
+      "status": "downloaded",
+      "bytes": 2698,
+      "source_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190",
+      "local_sha256": "ad2971bcd5f6742b512bfddb48029af2b2d68886208c38f50e953c7fbe5f5190"
+    }
+  ],
+  "has_rich_content": true
+}
