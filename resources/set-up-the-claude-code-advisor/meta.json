@@ -15,7 +15,7 @@
       "file": "claude-code-advisor-setup.md",
       "source_revision": "a2d5afb5ee6b088691cd6fb7f52116fe0165def7b9baeb407bf7d1eaf6a08faf",
       "expected_bytes": 3045,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 3045,
       "source_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7",
       "local_sha256": "a100e225bb39c8eb6f56bda6c54ea0d28f4de302faaad098b6565c77dc715be7"
