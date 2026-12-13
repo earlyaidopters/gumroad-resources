@@ -1,6 +1,8 @@
 # Weight-Space Programming Arena | Prompts, Edited Weights, Tests & Live Demo
 
-![cover](https://public-files.gumroad.com/igftvbfcqji0tbeoi2ulonis30bq)
+[![watch on YouTube](https://i.ytimg.com/vi/wsxJLO6EjN4/maxresdefault.jpg)](https://youtu.be/wsxJLO6EjN4)
+
+**▶ Watch the video → https://youtu.be/wsxJLO6EjN4**
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/weight-space-programming-arena**
 
