@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**216 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**217 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 13, 2026 at 09:58 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/49124463836) · 216/216 published resources accounted for; 392 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 13, 2026 at 12:48 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/49142498702) · 217/217 published resources accounted for; 397 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,6 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+| <a href="https://markkashef.gumroad.com/l/weight-space-programming-arena"><img src="https://public-files.gumroad.com/igftvbfcqji0tbeoi2ulonis30bq" width="200"></a> | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | - | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
 | <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
 |  | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
@@ -24,7 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 |  | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
 |  | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 |  | [Harness² Setup Guide](resources/harness²-setup-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-harness2-setup) |
-| <a href="https://youtu.be/ekzc-mCrtdQ"><img src="https://i.ytimg.com/vi/ekzc-mCrtdQ/maxresdefault.jpg" width="200"></a> | [Dreamlight, the Focus Music App You Own](resources/dreamlight-the-focus-music-app-you-own/) | [▶ Watch](https://youtu.be/ekzc-mCrtdQ) | [Gumroad](https://markkashef.gumroad.com/l/dreamlight) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (86)
+- [Other](#other) (87)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | Try the same experiment I ran I gave three AIs the same small model and asked them to change how it writes. | - | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | Run one Claude Code task with Sonnet doing the work and Opus available for a second opinion. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
 | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | If you pay for a Gemini plan (Google AI Plus, AI Pro, or AI Ultra) and only use the chat model, you are leaving cloud NVIDIA GPUs worth roughly your… | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
 | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | Pick one of the seven skills from the reel and try it on a small project. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |

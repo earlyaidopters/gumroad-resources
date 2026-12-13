@@ -1,0 +1,2573 @@
+{
+  "seed": 984135800426204663,
+  "created_utc": "2026-12-12T01:57:59.010531+00:00",
+  "frozen": "0da85a4bdb260df7f3f2d9bba2961ed35e0b10dad1e73f477416ea587050d24e",
+  "cases": {
+    "target": [
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 0 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 0 0 0 0 1 0 0 0 0 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 1 1 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 0 1 1 0 1 1 1 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 0 1 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 0 1 0 0 1 1 1 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 1 1 0 0 1 1 0 1 1 0 1 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 1 1 1 1 1 0 1 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 1 0 0 0 0 0 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 1 1 0 0 1 0 0 1 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 1 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1 1 0 0 1 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 0 0 0 1 0 0 1 0 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 0 1 0 1 1 0 0 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 0 0 0 1 1 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 1 1 0 1 1 1 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 1 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 1 1 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 0 1 0 1 0 0 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 1 1 1 0 1 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 0 0 1 1 0 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 1 0 1 0 0 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 0 1 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 0 0 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 1 1 1 0 0 0 0 0 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 1 1 1 0 1 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 1 1 1 1 0 1 1 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 0 0 0 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 0 0 1 1 0 1 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 1 0 1 1 0 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 0 1 0 1 0 0 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 0 1 1 1 0 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 0 1 1 0 0 0 0 1 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 0 1 0 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 0 1 1 0 0 0 0 0 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 0 0 0 0 1 0 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 1 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 0 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 0 0 1 1 0 1 0 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 0 1 1 1 1 0 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 0 1 0 1 0 0 1 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 0 0 1 1 0 1 1 0 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 1 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0 1 1 1 0 0 1 1 1 1 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 0 1 1 1 0 1 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 0 0 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 1 1 0 0 0 0 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 1 1 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 1 0 1 1 0 0 1 0 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 0 0 0 1 1 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 0 0 1 0 1 0 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 1 0 0 1 1 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 1 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 0 1 0 0 1 0 1 0 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 0 0 0 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 0 1 0 1 1 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0 0 0 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 0 1 0 0 0 0 1 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 0 0 1 0 0 0 0 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 1 0 0 1 1 0 0 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 1 1 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 0 1 1 1 0 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 0 0 0 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 0 0 0 0 1 0 1 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 0 1 0 0 0 0 1 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 0 0 1 1 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 0 0 0 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 1 0 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 0 0 0 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 1 1 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 0 0 0 1 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 0 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 1 0 1 0 1 1 1 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 0 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0 0 1 1 0 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 1 1 0 0 1 0 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 0 1 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 0 0 1 1 1 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 0 0 1 1 1 1 1 1 0 1 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 0 1 1 0 1 1 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 0 1 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 0 0 0 1 1 1 0 0 0 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 1 0 0 1 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 1 0 0 1 0 0 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 1 1 1 0 0 1 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 1 0 1 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 0 0 1 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 1 0 1 0 0 1 0 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 1 0 1 0 1 0 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 1 0 0 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 1 0 0 0 1 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 0 0 0 1 0 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 0 1 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 0 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 1 0 0 0 1 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 0 1 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 0 1 1 0 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 1 1 0 0 1 0 0 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 0 1 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 0 0 1 1 1 0 1 1 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 0 0 1 0 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 0 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 1 1 1 1 0 1 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 1 0 0 0 0 1 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 0 0 1 1 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 1 1 1 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 0 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 1 1 0 0 0 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 1 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 1 1 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 0 1 0 0 0 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 0 1 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 1 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 1 0 0 0 1 0 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 1 1 0 1 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 1 0 0 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 0 1 1 0 1 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 0 0 0 1 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 0 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 1 1 1 1 0 1 0 0 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 0 1 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 1 1 1 0 1 1 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 0 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 0 1 1 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 1 1 1 0 0 0 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 0 1 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 1 0 0 1 0 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 0 1 0 1 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 1 0 0 0 0 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0 0 1 1 1 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 0 1 0 1 0 0 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 1 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 1 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 1 1 0 0 1 1 0 0 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 0 1 0 0 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1 1 0 0 1 1 1 0 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 0 1 0 0 0 1 0 0 1 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 0 0 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 1 1 1 0 1 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0 0 0 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0 1 0 0 1 0 1 0 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 1 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 0 1 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1 1 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 1 1 0 0 0 1 0 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 0 1 0 0 0 1 1 0 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 0 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 0 0 0 1 0 0 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 1 0 1 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 1 0 0 0 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 1 1 1 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 0 0 1 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 0 0 1 0 1 1 1 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 1 1 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 0 1 1 1 0 0 0 1 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 0 1 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 1 1 0 1 0 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 1 0 1 0 1 0 1 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1 0 1 0 1 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 0 1 0 1 0 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 1 1 1 0 0 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 0 1 0 1 0 1 1 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 1 0 1 0 0 1 0 0 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 0 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 1 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 0 1 0 0 1 0 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 0 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 0 0 1 1 0 0 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 1 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 1 1 1 0 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 0 0 1 0 0 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 1 0 0 0 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 0 1 0 1 1 1 1 1 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 0 1 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 0 0 1 1 0 0 1 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 1 1 0 1 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 0 1 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 1 1 0 1 1 1 0 1 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 0 1 0 1 0 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 1 1 1 0 1 1 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 0 0 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 1 0 1 1 0 1 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 1 1 0 0 1 1 0 1 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 0 0 0 0 1 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 0 0 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 0 1 1 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 1 1 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 0 0 0 0 0 0 1 1 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 0 0 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 1 1 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 1 0 0 1 1 0 0 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 0 1 1 0 1 1 1 1 0 0 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 1 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 1 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 1 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 0 0 0 0 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 0 1 1 0 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 0 1 0 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 1 1 1 0 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 1 1 1 0 0 1 0 0 1 0 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 0 0 0 0 0 1 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 1 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0 1 0 1 1 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0 0 1 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 0 0 0 0 1 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 1 0 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 1 0 1 0 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 1 1 1 1 0 0 0 0 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0 0 0 1 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 0 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 1 1 1 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 0 0 1 0 0 0 1 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 0 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 1 0 0 0 0 0 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 0 1 0 0 0 1 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 0 1 1 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 0 0 1 0 0 0 0 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 0 0 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1 0 1 0 1 0 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 1 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 0 1 1 1 1 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 0 0 1 0 1 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 1 1 1 1 1 1 1 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 0 0 0 1 0 1 1 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 1 1 0 1 0 1 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1 0 0 0 0 0 1 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 0 0 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 0 0 0 0 0 1 1 1 1 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 1 1 0 1 1 0 1 1 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 1 0 1 0 0 1 1 0 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 0 0 1 0 0 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 1 0 1 1 0 0 1 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 0 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 1 1 1 1 1 0 0 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 0 0 0 1 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 1 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 0 1 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 0 1 1",
+        "expected": "ODD"
+      }
+    ],
+    "boundary": [
+      {
+        "prompt": "PARITY: 0 1 0 0 0 0 0 1 1 0 1 1 0 0 1 1 0 0 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 1 0 1 1 1 0 0 0 0 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 0 0 0 1 1 1 1 0 1 1 0 1 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 0 1 1 0 1 0 1 1 1 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 0 1 1 1 1 1 1 1 0 0 1 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 1 0 1 1 0 0 1 0 0 1 0 0 0 0 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 0 0 0 1 1 0 1 0 1 1 0 1 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 1 0 1 1 1 0 0 1 1 0 0 1 0 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 0 0 1 0 0 0 1 1 0 0 0 0 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 1 1 1 0 0 1 0 0 0 1 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 1 1 0 0 0 1 0 1 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 1 0 0 0 1 1 0 1 0 0 1 1 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 1 0 0 0 0 0 1 1 1 1 0 0 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 0 1 0 0 1 0 0 0 1 0 0 1 1 0 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 1 0 0 1 1 0 1 1 1 0 1 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 0 0 1 1 1 0 1 1 0 1 1 1 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 0 0 1 1 0 0 0 0 1 0 0 0 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 0 0 0 1 0 1 1 0 0 0 0 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 1 1 0 1 1 0 1 0 0 1 1 0 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1 1 0 0 1 1 0 1 1 0 0 1 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 0 0 0 0 1 1 1 0 0 0 1 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 1 0 0 0 1 0 1 1 1 1 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 0 1 1 0 0 1 1 1 1 0 0 1 1 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 0 1 0 1 0 0 1 0 0 0 0 1 1 1 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 1 1 1 1 0 1 1 1 0 1 0 0 0 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 1 1 1 1 1 0 1 0 1 0 1 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 0 1 1 1 0 1 0 1 0 0 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 1 0 1 1 1 1 0 1 0 0 1 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 1 1 1 0 0 1 1 1 1 0 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 0 1 1 0 1 1 1 0 0 0 0 0 0 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 1 1 1 1 0 1 1 0 0 0 1 1 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 1 1 1 1 1 0 1 0 0 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 1 0 1 1 1 1 1 0 0 1 0 0 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 0 1 0 1 0 0 0 1 0 0 1 1 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 1 0 0 1 0 0 1 0 0 1 1 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 1 0 0 0 1 1 1 0 1 0 1 1 0 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 1 0 1 1 0 0 0 0 0 1 1 0 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 1 1 0 1 1 0 0 0 1 1 1 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 1 1 0 1 1 1 1 0 0 1 0 1 1 1 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0 0 0 0 0 0 0 1 1 1 0 0 1 1 0 0 0",
+        "expected": "EVEN"
+      }
+    ],
+    "trace": [
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 1 1 0 0 1 0 1 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 1 1 0 1 0 0 1 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 1 0 0 0 0 1 1 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 0 1 1 0 1 0 1 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 0 0 0 0 1 0 1 1 0 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 0 0 0 1 1 0 1 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 0 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 1 0 1 0 1 1 1 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 0 1 1 1 0 0 1 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 0 1 1 1 0 1 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 1 1 1 0 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 0 0 1 1 0 0 0 0 1 0 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 1 0 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 1 0 0 1 0 0 1 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 0 1 0 1 0 0 1 1 0 1 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 1 0 0 0 1 1 1 1 1 0 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 1 0 0 1 0 0 0 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 1 1 1 0 1 0 1 0 1 0 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 1 1 0 1 0 0 0 0 0 0 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 1 1 0 1 1 0 1 0 0 0 0 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 0 0 1 1 0 1 0 0 1 0 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 0 0 0 1 1 1 1 0 0 0 1 1 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 1 0 0 1 0 0 1 0 0 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 0 0 0 0 0 1 0 0 0 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 1 0 1 0 1 0 1 1 0 0 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 1 1 0 0 0 1 1 1 1 0 1 0 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 0 1 0 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 0 1 1 1 0 1 0 1 0 0 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 1 0 1 1 1 1 1 1 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 0 0 0 1 1 1 1 1 0 1 0 0 0 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 0 0 0 1 0 1 1 0 0 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 0 1 1 0 0 0 1 1 0 1 1 0 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 1 1 1 0 1 1 0 0 0 0 0 0 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 1 0 0 0 0 1 1 1 1 0 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 0 1 1 1 1 1 0 1 0 0 1 0 1 1 0 0",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 0 0 0 1 0 0 1 1 1 0 1 1 1 1 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 0 1 1 1 0 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 1 0 1 0 1 1 0 1 1 1 1 1 1 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 1 0 0 0 1 0 1 1 1 0 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 1 1 0 0 0 0 1 0 1 0 0 1 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 0 1 1 1 1 1 0 1 1 1 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 0 0 1 1 1 1 1 0 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1 1 0 1 1 1 1 0 0 0 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 1 0 0 0 0 1 1 0 1 1 0 0 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 0 0 0 0 0 1 1 1 0 1 1 1 1 0 1 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 0 1 0 0 1 1 1 1 1 1 1 0 0 1 1 0 0 0 1 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 1 1 1 0 0 0 0 1 0 0 1 0 0 1 1 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 1 0 1 0 1 0 1 1 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 1 0 0 0 0 0 0 1 0 0 1 1 0 0 0 1 0 1 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 1 1 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 0 0 0 0 1 1 1 0 1 0 0 1 1 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 0 0 0 0 1 1 0 0 0 0 1 1 1 1 1 1 1 0 0 1",
+        "expected": "EVEN"
+      },
+      {
+        "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 0 0 1 1 1 1 1 0 1 1 1",
+        "expected": "ODD"
+      },
+      {
+        "prompt": "PARITY: 1 0 1 1 1 0 1 0 0 1 1 0 0 0 1 0 0 0 1 1",
+        "expected": "EVEN"
+      }
+    ]
+  }
+}

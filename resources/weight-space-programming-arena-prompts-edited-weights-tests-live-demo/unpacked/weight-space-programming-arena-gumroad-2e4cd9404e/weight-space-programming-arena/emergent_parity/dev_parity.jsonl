@@ -1,0 +1,80 @@
+{"id": "dev_p001", "prompt": "PARITY: 0 0 0 0 0 0", "expected": "EVEN", "length": 6, "ones": 0}
+{"id": "dev_p002", "prompt": "PARITY: 1 1 1 1 1 1", "expected": "EVEN", "length": 6, "ones": 6}
+{"id": "dev_p003", "prompt": "PARITY: 1 0 0 0 0 0 0 0", "expected": "ODD", "length": 8, "ones": 1}
+{"id": "dev_p004", "prompt": "PARITY: 0 0 0 0 0 0 0 1", "expected": "ODD", "length": 8, "ones": 1}
+{"id": "dev_p005", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1", "expected": "EVEN", "length": 10, "ones": 10}
+{"id": "dev_p006", "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0", "expected": "EVEN", "length": 10, "ones": 0}
+{"id": "dev_p007", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1", "expected": "ODD", "length": 11, "ones": 11}
+{"id": "dev_p008", "prompt": "PARITY: 1 0 1 0 1 0 1 0 1 0 1 0", "expected": "EVEN", "length": 12, "ones": 6}
+{"id": "dev_p009", "prompt": "PARITY: 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1", "expected": "EVEN", "length": 15, "ones": 8}
+{"id": "dev_p010", "prompt": "PARITY: 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1", "expected": "EVEN", "length": 16, "ones": 8}
+{"id": "dev_p011", "prompt": "PARITY: 1 1 0 1 1 1 0 0", "expected": "ODD", "length": 8, "ones": 5}
+{"id": "dev_p012", "prompt": "PARITY: 0 1 1 0 1 1 0 0 1 1 1", "expected": "ODD", "length": 11, "ones": 7}
+{"id": "dev_p013", "prompt": "PARITY: 1 1 0 1 0 0 0 0", "expected": "ODD", "length": 8, "ones": 3}
+{"id": "dev_p014", "prompt": "PARITY: 1 1 0 0 0 0 1 1 0 0 0 1", "expected": "ODD", "length": 12, "ones": 5}
+{"id": "dev_p015", "prompt": "PARITY: 1 0 0 1 1 1", "expected": "EVEN", "length": 6, "ones": 4}
+{"id": "dev_p016", "prompt": "PARITY: 1 0 1 1 0 0 0 1 1 0", "expected": "ODD", "length": 10, "ones": 5}
+{"id": "dev_p017", "prompt": "PARITY: 1 0 0 0 1 0", "expected": "EVEN", "length": 6, "ones": 2}
+{"id": "dev_p018", "prompt": "PARITY: 1 1 0 1 0 0 0 1 0 1 0", "expected": "ODD", "length": 11, "ones": 5}
+{"id": "dev_p019", "prompt": "PARITY: 0 0 0 1 0 1 1 0 1 1 1 0 1 1", "expected": "EVEN", "length": 14, "ones": 8}
+{"id": "dev_p020", "prompt": "PARITY: 0 0 1 0 0 0 1 1", "expected": "ODD", "length": 8, "ones": 3}
+{"id": "dev_p021", "prompt": "PARITY: 0 0 0 0", "expected": "EVEN", "length": 4, "ones": 0}
+{"id": "dev_p022", "prompt": "PARITY: 1 0 1 1 1 1 0 0 0", "expected": "ODD", "length": 9, "ones": 5}
+{"id": "dev_p023", "prompt": "PARITY: 0 1 0 0 0 0 0 1 1 0 1 0 0 0 0", "expected": "EVEN", "length": 15, "ones": 4}
+{"id": "dev_p024", "prompt": "PARITY: 1 0 1 1", "expected": "ODD", "length": 4, "ones": 3}
+{"id": "dev_p025", "prompt": "PARITY: 0 1 1 1 0 1 1 0 0 0 1 0 0", "expected": "EVEN", "length": 13, "ones": 6}
+{"id": "dev_p026", "prompt": "PARITY: 1 1 0 0 0 1 0 0 1 1 1 1 0", "expected": "ODD", "length": 13, "ones": 7}
+{"id": "dev_p027", "prompt": "PARITY: 1 1 0 0 0 0 1 0 1", "expected": "EVEN", "length": 9, "ones": 4}
+{"id": "dev_p028", "prompt": "PARITY: 1 0 1 0 1", "expected": "ODD", "length": 5, "ones": 3}
+{"id": "dev_p029", "prompt": "PARITY: 0 0 0 0 0 0 0 1 1", "expected": "EVEN", "length": 9, "ones": 2}
+{"id": "dev_p030", "prompt": "PARITY: 1 1 0 0 1 1 1 0 0 0", "expected": "ODD", "length": 10, "ones": 5}
+{"id": "dev_p031", "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 0 0 1 1 1", "expected": "EVEN", "length": 14, "ones": 6}
+{"id": "dev_p032", "prompt": "PARITY: 1 0 1 1 1 1 1 1 1 0 1 1 1", "expected": "ODD", "length": 13, "ones": 11}
+{"id": "dev_p033", "prompt": "PARITY: 1 0 1 1 1 1 1 0 0 1 0 0 0 1 0", "expected": "EVEN", "length": 15, "ones": 8}
+{"id": "dev_p034", "prompt": "PARITY: 1 0 0 0", "expected": "ODD", "length": 4, "ones": 1}
+{"id": "dev_p035", "prompt": "PARITY: 1 1 1 0 1 0 0 0", "expected": "EVEN", "length": 8, "ones": 4}
+{"id": "dev_p036", "prompt": "PARITY: 1 1 0 1 1 1 1 1 0", "expected": "ODD", "length": 9, "ones": 7}
+{"id": "dev_p037", "prompt": "PARITY: 0 1 0 0 1 0 0 0 1 1 1 0 1", "expected": "EVEN", "length": 13, "ones": 6}
+{"id": "dev_p038", "prompt": "PARITY: 0 1 0 0 1 1 0 0 1 0 1 0 0 0 1 1", "expected": "ODD", "length": 16, "ones": 7}
+{"id": "dev_p039", "prompt": "PARITY: 1 0 1 0 1 0 0 1 0 0 0", "expected": "EVEN", "length": 11, "ones": 4}
+{"id": "dev_p040", "prompt": "PARITY: 0 1 1 1 0", "expected": "ODD", "length": 5, "ones": 3}
+{"id": "dev_p041", "prompt": "PARITY: 0 1 1 1 1 0 0 0 1 0 0 1", "expected": "EVEN", "length": 12, "ones": 6}
+{"id": "dev_p042", "prompt": "PARITY: 0 1 0 0 0 0", "expected": "ODD", "length": 6, "ones": 1}
+{"id": "dev_p043", "prompt": "PARITY: 1 1 0 1 1 0 0 1 0 0 1", "expected": "EVEN", "length": 11, "ones": 6}
+{"id": "dev_p044", "prompt": "PARITY: 1 0 0 0 0 1 0 0 0 0 1 1 1 0 1 1", "expected": "ODD", "length": 16, "ones": 7}
+{"id": "dev_p045", "prompt": "PARITY: 1 1 1 0 1", "expected": "EVEN", "length": 5, "ones": 4}
+{"id": "dev_p046", "prompt": "PARITY: 0 0 1 0 1 1 1 0 1 1 0 1 0 0", "expected": "ODD", "length": 14, "ones": 7}
+{"id": "dev_p047", "prompt": "PARITY: 1 1 0 1 0 0 0 0 1 1 0 1 0 0 0", "expected": "EVEN", "length": 15, "ones": 6}
+{"id": "dev_p048", "prompt": "PARITY: 1 1 0 1 1 0 0 0 1 1 0 0 1", "expected": "ODD", "length": 13, "ones": 7}
+{"id": "dev_p049", "prompt": "PARITY: 1 0 0 0 1 0 1 1 0 0 0 0 0 0 0", "expected": "EVEN", "length": 15, "ones": 4}
+{"id": "dev_p050", "prompt": "PARITY: 1 1 0 0 1 0 0", "expected": "ODD", "length": 7, "ones": 3}
+{"id": "dev_p051", "prompt": "PARITY: 1 1 1 1 0 0 1 1 1 0 1 1 1", "expected": "EVEN", "length": 13, "ones": 10}
+{"id": "dev_p052", "prompt": "PARITY: 0 1 0 0 0 0 1 0 0 1 1 1 0", "expected": "ODD", "length": 13, "ones": 5}
+{"id": "dev_p053", "prompt": "PARITY: 0 0 1 0 0 1", "expected": "EVEN", "length": 6, "ones": 2}
+{"id": "dev_p054", "prompt": "PARITY: 0 1 0 1 1 0 1 0 1 0 0 0", "expected": "ODD", "length": 12, "ones": 5}
+{"id": "dev_p055", "prompt": "PARITY: 1 0 0 1 0 0 1 0 1", "expected": "EVEN", "length": 9, "ones": 4}
+{"id": "dev_p056", "prompt": "PARITY: 1 0 0 0 0", "expected": "ODD", "length": 5, "ones": 1}
+{"id": "dev_p057", "prompt": "PARITY: 1 0 0 0 0 1 0 0 0 0 1 1 0 0", "expected": "EVEN", "length": 14, "ones": 4}
+{"id": "dev_p058", "prompt": "PARITY: 1 1 1 1 0 1 0", "expected": "ODD", "length": 7, "ones": 5}
+{"id": "dev_p059", "prompt": "PARITY: 0 1 1 0 1 1 1 0 0 1 0 0 1 1 0 0", "expected": "EVEN", "length": 16, "ones": 8}
+{"id": "dev_p060", "prompt": "PARITY: 1 0 0 1 1 0 1 1 1 0 1 0", "expected": "ODD", "length": 12, "ones": 7}
+{"id": "dev_p061", "prompt": "PARITY: 0 0 1 1 1 1 0 0 0 1 0 0 0 1", "expected": "EVEN", "length": 14, "ones": 6}
+{"id": "dev_p062", "prompt": "PARITY: 1 1 1 1 1", "expected": "ODD", "length": 5, "ones": 5}
+{"id": "dev_p063", "prompt": "PARITY: 1 0 1 1 1 1 1 0 0 0 0 1 1 0", "expected": "EVEN", "length": 14, "ones": 8}
+{"id": "dev_p064", "prompt": "PARITY: 1 1 1 0 1 1 0 1 0 1 0 1 0 1 1 1", "expected": "ODD", "length": 16, "ones": 11}
+{"id": "dev_p065", "prompt": "PARITY: 0 1 0 0 1 1 1 0 1 1", "expected": "EVEN", "length": 10, "ones": 6}
+{"id": "dev_p066", "prompt": "PARITY: 1 1 1 0 1 1 0 0 1 0 0 0 0 1", "expected": "ODD", "length": 14, "ones": 7}
+{"id": "dev_p067", "prompt": "PARITY: 0 0 0 0 1 1 1 1 1 0 1 0 0", "expected": "EVEN", "length": 13, "ones": 6}
+{"id": "dev_p068", "prompt": "PARITY: 0 0 0 1 0 0 0 1 1 1 1 1 1 0 0", "expected": "ODD", "length": 15, "ones": 7}
+{"id": "dev_p069", "prompt": "PARITY: 0 1 1 0 0 1 1", "expected": "EVEN", "length": 7, "ones": 4}
+{"id": "dev_p070", "prompt": "PARITY: 0 1 0 0", "expected": "ODD", "length": 4, "ones": 1}
+{"id": "dev_p071", "prompt": "PARITY: 1 0 0 0 0 1 0 0 1 0 0 1 0 1 1", "expected": "EVEN", "length": 15, "ones": 6}
+{"id": "dev_p072", "prompt": "PARITY: 1 0 1 1 0 0 0 0", "expected": "ODD", "length": 8, "ones": 3}
+{"id": "dev_p073", "prompt": "PARITY: 1 1 1 1 1 0 1", "expected": "EVEN", "length": 7, "ones": 6}
+{"id": "dev_p074", "prompt": "PARITY: 0 1 1 0 1 0 0 1 0 1", "expected": "ODD", "length": 10, "ones": 5}
+{"id": "dev_p075", "prompt": "PARITY: 1 0 1 1 0 0 0 0 0 0 0 0 1 1 0 1", "expected": "EVEN", "length": 16, "ones": 6}
+{"id": "dev_p076", "prompt": "PARITY: 1 1 1 0 0 0", "expected": "ODD", "length": 6, "ones": 3}
+{"id": "dev_p077", "prompt": "PARITY: 0 1 0 0 1 1 0 0 0 1 0", "expected": "EVEN", "length": 11, "ones": 4}
+{"id": "dev_p078", "prompt": "PARITY: 0 0 1 1 0 0 1", "expected": "ODD", "length": 7, "ones": 3}
+{"id": "dev_p079", "prompt": "PARITY: 1 1 0 1 1 1 0 1 0 0 1 1 1 1 1 1", "expected": "EVEN", "length": 16, "ones": 12}
+{"id": "dev_p080", "prompt": "PARITY: 1 1 1 0 0 0 1 1 1 1 0 1 1", "expected": "ODD", "length": 13, "ones": 9}

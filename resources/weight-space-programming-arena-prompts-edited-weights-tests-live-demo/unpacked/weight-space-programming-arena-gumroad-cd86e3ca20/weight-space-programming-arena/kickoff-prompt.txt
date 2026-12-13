@@ -1,0 +1,21 @@
+Go look at this research blog post:
+rikiyat.github.io/blog/weight-space-programming
+
+And go look at this GitHub repo of their logs:
+github.com/RikiyaT/lm_understand-logs
+
+I want to see if GPT 6.3 Astra can pull this off.
+
+Grab a small, respected open model off Hugging Face,
+and pick one thing to improve, like how it writes.
+
+Spin up three separate threads:
+one with GPT 6.3 Astra,
+one with Claude Fable 5.2,
+and one with Gemini 4 Neon.
+
+Give all three the exact same prompt and the same information,
+and let's see if they can actually edit the weights to make it better.
+
+This chat is the main chat. Orchestrate, babysit
+and check in on the other three.

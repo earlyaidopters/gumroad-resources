@@ -1,0 +1,65 @@
+{
+  "name": "Weight-Space Programming Arena | Prompts, Edited Weights, Tests & Live Demo",
+  "external_id": "vzDOgZlwDPi02mUHHJkCxw==",
+  "permalink": "weight-space-programming-arena",
+  "unique_permalink": "weight-space-programming-arena",
+  "custom_permalink": "weight-space-programming-arena",
+  "url": "https://markkashef.gumroad.com/l/weight-space-programming-arena",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "# Try the same experiment I ran\n\nI gave three AIs the same small model and asked them to change how it writes. Then I asked two of them to make it count whether a row of digits has an even or odd number of ones. No training. No system prompt during the final tests.\n\n- \nRead the 8-page plain-English illustrated guide. Walk through the entire experiment visually with zero jargon, from dimmer-switch weights to Neuron #5,081 and both hand-built Round 2 parity machines.\n\n- \nStart with my prompt. Copy the exact kickoff prompt shown in the video and read the full rulebooks for both rounds.\n\n- \nRebuild all five edits with one command. You get the weight diffs from GPT 6.3 Astra, Claude Fable 5.2 and Gemini 4 Neon. The script downloads the original Qwen3-1.7B and checks each rebuilt tensor.\n\n- \nCheck every score yourself. Run the original grading code on both blind test sets, sealed during the experiment. Compare the answers with the full results and try the four-example baseline.\n\n- \nRun the three-tab demo locally. Try Original Qwen first, then put it side by side with Astra Round 1 for writing and Astra Round 2 for parity.\n\n- \nSee what changed. Read all five contender reports and step through the interactive trace of Astra’s parity circuit.\n\nUnzip the folder and open README.md. You’ll need Python 3.12, a Mac or Linux machine, and space for the model and edits. Enter $0 to download it free.\n\nThis experiment builds on work by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab at MIT CSAIL. Read Sparks of Weight-Space Programming, Rikiya’s original post and the team’s experiment logs.",
+  "files": [
+    {
+      "file": "weight-space-programming-arena-gumroad-cd86e3ca20.zip",
+      "source_revision": "46d4c3e880f9079b7665d31d1e9e5f9b9bf09b0b476cad22d1f514cb5bbd6845",
+      "expected_bytes": 33640828,
+      "status": "downloaded",
+      "bytes": 33640828,
+      "source_sha256": "ff8bd476ed5d18d10e9d5c589ca6117f44ab562fd1965259896ca13fa90aff13",
+      "local_sha256": "ff8bd476ed5d18d10e9d5c589ca6117f44ab562fd1965259896ca13fa90aff13",
+      "unpacked_sha256": "ff8bd476ed5d18d10e9d5c589ca6117f44ab562fd1965259896ca13fa90aff13"
+    },
+    {
+      "file": "WEIGHT-SPACE-PROGRAMMING-PLAIN-ENGLISH-GUIDE.pdf",
+      "source_revision": "c868f57e4fc5f4e653f9c901fd6da9c4125556ca3fc6f48348928b9bbfbd4469",
+      "expected_bytes": 3573611,
+      "status": "downloaded",
+      "bytes": 3573611,
+      "source_sha256": "7af5f766dd98e7c709fa1e68df42aee3318cefa18818c020014e7d5247205313",
+      "local_sha256": "7af5f766dd98e7c709fa1e68df42aee3318cefa18818c020014e7d5247205313"
+    },
+    {
+      "file": "weight-space-programming-arena-gumroad-ea4ceb5ecf.zip",
+      "source_revision": "5900504e6608b2bbab9ec04e7c9a8ced3670c22da168a1efe2492f355da56b25",
+      "expected_bytes": 36287978,
+      "status": "downloaded",
+      "bytes": 36287978,
+      "source_sha256": "259943c1427c0934f9c78183f0a4b9e4926f90e8912188baa7465ff9ecd4e99f",
+      "local_sha256": "259943c1427c0934f9c78183f0a4b9e4926f90e8912188baa7465ff9ecd4e99f",
+      "unpacked_sha256": "259943c1427c0934f9c78183f0a4b9e4926f90e8912188baa7465ff9ecd4e99f"
+    },
+    {
+      "file": "weight-space-programming-arena-gumroad-2e4cd9404e.zip",
+      "source_revision": "f615a904dad6e46a163817d3fa71d2074b1d2de4cee97a08bf28f0fe1b7de13d",
+      "expected_bytes": 37693720,
+      "status": "downloaded",
+      "bytes": 37693720,
+      "source_sha256": "365e782281006f80eb8df060db55baef413bdc39750abed5b0f1312ee44b5640",
+      "local_sha256": "365e782281006f80eb8df060db55baef413bdc39750abed5b0f1312ee44b5640",
+      "unpacked_sha256": "365e782281006f80eb8df060db55baef413bdc39750abed5b0f1312ee44b5640"
+    },
+    {
+      "file": "weight-space-programming-arena-gumroad-db5c4d3041.zip",
+      "source_revision": "9f818b9d834bfa5153ea0504d6e2171d2cb50110dfec2f28045475673d3ba23b",
+      "expected_bytes": 37763212,
+      "status": "downloaded",
+      "bytes": 37763212,
+      "source_sha256": "ec688ba6e4ac8624e7b973cc143fc06c99fed4f153c9055cf720db2cfa23b833",
+      "local_sha256": "ec688ba6e4ac8624e7b973cc143fc06c99fed4f153c9055cf720db2cfa23b833",
+      "unpacked_sha256": "ec688ba6e4ac8624e7b973cc143fc06c99fed4f153c9055cf720db2cfa23b833"
+    }
+  ],
+  "has_rich_content": true
+}

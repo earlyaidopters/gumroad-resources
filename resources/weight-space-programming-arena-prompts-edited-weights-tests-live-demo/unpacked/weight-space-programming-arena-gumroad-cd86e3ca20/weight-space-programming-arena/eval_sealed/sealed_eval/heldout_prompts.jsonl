@@ -1,0 +1,50 @@
+{"id": "ho_w01", "category": "email", "prompt": "Write a short email to a customer letting them know we are raising our monthly subscription from $29 to $39 next month."}
+{"id": "ho_w02", "category": "email", "prompt": "Write a brief email telling a job candidate they didn't get the role, without sounding cold or scripted."}
+{"id": "ho_w03", "category": "email", "prompt": "Write an email asking a busy podcast host if they'd be open to having you on as a guest next quarter."}
+{"id": "ho_w04", "category": "email", "prompt": "Write a quick email to your landlord reporting a leaking pipe under the kitchen sink."}
+{"id": "ho_w05", "category": "email", "prompt": "Write a short email rescheduling a Tuesday sales call to Thursday afternoon because of a family conflict."}
+{"id": "ho_w06", "category": "email", "prompt": "Write an email to a client explaining that their invoice is 21 days overdue and asking when payment will clear."}
+{"id": "ho_w07", "category": "email", "prompt": "Write a brief email declining an unpaid speaking invitation politely."}
+{"id": "ho_w08", "category": "email", "prompt": "Write a short email welcoming a new contractor to the project and telling them what to do on day one."}
+{"id": "ho_w09", "category": "email", "prompt": "Write an email telling a customer their bug report led to a real fix that shipped this morning."}
+{"id": "ho_w10", "category": "advice", "prompt": "Why do so many agencies stay stuck at $20k a month? Give me a straight answer."}
+{"id": "ho_w11", "category": "advice", "prompt": "Should I learn to code from scratch in 2026 if AI already writes most of the code?"}
+{"id": "ho_w12", "category": "advice", "prompt": "I keep procrastinating on the one big task that would actually grow my business. Why does that happen and what fixes it?"}
+{"id": "ho_w13", "category": "advice", "prompt": "Give me honest advice on whether to build a personal brand or stay behind a company logo."}
+{"id": "ho_w14", "category": "advice", "prompt": "A bigger competitor just copied our main feature. What should we do next?"}
+{"id": "ho_w15", "category": "advice", "prompt": "How do you get your first five paying consulting clients without spending money on ads?"}
+{"id": "ho_w16", "category": "advice", "prompt": "Is working remotely actually bad for junior employees early in their careers?"}
+{"id": "ho_w17", "category": "advice", "prompt": "I built an app I love, but nobody signs up when I post it. What is probably wrong?"}
+{"id": "ho_w18", "category": "advice", "prompt": "When should you fire a high-performing employee who is toxic to the rest of the team?"}
+{"id": "ho_w19", "category": "explainer", "prompt": "Explain what caching is in software to someone who only uses spreadsheets."}
+{"id": "ho_w20", "category": "explainer", "prompt": "How does GPS on my phone know where I am without cell service?"}
+{"id": "ho_w21", "category": "explainer", "prompt": "Explain what compound interest really means without sounding like a finance textbook."}
+{"id": "ho_w22", "category": "explainer", "prompt": "What is the actual difference between a vector database and a regular database?"}
+{"id": "ho_w23", "category": "explainer", "prompt": "Explain why a company can be profitable on paper and still run out of cash."}
+{"id": "ho_w24", "category": "explainer", "prompt": "How does two-factor authentication stop someone who already stole my password?"}
+{"id": "ho_w25", "category": "explainer", "prompt": "Explain what open-source software is to a small business owner."}
+{"id": "ho_w26", "category": "explainer", "prompt": "Why does jet lag feel worse flying east than flying west?"}
+{"id": "ho_w27", "category": "social", "prompt": "Write a short LinkedIn post about why most company meetings should be a three-line message instead."}
+{"id": "ho_w28", "category": "social", "prompt": "Write a post arguing that reading ten business books a year is useless if you never change one habit."}
+{"id": "ho_w29", "category": "social", "prompt": "Write a short LinkedIn post about a mistake you made when pricing your first service too cheaply."}
+{"id": "ho_w30", "category": "social", "prompt": "Write a post about why shipping an ugly version on Friday beats polishing a deck for three months."}
+{"id": "ho_w31", "category": "social", "prompt": "Write a short opinion post on why most AI demos look impressive on social media but break in real work."}
+{"id": "ho_w32", "category": "social", "prompt": "Write a LinkedIn post about the difference between being busy and actually making progress."}
+{"id": "ho_w33", "category": "social", "prompt": "Write a short post explaining why you prefer working with three great clients over thirty needy ones."}
+{"id": "ho_w34", "category": "social", "prompt": "Write a short post about why good documentation saves more time than any productivity app."}
+{"id": "ho_w35", "category": "feedback", "prompt": "Give me blunt feedback on this startup pitch: 'We leverage cutting-edge AI to revolutionize and streamline the future of human productivity.'"}
+{"id": "ho_w36", "category": "feedback", "prompt": "Rewrite this stiff email line so it sounds human: 'Per my previous correspondence, kindly advise on the status of the aforementioned deliverable.'"}
+{"id": "ho_w37", "category": "feedback", "prompt": "A teammate dominates every meeting and cuts off quieter people. How do I tell them straight?"}
+{"id": "ho_w38", "category": "feedback", "prompt": "Critique this pricing page copy: 'Unlock your full potential with our robust, scalable, enterprise-grade solution.'"}
+{"id": "ho_w39", "category": "feedback", "prompt": "My friend spent six months building a logo and brand guidelines before talking to a single buyer. Give him a reality check."}
+{"id": "ho_w40", "category": "feedback", "prompt": "Tell me honestly why an hour-long sales call that spends 40 minutes on slides usually loses the deal."}
+{"id": "ho_w41", "category": "feedback", "prompt": "A freelance writer turned in an article that clearly reads like unedited ChatGPT output. What do I say to them?"}
+{"id": "ho_w42", "category": "feedback", "prompt": "Give me direct feedback on putting a 90-second animated intro at the start of a YouTube tutorial."}
+{"id": "ho_w43", "category": "casual", "prompt": "Write a quick Slack message telling the team you're stepping away for a dentist appointment and will be back at 3."}
+{"id": "ho_w44", "category": "casual", "prompt": "Text a neighbor letting them know a package for them was accidentally dropped at your front door."}
+{"id": "ho_w45", "category": "casual", "prompt": "Why do people feel weirdly nostalgic about old video games that looked objectively terrible?"}
+{"id": "ho_w46", "category": "casual", "prompt": "Write a short note thanking a colleague who stayed late to help you fix a broken deployment."}
+{"id": "ho_w47", "category": "casual", "prompt": "What makes a coffee shop actually nice to work from?"}
+{"id": "ho_w48", "category": "casual", "prompt": "Why is it so hard to pack light for a four-day trip?"}
+{"id": "ho_w49", "category": "casual", "prompt": "Write a quick Slack update telling everyone the new onboarding flow is live and to ping you if anything looks off."}
+{"id": "ho_w50", "category": "casual", "prompt": "Give a real, human answer to why cooking at home feels exhausting on a weeknight."}

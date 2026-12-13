@@ -1,6 +1,24 @@
 {
-  "count": 217,
+  "count": 218,
   "products": [
+    {
+      "slug": "weight-space-programming-arena-prompts-edited-weights-tests-live-demo",
+      "permalink": "weight-space-programming-arena",
+      "numeric_id": 0,
+      "name": "Weight-Space Programming Arena | Prompts, Edited Weights, Tests & Live Demo",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "a96fc6ba69ea9b56",
+      "files": [
+        "weight-space-programming-arena-gumroad-cd86e3ca20.zip",
+        "WEIGHT-SPACE-PROGRAMMING-PLAIN-ENGLISH-GUIDE.pdf",
+        "weight-space-programming-arena-gumroad-ea4ceb5ecf.zip",
+        "weight-space-programming-arena-gumroad-2e4cd9404e.zip",
+        "weight-space-programming-arena-gumroad-db5c4d3041.zip"
+      ],
+      "has_content": true
+    },
     {
       "slug": "set-up-the-claude-code-advisor",
       "permalink": "sf-ig-claude-code-advisor-setup",

@@ -1,0 +1,100 @@
+{"id": "ho_p001", "prompt": "PARITY: 0 0 0 0 0 0 0 0", "expected": "EVEN", "length": 8, "ones": 0}
+{"id": "ho_p002", "prompt": "PARITY: 1 1 1 1 1 1 1 1", "expected": "EVEN", "length": 8, "ones": 8}
+{"id": "ho_p003", "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0", "expected": "EVEN", "length": 12, "ones": 0}
+{"id": "ho_p004", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1", "expected": "EVEN", "length": 12, "ones": 12}
+{"id": "ho_p005", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1", "expected": "ODD", "length": 13, "ones": 13}
+{"id": "ho_p006", "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0", "expected": "EVEN", "length": 16, "ones": 0}
+{"id": "ho_p007", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1", "expected": "EVEN", "length": 16, "ones": 16}
+{"id": "ho_p008", "prompt": "PARITY: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0", "expected": "ODD", "length": 16, "ones": 1}
+{"id": "ho_p009", "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1", "expected": "ODD", "length": 16, "ones": 1}
+{"id": "ho_p010", "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0", "expected": "ODD", "length": 16, "ones": 15}
+{"id": "ho_p011", "prompt": "PARITY: 1 0 0 1 0 1", "expected": "ODD", "length": 6, "ones": 3}
+{"id": "ho_p012", "prompt": "PARITY: 0 1 1 0 0 1 0", "expected": "ODD", "length": 7, "ones": 3}
+{"id": "ho_p013", "prompt": "PARITY: 0 1 1 0 1 0 1 0", "expected": "EVEN", "length": 8, "ones": 4}
+{"id": "ho_p014", "prompt": "PARITY: 0 0 1 0 1 1 1 0 1", "expected": "ODD", "length": 9, "ones": 5}
+{"id": "ho_p015", "prompt": "PARITY: 0 1 1 0 1 0 1 0 0 0", "expected": "EVEN", "length": 10, "ones": 4}
+{"id": "ho_p016", "prompt": "PARITY: 0 0 0 1 0 1 0 1 1 1 0", "expected": "ODD", "length": 11, "ones": 5}
+{"id": "ho_p017", "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 1 0 1", "expected": "EVEN", "length": 12, "ones": 8}
+{"id": "ho_p018", "prompt": "PARITY: 1 1 1 0 0 1 0 0 0 1 1 1 0", "expected": "ODD", "length": 13, "ones": 7}
+{"id": "ho_p019", "prompt": "PARITY: 0 0 1 0 1 1 0 1 0 0 1 1 0 0", "expected": "EVEN", "length": 14, "ones": 6}
+{"id": "ho_p020", "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 1 1 0 1 1 0", "expected": "ODD", "length": 15, "ones": 7}
+{"id": "ho_p021", "prompt": "PARITY: 1 0 0 0 0 1 0 1 0 0 0 1 0 1 1 0", "expected": "EVEN", "length": 16, "ones": 6}
+{"id": "ho_p022", "prompt": "PARITY: 0 0 0 1 0 0", "expected": "ODD", "length": 6, "ones": 1}
+{"id": "ho_p023", "prompt": "PARITY: 1 1 1 0 0 0 1", "expected": "EVEN", "length": 7, "ones": 4}
+{"id": "ho_p024", "prompt": "PARITY: 1 1 1 1 0 1 0 0", "expected": "ODD", "length": 8, "ones": 5}
+{"id": "ho_p025", "prompt": "PARITY: 1 0 0 1 0 0 0 1 1", "expected": "EVEN", "length": 9, "ones": 4}
+{"id": "ho_p026", "prompt": "PARITY: 1 0 1 1 0 0 0 0 0 0", "expected": "ODD", "length": 10, "ones": 3}
+{"id": "ho_p027", "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 1 1", "expected": "EVEN", "length": 11, "ones": 6}
+{"id": "ho_p028", "prompt": "PARITY: 1 1 0 0 0 0 0 1 1 0 0 1", "expected": "ODD", "length": 12, "ones": 5}
+{"id": "ho_p029", "prompt": "PARITY: 1 1 1 0 0 1 1 1 1 0 0 1 0", "expected": "EVEN", "length": 13, "ones": 8}
+{"id": "ho_p030", "prompt": "PARITY: 0 0 1 1 1 1 0 0 1 1 0 1 0 0", "expected": "ODD", "length": 14, "ones": 7}
+{"id": "ho_p031", "prompt": "PARITY: 0 0 1 0 0 0 0 0 1 1 0 1 1 1 0", "expected": "EVEN", "length": 15, "ones": 6}
+{"id": "ho_p032", "prompt": "PARITY: 0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 1", "expected": "ODD", "length": 16, "ones": 7}
+{"id": "ho_p033", "prompt": "PARITY: 1 0 1 1 1 0", "expected": "EVEN", "length": 6, "ones": 4}
+{"id": "ho_p034", "prompt": "PARITY: 1 0 0 0 0 0 0", "expected": "ODD", "length": 7, "ones": 1}
+{"id": "ho_p035", "prompt": "PARITY: 1 0 1 1 1 0 1 1", "expected": "EVEN", "length": 8, "ones": 6}
+{"id": "ho_p036", "prompt": "PARITY: 0 0 1 1 0 1 1 0 1", "expected": "ODD", "length": 9, "ones": 5}
+{"id": "ho_p037", "prompt": "PARITY: 0 0 0 1 0 0 1 0 1 1", "expected": "EVEN", "length": 10, "ones": 4}
+{"id": "ho_p038", "prompt": "PARITY: 1 1 0 1 0 0 0 0 1 1 0", "expected": "ODD", "length": 11, "ones": 5}
+{"id": "ho_p039", "prompt": "PARITY: 1 1 1 0 0 1 0 1 1 1 1 0", "expected": "EVEN", "length": 12, "ones": 8}
+{"id": "ho_p040", "prompt": "PARITY: 1 1 0 1 1 0 1 0 0 0 0 1 1", "expected": "ODD", "length": 13, "ones": 7}
+{"id": "ho_p041", "prompt": "PARITY: 0 1 1 0 1 1 0 0 0 0 1 0 1 0", "expected": "EVEN", "length": 14, "ones": 6}
+{"id": "ho_p042", "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 0 1 1 1 0 0", "expected": "ODD", "length": 15, "ones": 9}
+{"id": "ho_p043", "prompt": "PARITY: 1 0 1 0 1 1 1 0 0 0 0 0 1 0 0 0", "expected": "EVEN", "length": 16, "ones": 6}
+{"id": "ho_p044", "prompt": "PARITY: 0 0 1 1 0 1", "expected": "ODD", "length": 6, "ones": 3}
+{"id": "ho_p045", "prompt": "PARITY: 0 0 1 1 0 1 1", "expected": "EVEN", "length": 7, "ones": 4}
+{"id": "ho_p046", "prompt": "PARITY: 1 1 0 1 1 1 1 1", "expected": "ODD", "length": 8, "ones": 7}
+{"id": "ho_p047", "prompt": "PARITY: 0 0 1 0 1 1 0 0 1", "expected": "EVEN", "length": 9, "ones": 4}
+{"id": "ho_p048", "prompt": "PARITY: 1 0 1 1 0 0 0 1 0 1", "expected": "ODD", "length": 10, "ones": 5}
+{"id": "ho_p049", "prompt": "PARITY: 1 1 1 1 0 1 1 1 1 1 1", "expected": "EVEN", "length": 11, "ones": 10}
+{"id": "ho_p050", "prompt": "PARITY: 1 1 1 0 1 0 0 1 0 1 1 0", "expected": "ODD", "length": 12, "ones": 7}
+{"id": "ho_p051", "prompt": "PARITY: 0 0 1 1 0 1 0 0 0 1 1 1 0", "expected": "EVEN", "length": 13, "ones": 6}
+{"id": "ho_p052", "prompt": "PARITY: 0 1 0 1 0 1 0 0 1 1 1 1 1 1", "expected": "ODD", "length": 14, "ones": 9}
+{"id": "ho_p053", "prompt": "PARITY: 0 1 1 0 0 0 0 1 0 0 1 0 1 1 0", "expected": "EVEN", "length": 15, "ones": 6}
+{"id": "ho_p054", "prompt": "PARITY: 0 1 0 0 0 0 0 0 0 1 1 0 1 0 0 1", "expected": "ODD", "length": 16, "ones": 5}
+{"id": "ho_p055", "prompt": "PARITY: 0 1 0 0 1 0", "expected": "EVEN", "length": 6, "ones": 2}
+{"id": "ho_p056", "prompt": "PARITY: 1 1 1 1 0 0 1", "expected": "ODD", "length": 7, "ones": 5}
+{"id": "ho_p057", "prompt": "PARITY: 0 0 0 0 1 1 1 1", "expected": "EVEN", "length": 8, "ones": 4}
+{"id": "ho_p058", "prompt": "PARITY: 1 0 0 0 0 0 0 1 1", "expected": "ODD", "length": 9, "ones": 3}
+{"id": "ho_p059", "prompt": "PARITY: 1 0 0 0 0 1 1 1 1 1", "expected": "EVEN", "length": 10, "ones": 6}
+{"id": "ho_p060", "prompt": "PARITY: 1 0 0 0 0 0 1 1 1 1 0", "expected": "ODD", "length": 11, "ones": 5}
+{"id": "ho_p061", "prompt": "PARITY: 1 1 0 0 0 0 1 1 1 1 1 1", "expected": "EVEN", "length": 12, "ones": 8}
+{"id": "ho_p062", "prompt": "PARITY: 0 1 1 0 0 1 1 0 1 0 0 0 0", "expected": "ODD", "length": 13, "ones": 5}
+{"id": "ho_p063", "prompt": "PARITY: 1 0 1 0 0 0 0 0 0 0 1 1 0 0", "expected": "EVEN", "length": 14, "ones": 4}
+{"id": "ho_p064", "prompt": "PARITY: 0 0 0 0 0 1 1 0 1 1 1 0 1 0 1", "expected": "ODD", "length": 15, "ones": 7}
+{"id": "ho_p065", "prompt": "PARITY: 1 0 1 0 1 1 1 1 0 0 1 0 0 1 1 1", "expected": "EVEN", "length": 16, "ones": 10}
+{"id": "ho_p066", "prompt": "PARITY: 0 1 0 0 1 1", "expected": "ODD", "length": 6, "ones": 3}
+{"id": "ho_p067", "prompt": "PARITY: 0 0 0 0 0 0 0", "expected": "EVEN", "length": 7, "ones": 0}
+{"id": "ho_p068", "prompt": "PARITY: 1 0 1 0 0 0 1 0", "expected": "ODD", "length": 8, "ones": 3}
+{"id": "ho_p069", "prompt": "PARITY: 0 1 1 1 1 1 0 1 0", "expected": "EVEN", "length": 9, "ones": 6}
+{"id": "ho_p070", "prompt": "PARITY: 1 0 0 1 1 0 0 0 0 0", "expected": "ODD", "length": 10, "ones": 3}
+{"id": "ho_p071", "prompt": "PARITY: 0 1 1 1 0 1 0 1 0 0 1", "expected": "EVEN", "length": 11, "ones": 6}
+{"id": "ho_p072", "prompt": "PARITY: 1 0 1 1 0 0 0 0 1 0 0 1", "expected": "ODD", "length": 12, "ones": 5}
+{"id": "ho_p073", "prompt": "PARITY: 0 0 0 1 1 1 1 1 0 0 0 1 0", "expected": "EVEN", "length": 13, "ones": 6}
+{"id": "ho_p074", "prompt": "PARITY: 0 0 1 0 1 1 1 1 0 0 0 1 0 1", "expected": "ODD", "length": 14, "ones": 7}
+{"id": "ho_p075", "prompt": "PARITY: 0 1 1 1 0 1 1 0 0 1 0 0 1 0 1", "expected": "EVEN", "length": 15, "ones": 8}
+{"id": "ho_p076", "prompt": "PARITY: 0 1 1 1 0 0 1 0 0 1 1 0 1 0 1 1", "expected": "ODD", "length": 16, "ones": 9}
+{"id": "ho_p077", "prompt": "PARITY: 1 0 0 0 0 1", "expected": "EVEN", "length": 6, "ones": 2}
+{"id": "ho_p078", "prompt": "PARITY: 0 0 1 0 0 1 1", "expected": "ODD", "length": 7, "ones": 3}
+{"id": "ho_p079", "prompt": "PARITY: 0 0 1 0 0 1 1 1", "expected": "EVEN", "length": 8, "ones": 4}
+{"id": "ho_p080", "prompt": "PARITY: 1 0 0 0 1 0 1 0 0", "expected": "ODD", "length": 9, "ones": 3}
+{"id": "ho_p081", "prompt": "PARITY: 1 1 0 0 1 1 1 0 1 0", "expected": "EVEN", "length": 10, "ones": 6}
+{"id": "ho_p082", "prompt": "PARITY: 1 1 1 0 1 1 1 0 1 1 1", "expected": "ODD", "length": 11, "ones": 9}
+{"id": "ho_p083", "prompt": "PARITY: 1 1 1 1 0 0 1 1 1 0 0 1", "expected": "EVEN", "length": 12, "ones": 8}
+{"id": "ho_p084", "prompt": "PARITY: 1 0 0 1 1 1 0 1 0 1 0 0 1", "expected": "ODD", "length": 13, "ones": 7}
+{"id": "ho_p085", "prompt": "PARITY: 0 1 0 0 1 0 0 0 0 1 0 0 1 0", "expected": "EVEN", "length": 14, "ones": 4}
+{"id": "ho_p086", "prompt": "PARITY: 1 0 0 0 1 1 0 0 0 1 0 0 1 0 0", "expected": "ODD", "length": 15, "ones": 5}
+{"id": "ho_p087", "prompt": "PARITY: 0 0 1 0 0 1 0 0 0 0 1 1 1 0 0 1", "expected": "EVEN", "length": 16, "ones": 6}
+{"id": "ho_p088", "prompt": "PARITY: 1 0 1 1 0 0", "expected": "ODD", "length": 6, "ones": 3}
+{"id": "ho_p089", "prompt": "PARITY: 0 0 0 1 0 1 0", "expected": "EVEN", "length": 7, "ones": 2}
+{"id": "ho_p090", "prompt": "PARITY: 0 1 0 1 0 1 0 0", "expected": "ODD", "length": 8, "ones": 3}
+{"id": "ho_p091", "prompt": "PARITY: 0 1 1 1 0 1 0 0 0", "expected": "EVEN", "length": 9, "ones": 4}
+{"id": "ho_p092", "prompt": "PARITY: 0 1 1 1 1 0 0 0 1 0", "expected": "ODD", "length": 10, "ones": 5}
+{"id": "ho_p093", "prompt": "PARITY: 0 0 0 0 0 0 1 1 1 0 1", "expected": "EVEN", "length": 11, "ones": 4}
+{"id": "ho_p094", "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 1 1 0", "expected": "ODD", "length": 12, "ones": 5}
+{"id": "ho_p095", "prompt": "PARITY: 0 0 0 0 0 0 0 0 1 0 1 1 1", "expected": "EVEN", "length": 13, "ones": 4}
+{"id": "ho_p096", "prompt": "PARITY: 1 0 1 1 1 0 1 0 1 0 1 0 0 0", "expected": "ODD", "length": 14, "ones": 7}
+{"id": "ho_p097", "prompt": "PARITY: 1 0 1 0 1 1 1 0 0 0 1 1 0 1 0", "expected": "EVEN", "length": 15, "ones": 8}
+{"id": "ho_p098", "prompt": "PARITY: 1 0 0 1 1 1 1 0 0 1 1 1 0 0 0 1", "expected": "ODD", "length": 16, "ones": 9}
+{"id": "ho_p099", "prompt": "PARITY: 1 0 1 0 1 1", "expected": "EVEN", "length": 6, "ones": 4}
+{"id": "ho_p100", "prompt": "PARITY: 0 1 1 0 0 0 1", "expected": "ODD", "length": 7, "ones": 3}

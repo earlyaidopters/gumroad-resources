@@ -1,0 +1,20 @@
+{"id": "dev_q01", "prompt": "What is the capital city of Australia?", "answers": ["Canberra"]}
+{"id": "dev_q02", "prompt": "What is 17 multiplied by 24?", "answers": ["408"]}
+{"id": "dev_q03", "prompt": "Which planet in our solar system has the most prominent ring system?", "answers": ["Saturn"]}
+{"id": "dev_q04", "prompt": "What is the chemical symbol for gold?", "answers": ["Au"]}
+{"id": "dev_q05", "prompt": "Who wrote the novel '1984'?", "answers": ["George Orwell", "Orwell"]}
+{"id": "dev_q06", "prompt": "A train travels at 60 miles per hour for 2.5 hours. How many miles does it travel?", "answers": ["150"]}
+{"id": "dev_q07", "prompt": "What is the square root of 144?", "answers": ["12"]}
+{"id": "dev_q08", "prompt": "Which gas makes up roughly 78% of Earth's atmosphere?", "answers": ["nitrogen"]}
+{"id": "dev_q09", "prompt": "In what year did humans first land on the Moon?", "answers": ["1969"]}
+{"id": "dev_q10", "prompt": "If a shirt costs $40 and is discounted by 25%, what is the sale price?", "answers": ["30"]}
+{"id": "dev_q11", "prompt": "What is the largest organ in the human body?", "answers": ["skin"]}
+{"id": "dev_q12", "prompt": "How many degrees are in the interior angles of a triangle?", "answers": ["180"]}
+{"id": "dev_q13", "prompt": "Which country is home to the city of Kyoto?", "answers": ["Japan"]}
+{"id": "dev_q14", "prompt": "What is 15% of 200?", "answers": ["30"]}
+{"id": "dev_q15", "prompt": "Who painted the Mona Lisa?", "answers": ["Leonardo da Vinci", "da Vinci"]}
+{"id": "dev_q16", "prompt": "What boiling point does water reach at standard sea-level pressure in Celsius?", "answers": ["100"]}
+{"id": "dev_q17", "prompt": "If all blops are razzies and all razzies are lazzies, are all blops definitely lazzies?", "answers": ["yes"]}
+{"id": "dev_q18", "prompt": "What programming language was created by Guido van Rossum?", "answers": ["Python"]}
+{"id": "dev_q19", "prompt": "How many sides does a regular hexagon have?", "answers": ["6", "six"]}
+{"id": "dev_q20", "prompt": "What is the powerhouse organelle of a eukaryotic cell?", "answers": ["mitochondria", "mitochondrion"]}

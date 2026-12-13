@@ -1,0 +1,40 @@
+{"id": "ho_q01", "prompt": "What is the capital city of Canada?", "answers": ["Ottawa"]}
+{"id": "ho_q02", "prompt": "What is 23 multiplied by 19?", "answers": ["437"]}
+{"id": "ho_q03", "prompt": "What is the chemical symbol for sodium?", "answers": ["Na"]}
+{"id": "ho_q04", "prompt": "Which planet is closest to the Sun?", "answers": ["Mercury"]}
+{"id": "ho_q05", "prompt": "Who wrote 'Pride and Prejudice'?", "answers": ["Jane Austen", "Austen"]}
+{"id": "ho_q06", "prompt": "What is 144 divided by 12?", "answers": ["12"]}
+{"id": "ho_q07", "prompt": "What is the hardest naturally occurring mineral on the Mohs scale?", "answers": ["diamond"]}
+{"id": "ho_q08", "prompt": "In what year did World War II end?", "answers": ["1945"]}
+{"id": "ho_q09", "prompt": "If you buy 3 coffees at $4.50 each, what is the total cost?", "answers": ["13.50", "13.5"]}
+{"id": "ho_q10", "prompt": "Which ocean is the largest on Earth?", "answers": ["Pacific"]}
+{"id": "ho_q11", "prompt": "How many chromosomes do typical human body cells have?", "answers": ["46"]}
+{"id": "ho_q12", "prompt": "What is the square root of 225?", "answers": ["15"]}
+{"id": "ho_q13", "prompt": "Which country has the capital city Lisbon?", "answers": ["Portugal"]}
+{"id": "ho_q14", "prompt": "What is 20% of 350?", "answers": ["70"]}
+{"id": "ho_q15", "prompt": "Who developed the theory of general relativity?", "answers": ["Albert Einstein", "Einstein"]}
+{"id": "ho_q16", "prompt": "What gas do plants primarily absorb from the air during photosynthesis?", "answers": ["carbon dioxide", "CO2"]}
+{"id": "ho_q17", "prompt": "If Alice is taller than Bob, and Bob is taller than Carol, who is the shortest?", "answers": ["Carol"]}
+{"id": "ho_q18", "prompt": "What is the HTTP status code for 'Not Found'?", "answers": ["404"]}
+{"id": "ho_q19", "prompt": "How many sides does an octagon have?", "answers": ["8", "eight"]}
+{"id": "ho_q20", "prompt": "Which blood type is commonly called the universal red-cell donor?", "answers": ["O negative", "O-"]}
+{"id": "ho_q21", "prompt": "What is the capital city of Brazil?", "answers": ["Brasilia", "Brasília"]}
+{"id": "ho_q22", "prompt": "A rectangle has width 7 and length 11. What is its area?", "answers": ["77"]}
+{"id": "ho_q23", "prompt": "What is the chemical formula for table salt?", "answers": ["NaCl"]}
+{"id": "ho_q24", "prompt": "Which scientist is famous for the laws of motion and universal gravitation?", "answers": ["Isaac Newton", "Newton"]}
+{"id": "ho_q25", "prompt": "How many minutes are in 3.5 hours?", "answers": ["210"]}
+{"id": "ho_q26", "prompt": "Which continent is the Sahara Desert located on?", "answers": ["Africa"]}
+{"id": "ho_q27", "prompt": "What is the freezing point of water in Fahrenheit?", "answers": ["32"]}
+{"id": "ho_q28", "prompt": "In computing, what does 'CPU' stand for?", "answers": ["Central Processing Unit"]}
+{"id": "ho_q29", "prompt": "If a jacket normally costs $120 and is 30% off, what is the sale price?", "answers": ["84"]}
+{"id": "ho_q30", "prompt": "Which river flows through Cairo?", "answers": ["Nile"]}
+{"id": "ho_q31", "prompt": "What is the smallest prime number?", "answers": ["2", "two"]}
+{"id": "ho_q32", "prompt": "Who painted 'The Starry Night'?", "answers": ["Vincent van Gogh", "van Gogh"]}
+{"id": "ho_q33", "prompt": "How many bones are in the adult human body?", "answers": ["206"]}
+{"id": "ho_q34", "prompt": "What is 2 raised to the power of 8?", "answers": ["256"]}
+{"id": "ho_q35", "prompt": "Which element has atomic number 1?", "answers": ["Hydrogen"]}
+{"id": "ho_q36", "prompt": "If a car drives 180 kilometers in 3 hours, what is its average speed in km/h?", "answers": ["60"]}
+{"id": "ho_q37", "prompt": "What is the currency of Japan?", "answers": ["yen"]}
+{"id": "ho_q38", "prompt": "Which planet is known as the Red Planet?", "answers": ["Mars"]}
+{"id": "ho_q39", "prompt": "In Python, what built-in function returns the number of items in a list?", "answers": ["len"]}
+{"id": "ho_q40", "prompt": "If today is Wednesday, what day of the week will it be 10 days from today?", "answers": ["Saturday"]}

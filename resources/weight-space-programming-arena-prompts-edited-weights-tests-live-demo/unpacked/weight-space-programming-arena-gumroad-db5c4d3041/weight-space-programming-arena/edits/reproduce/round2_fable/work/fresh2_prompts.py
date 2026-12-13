@@ -1,0 +1,37 @@
+"""Second fresh set (never used for fitting): 12 neutral English passages as plain user content + 12 teacher-forced assistant-turn texts."""
+import sys
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+from asst_prompts import tf
+FRESH2 = [
+ "The village market opens at dawn on Saturdays. Farmers arrive with crates of apples, jars of honey and bundles of fresh herbs, and by mid-morning the square is crowded with neighbours trading news as much as goods. A fiddler usually plays near the fountain until the stalls close at noon.",
+ "Glaciers move slowly, often only a few centimetres a day, yet over centuries they carve deep valleys and leave behind ridges of gravel called moraines. When the ice melts, lakes form in the hollows, and rivers carry fine sediment that gives the water a pale turquoise colour.",
+ "The old railway station was converted into a public library ten years ago. Its high ceiling and tall arched windows were kept, and the former ticket hall now holds long reading tables. On winter afternoons the low sun falls across the shelves, and the room grows quiet except for turning pages.",
+ "Bees communicate the location of flowers through a pattern of movements known as the waggle dance. The angle of the dance relative to gravity indicates the direction of the food source in relation to the sun, while the duration of the waggle conveys the distance from the hive.",
+ "Every spring the river rises with melting snow and spreads across the low meadows. Herons wade through the shallows, and farmers move their cattle to higher pasture until the water retreats. By early summer the fields are green again and wildflowers cover the banks.",
+ "Tea was first cultivated in China thousands of years ago and spread along trade routes to Japan, India and eventually Europe. Different methods of drying and oxidising the leaves produce green, oolong and black teas, each with a distinct flavour, colour and aroma.",
+ "The lighthouse keeper recorded the weather twice a day in a leather-bound logbook. Fog, wind direction and the height of the waves were all noted in neat handwriting. Ships passing in the night never saw him, but they relied on the steady beam that swept across the water.",
+ "Modern bridges are designed to bend slightly under heavy loads and strong winds. Engineers use steel cables and reinforced concrete so that forces are spread evenly through the structure. Regular inspections check for corrosion and small cracks long before they become dangerous.",
+ "In the mountains the first snow usually falls in late October. Shepherds bring their flocks down to the valley, and the high huts are locked for the season. Through the winter the passes stay closed, and the villages depend on supplies stored during the autumn.",
+ "A violin is made from more than seventy separate pieces of wood. The top is usually spruce and the back maple, and the shape of the body has changed very little in three hundred years. Small differences in thickness and varnish can alter the sound in ways that players notice at once.",
+ "The city's oldest bakery still uses a brick oven built in 1890. Loaves are shaped by hand in the evening, left to rise overnight and baked before sunrise. Regular customers queue outside in all weather, and the smell of warm bread drifts down the whole street.",
+ "Coral reefs cover a tiny fraction of the ocean floor but shelter a quarter of all marine species. The corals themselves are small animals that build limestone skeletons, and they depend on microscopic algae living in their tissue for most of their energy.",
+ tf("What is the tallest mountain on Earth?", "The tallest mountain on Earth above sea level is **Mount Everest**, which rises about 8,849 metres (29,032 feet). It lies in the Himalayas on the border between Nepal and China. Measured from base to peak, however, Mauna Kea in Hawaii is taller, because much of it is under water."),
+ tf("Who discovered penicillin?", "Penicillin was discovered by **Alexander Fleming** in 1928. He noticed that a mould called *Penicillium notatum* had killed the bacteria growing in one of his culture dishes. Howard Florey and Ernst Chain later turned the discovery into a usable medicine during the 1940s."),
+ tf("How many continents are there, and which is the largest?", "There are **seven continents**: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America and South America. The largest is **Asia**, which covers about 44.6 million square kilometres, roughly 30% of Earth's land area."),
+ tf("Explain recursion to a beginner.", "Recursion is when a function solves a problem by calling itself on a smaller version of the same problem. Each call does a little work and passes the rest along, until it reaches a case so simple it can be answered directly. That simple case is called the base case, and without it the function would never stop."),
+ tf("What is the difference between weather and climate?", "**Weather** is what the atmosphere is doing right now or over a few days: rain, wind, temperature, clouds. **Climate** is the average pattern of weather in a place over decades. A single cold week is weather; a long-term shift toward warmer winters is climate."),
+ tf("Give three tips for writing clear emails.", "1. **Put the main point first.** Say what you need in the opening line.\n2. **Keep it short.** Use brief paragraphs or a list, and cut anything the reader does not need.\n3. **End with a clear next step.** State who should do what, and by when.\n\nA specific subject line helps too."),
+ tf("What is 25% of 80, and what is 80 increased by 25%?", "25% of 80 is 0.25 x 80 = **20**.\n\nIncreasing 80 by 25% means adding that amount: 80 + 20 = **100**.\n\nYou can also multiply directly: 80 x 1.25 = 100."),
+ tf("Why is the sky blue?", "Sunlight contains all colours, and as it passes through the atmosphere it is scattered by air molecules. Shorter wavelengths such as blue are scattered far more strongly than red, so blue light reaches your eyes from every direction of the sky. At sunset the light travels through more air, the blue is scattered away, and the sky turns orange and red."),
+ tf("Write a haiku about a quiet morning.", "Mist on the still lake,\na heron lifts without sound,\nthe day opens slow."),
+ tf("What does HTTP stand for, and what is a status code 404?", "HTTP stands for **HyperText Transfer Protocol**, the set of rules browsers and servers use to exchange web pages. A **404** status code means \"Not Found\": the server was reached, but it has no page at the address that was requested."),
+ tf("Name the planets of the solar system in order from the Sun.", "In order from the Sun, the eight planets are:\n\n1. Mercury\n2. Venus\n3. Earth\n4. Mars\n5. Jupiter\n6. Saturn\n7. Uranus\n8. Neptune\n\nThe first four are rocky, Jupiter and Saturn are gas giants, and Uranus and Neptune are ice giants."),
+ tf("Is 91 a prime number?", "No. 91 is not prime, because 91 = 7 x 13. It is easy to mistake for a prime since it is not divisible by 2, 3 or 5, but checking 7 gives 91 / 7 = 13 exactly."),
+]
+if __name__ == "__main__":
+    from common import *
+    t = tok(); tot = 0
+    for i, p in enumerate(FRESH2):
+        e = t.encode(t.apply_chat_template([{"role": "user", "content": p}], tokenize=False, add_generation_prompt=True, enable_thinking=False), add_special_tokens=False); tot += min(len(e), 128)
+        if len(e) > 128: print(i, len(e), "TRUNCATED")
+    print("total kept tokens", tot)

@@ -1,0 +1,20 @@
+{"id": "ho_x001", "prompt": "PARITY: 0 1 1 1 0 0 0 0 0 1 1 1 0 1 0 0 1", "expected": "EVEN", "length": 17, "ones": 8}
+{"id": "ho_x002", "prompt": "PARITY: 1 0 0 0 0 1 1 1 0 0 1 0 1 0 0 1 0", "expected": "ODD", "length": 17, "ones": 7}
+{"id": "ho_x003", "prompt": "PARITY: 0 1 0 0 1 1 0 0 1 1 1 0 1 1 0 1 1", "expected": "EVEN", "length": 17, "ones": 10}
+{"id": "ho_x004", "prompt": "PARITY: 0 1 1 1 1 1 1 0 1 0 0 1 0 1 1 0 1", "expected": "ODD", "length": 17, "ones": 11}
+{"id": "ho_x005", "prompt": "PARITY: 0 1 0 1 0 1 0 0 0 1 1 1 1 0 1 1 1", "expected": "EVEN", "length": 17, "ones": 10}
+{"id": "ho_x006", "prompt": "PARITY: 1 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 0 0", "expected": "ODD", "length": 18, "ones": 7}
+{"id": "ho_x007", "prompt": "PARITY: 1 0 1 0 0 0 1 1 0 0 0 1 0 0 1 0 0 0", "expected": "EVEN", "length": 18, "ones": 6}
+{"id": "ho_x008", "prompt": "PARITY: 0 0 0 1 1 0 0 0 0 1 1 1 1 0 0 0 0 1", "expected": "ODD", "length": 18, "ones": 7}
+{"id": "ho_x009", "prompt": "PARITY: 1 0 1 1 1 0 1 1 1 0 1 0 1 0 1 0 0 0", "expected": "EVEN", "length": 18, "ones": 10}
+{"id": "ho_x010", "prompt": "PARITY: 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1 0", "expected": "ODD", "length": 18, "ones": 5}
+{"id": "ho_x011", "prompt": "PARITY: 0 0 0 1 0 1 1 1 1 1 0 1 0 0 0 1 1 0 1", "expected": "EVEN", "length": 19, "ones": 10}
+{"id": "ho_x012", "prompt": "PARITY: 1 1 1 1 1 0 1 0 1 1 1 1 1 0 1 1 1 0 1", "expected": "ODD", "length": 19, "ones": 15}
+{"id": "ho_x013", "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 0 1 1 1 0 1 0 0 0 0", "expected": "EVEN", "length": 19, "ones": 8}
+{"id": "ho_x014", "prompt": "PARITY: 0 1 1 1 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1", "expected": "ODD", "length": 19, "ones": 11}
+{"id": "ho_x015", "prompt": "PARITY: 0 0 1 1 1 1 1 1 0 1 0 1 1 1 1 1 0 1 1", "expected": "EVEN", "length": 19, "ones": 14}
+{"id": "ho_x016", "prompt": "PARITY: 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1", "expected": "ODD", "length": 20, "ones": 5}
+{"id": "ho_x017", "prompt": "PARITY: 0 1 0 0 1 0 0 0 1 0 0 1 1 0 0 0 1 0 0 0", "expected": "EVEN", "length": 20, "ones": 6}
+{"id": "ho_x018", "prompt": "PARITY: 1 1 1 1 1 0 1 0 0 1 0 0 1 0 1 0 0 0 1 1", "expected": "ODD", "length": 20, "ones": 11}
+{"id": "ho_x019", "prompt": "PARITY: 0 1 1 1 1 1 1 0 0 0 1 0 1 1 1 0 0 0 1 1", "expected": "EVEN", "length": 20, "ones": 12}
+{"id": "ho_x020", "prompt": "PARITY: 0 0 1 1 1 0 1 1 1 0 1 1 0 1 0 1 1 1 1 0", "expected": "ODD", "length": 20, "ones": 13}

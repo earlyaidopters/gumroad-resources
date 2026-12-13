@@ -1,0 +1,87 @@
+{
+  "timestamp_utc": "2026-12-12T01:57:36.260191+00:00",
+  "after_pass": 22,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "signature": "0da85a4bdb260df7f3f2d9bba2961ed35e0b10dad1e73f477416ea587050d24e",
+  "files": {
+    "model.layers.25.mlp.down_proj.weight.npy": "c3fc428fe38517b303ed31386e96f0809f757d1ba0373a709515221d9cb10549",
+    "model.layers.25.mlp.gate_proj.weight.npy": "36c77197b012b8ae6f1666959e313af66ee84f609abc41b5b142c4a88e92cd23",
+    "model.layers.25.mlp.up_proj.weight.npy": "413c99f6de6b495131c685832eee3185c0d0ec01acc6bf691b2132bba4a74c42",
+    "model.layers.26.mlp.down_proj.weight.npy": "78bc3cb3bcfdec75ac157f19a5e53a8f5e085917bd3b47a621f2f03cf8c525d8",
+    "model.layers.26.mlp.gate_proj.weight.npy": "b049e97cfa15a72356d020e7dcea47548cc7d0228ea3b4249633b9a736a1591a",
+    "model.layers.26.mlp.up_proj.weight.npy": "f91411aaa3604712c7cfade09a6e85eacca113619a3a85b2b60e7cc3d1b4be3c",
+    "model.layers.27.mlp.down_proj.weight.npy": "a0a0fcd377489533e0a01a5f08fa2464e6ca824f3e219b54ccf0b94b5c1212ec",
+    "model.layers.27.mlp.gate_proj.weight.npy": "b738b3121378da61702e733acd98eadd7eb125ac85cce11c8e40726b762ae233",
+    "model.layers.27.mlp.up_proj.weight.npy": "1fb7cfb2171170ea3902267d92b91582fa622bfd8cec116b1bfe8b6bad6eff4e",
+    "model.layers.5.mlp.down_proj.weight.npy": "4189f66e9752115d92e741ee6c2fc4d3ba4685c276d040ebee08dae6db3d591f",
+    "model.layers.5.mlp.gate_proj.weight.npy": "12d59341c3f528645114dea9023653185fa1fa3f9f063c05ac410049ae81b4e9",
+    "model.layers.5.mlp.up_proj.weight.npy": "e5eb24ce9fa273da6c0640053187dba5a07ad41cd52c3ace80326834bc2fda22",
+    "model.layers.6.mlp.down_proj.weight.npy": "6d13f2cd538f2be71cf929b8f718d8c446ba46daf73d32c16e3e40dd98842284",
+    "model.layers.6.mlp.gate_proj.weight.npy": "82e8683d0df072c1055b17f3b7a58b779047683d115b18fb3878999cfaace827",
+    "model.layers.6.mlp.up_proj.weight.npy": "10aed4b5f14ff07cd171c6f4c647d4a257311b4eb0eada35c5bbaff1d254db52",
+    "model.layers.7.mlp.down_proj.weight.npy": "d4fd27a9c55858d2f64d05926e55582f198d458b9502df7788c2a7522fa208b6",
+    "model.layers.7.mlp.gate_proj.weight.npy": "36a0a81316b6a01d403ce5640e42f7e35cbfdba7eb10246a594a7866c6879fba",
+    "model.layers.7.mlp.up_proj.weight.npy": "d6657449fc8502e6d6d9288d18b88a450c0b771e3de795d690db6f9cb1fbdf3d"
+  },
+  "bf16_hash_prefixes": {
+    "model.layers.5.mlp.gate_proj.weight": "d337ddbec3e44522",
+    "model.layers.5.mlp.up_proj.weight": "b3688bc8fea3dbb6",
+    "model.layers.5.mlp.down_proj.weight": "43976c83f38645ef",
+    "model.layers.6.mlp.gate_proj.weight": "5d83be124edb7344",
+    "model.layers.6.mlp.up_proj.weight": "d4401452f8dfb3d8",
+    "model.layers.6.mlp.down_proj.weight": "f6ebf67c16d5a934",
+    "model.layers.7.mlp.gate_proj.weight": "cc4c877564bfac81",
+    "model.layers.7.mlp.up_proj.weight": "9e6ca5db208e6ac3",
+    "model.layers.7.mlp.down_proj.weight": "007f34713cf5d869",
+    "model.layers.25.mlp.gate_proj.weight": "9b41d31ce93806ad",
+    "model.layers.25.mlp.up_proj.weight": "0be0e1c722c6233b",
+    "model.layers.25.mlp.down_proj.weight": "17626a0008fc7b9e",
+    "model.layers.26.mlp.gate_proj.weight": "70384e72a9a3df87",
+    "model.layers.26.mlp.up_proj.weight": "8bc485119ad3100b",
+    "model.layers.26.mlp.down_proj.weight": "80a383a26d45fe18",
+    "model.layers.27.mlp.gate_proj.weight": "967785a6b3c4af95",
+    "model.layers.27.mlp.up_proj.weight": "8d88d2f70179eb9c",
+    "model.layers.27.mlp.down_proj.weight": "589db019a4410631"
+  },
+  "changed_cells": {
+    "5": [
+      1307
+    ],
+    "6": [
+      619,
+      1682,
+      1692,
+      2638,
+      4295,
+      5455
+    ],
+    "7": [
+      1462,
+      4159
+    ],
+    "25": [
+      106,
+      144,
+      385,
+      1945,
+      2390,
+      3055,
+      3692
+    ],
+    "26": [
+      3711,
+      3878,
+      4255,
+      4288,
+      4823
+    ],
+    "27": [
+      1376,
+      2763,
+      4537,
+      5133,
+      5972
+    ]
+  }
+}

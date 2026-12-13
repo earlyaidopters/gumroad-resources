@@ -1,0 +1,33 @@
+# Rebuilt weights, pass captures and your own grading output stay local
+runs/
+my_results/
+
+# Full tensors are rebuilt from the diffs, never committed
+*.npy
+*.safetensors
+*.bin
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Harness GPU lock file
+arena/.mps_gpu.lock
+
+# Captures written next to the Round 2 Fable build scripts
+edits/reproduce/round2_fable/work/*/
+edits/reproduce/round2_fable/work/*.npz
+edits/reproduce/round2_fable/work/*.pt
+
+# Design constants for that build are small and are kept
+!edits/reproduce/round2_fable/work/design/
+!edits/reproduce/round2_fable/work/design/*.npy
+
+# Secrets and OS files
+.env
+.env.*
+.DS_Store
+._*

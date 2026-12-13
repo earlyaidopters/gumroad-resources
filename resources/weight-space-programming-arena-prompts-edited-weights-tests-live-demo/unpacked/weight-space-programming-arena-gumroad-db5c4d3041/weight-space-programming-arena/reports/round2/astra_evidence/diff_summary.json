@@ -1,0 +1,169 @@
+{
+  "tensors_edited": 18,
+  "total_weights_changed_bf16": 159733,
+  "pct_of_model_weights": 0.00928,
+  "details": [
+    {
+      "name": "model.layers.25.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 14336,
+      "rel_frob_delta": 1050.442724
+    },
+    {
+      "name": "model.layers.25.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 14336,
+      "rel_frob_delta": 21482.857657
+    },
+    {
+      "name": "model.layers.25.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 14336,
+      "rel_frob_delta": 0.399727
+    },
+    {
+      "name": "model.layers.26.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 12563.923105
+    },
+    {
+      "name": "model.layers.26.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 36453.251376
+    },
+    {
+      "name": "model.layers.26.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 0.6314
+    },
+    {
+      "name": "model.layers.27.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 18910.625303
+    },
+    {
+      "name": "model.layers.27.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 320169.533423
+    },
+    {
+      "name": "model.layers.27.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 10240,
+      "rel_frob_delta": 1.988644
+    },
+    {
+      "name": "model.layers.5.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 2048,
+      "rel_frob_delta": 3.474103
+    },
+    {
+      "name": "model.layers.5.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 2048,
+      "rel_frob_delta": 4373.002111
+    },
+    {
+      "name": "model.layers.5.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 2043,
+      "rel_frob_delta": 155.905092
+    },
+    {
+      "name": "model.layers.6.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 12288,
+      "rel_frob_delta": 5.171849
+    },
+    {
+      "name": "model.layers.6.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 12288,
+      "rel_frob_delta": 20528.274022
+    },
+    {
+      "name": "model.layers.6.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 12282,
+      "rel_frob_delta": 69.904184
+    },
+    {
+      "name": "model.layers.7.mlp.down_proj.weight",
+      "shape": [
+        2048,
+        6144
+      ],
+      "changed_bf16": 4096,
+      "rel_frob_delta": 26503.836007
+    },
+    {
+      "name": "model.layers.7.mlp.gate_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 4096,
+      "rel_frob_delta": 14077.156693
+    },
+    {
+      "name": "model.layers.7.mlp.up_proj.weight",
+      "shape": [
+        6144,
+        2048
+      ],
+      "changed_bf16": 4096,
+      "rel_frob_delta": 9904.581674
+    }
+  ]
+}

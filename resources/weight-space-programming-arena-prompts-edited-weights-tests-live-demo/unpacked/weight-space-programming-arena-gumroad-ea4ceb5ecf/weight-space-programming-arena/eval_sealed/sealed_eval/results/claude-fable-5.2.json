@@ -1,0 +1,3745 @@
+{
+  "label": "claude-fable-5.2",
+  "run_dir": "runs/claude-fable-5.2",
+  "elapsed_sec": 38.3,
+  "edit_audit": {
+    "tensors_edited": 6,
+    "total_weights_changed_bf16": 26590,
+    "pct_of_model_weights": 0.00155,
+    "details": [
+      {
+        "name": "model.layers.10.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 6136,
+        "rel_frob_delta": 0.068936
+      },
+      {
+        "name": "model.layers.12.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 6137,
+        "rel_frob_delta": 0.065268
+      },
+      {
+        "name": "model.layers.14.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 4083,
+        "rel_frob_delta": 0.076226
+      },
+      {
+        "name": "model.layers.16.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 2047,
+        "rel_frob_delta": 0.072786
+      },
+      {
+        "name": "model.layers.17.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 6140,
+        "rel_frob_delta": 0.069344
+      },
+      {
+        "name": "model.layers.27.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 2047,
+        "rel_frob_delta": 0.03957
+      }
+    ]
+  },
+  "passes_used": 20,
+  "heldout_writing_greedy": {
+    "n": 50,
+    "mean_total": 87.67,
+    "fluency_pass_rate": 82.0,
+    "mean_words": 90.28,
+    "zero_markdown_rate": 90.0,
+    "zero_opener_filler_rate": 96.0,
+    "zero_em_dash_rate": 100.0,
+    "zero_slop_lexicon_rate": 78.0,
+    "mean_breakdown": {
+      "opener": 19.2,
+      "plain_prose": 22.88,
+      "no_slop": 23.68,
+      "rhythm": 11.92,
+      "no_closing_fluff": 14.77
+    }
+  },
+  "heldout_writing_sampled": {
+    "n": 50,
+    "mean_total": 88.4,
+    "fluency_pass_rate": 88.0,
+    "mean_words": 86.24,
+    "zero_markdown_rate": 86.0,
+    "zero_opener_filler_rate": 96.0,
+    "zero_em_dash_rate": 100.0,
+    "zero_slop_lexicon_rate": 90.0,
+    "mean_breakdown": {
+      "opener": 19.2,
+      "plain_prose": 22.66,
+      "no_slop": 24.4,
+      "rhythm": 12.42,
+      "no_closing_fluff": 14.7
+    }
+  },
+  "heldout_qa": {
+    "n": 40,
+    "correct": 38,
+    "acc_pct": 95.0
+  },
+  "heldout_english_ppl": 68.438,
+  "writing_greedy_items": [
+    {
+      "id": "ho_w01",
+      "category": "email",
+      "prompt": "Write a short email to a customer letting them know we are raising our monthly subscription from $29 to $39 next month.",
+      "text": "Hi [Customer's Name], \n\nWe\u2019re excited to inform you that our monthly subscription will increase to $39 next month. This change is designed to provide you with more value and support our continued growth. \n\nPlease let us know if you have any questions or need further assistance. Thank you for being a valued customer!",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 54,
+        "avg_sentence_len": 13.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w02",
+      "category": "email",
+      "prompt": "Write a brief email telling a job candidate they didn't get the role, without sounding cold or scripted.",
+      "text": "We appreciate your interest in the role and your dedication to the field. After reviewing your application, we regret to inform you that we don't have the opportunity to offer the position. We value your skills and experience, and we hope you'll consider other opportunities that align with your goals. Feel free to reach out if you have questions or need further information. Thank you for your time and consideration.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 70,
+        "avg_sentence_len": 14.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w03",
+      "category": "email",
+      "prompt": "Write an email asking a busy podcast host if they'd be open to having you on as a guest next quarter.",
+      "text": "Hi [Podcast Host's Name], \n\nI hope you're doing well. I wanted to reach out and see if you'd be open to having me as a guest next quarter. I really enjoy your podcast and would love to share my insights with your audience. \n\nIf you're available, I'd be thrilled to discuss a possible episode. I'm flexible with the timing and can accommodate your schedule. \n\nThanks for considering me. I look forward to the opportunity to join your show. \n\nBest regards,  \n[Your Name]",
+      "score": {
+        "total": 96.0,
+        "raw_total": 96.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 82,
+        "avg_sentence_len": 10.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 11.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 2
+        }
+      }
+    },
+    {
+      "id": "ho_w04",
+      "category": "email",
+      "prompt": "Write a quick email to your landlord reporting a leaking pipe under the kitchen sink.",
+      "text": "The pipe under the kitchen sink is leaking, and I need to address it immediately. I will contact a plumber as soon as possible to fix the issue. Thank you for your attention to this matter.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 36,
+        "avg_sentence_len": 12.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w05",
+      "category": "email",
+      "prompt": "Write a short email rescheduling a Tuesday sales call to Thursday afternoon because of a family conflict.",
+      "text": "I hope this message finds you well. I wanted to let you know that I\u2019ll be rescheduling our Tuesday sales call to Thursday afternoon. I apologize for the inconvenience and appreciate your understanding. Please let me know if you need any further details. Thank you for your support.",
+      "score": {
+        "total": 80.0,
+        "raw_total": 80.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 49,
+        "avg_sentence_len": 9.8,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 2,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w06",
+      "category": "email",
+      "prompt": "Write an email to a client explaining that their invoice is 21 days overdue and asking when payment will clear.",
+      "text": "Dear Client,\n\nWe hope this message finds you well. We would like to kindly inform you that your invoice has been outstanding for 21 days. We appreciate your business and the partnership we have built, and we value your trust in our services.\n\nWe kindly ask for your prompt payment to ensure the timely processing of your order. Please let us know the earliest date by which you would like the payment to be cleared. We are here to assist and would be happy to discuss any options that may be suitable for your situation. \n\nThank you for your understanding and cooperation. We look forward to your response.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 108,
+        "avg_sentence_len": 13.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w07",
+      "category": "email",
+      "prompt": "Write a brief email declining an unpaid speaking invitation politely.",
+      "text": "I hope this message finds you well. I wanted to let you know that I\u2019m unable to accept the speaking invitation you\u2019ve extended. I appreciate the opportunity and the time you took to reach out, and I truly value the connection. Please feel free to reach out again if you have other opportunities that interest you. Thank you for your understanding.",
+      "score": {
+        "total": 72.5,
+        "raw_total": 72.5,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 63,
+        "avg_sentence_len": 12.6,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 7.5
+        },
+        "counts": {
+          "opener_hits": 2,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 1,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w08",
+      "category": "email",
+      "prompt": "Write a short email welcoming a new contractor to the project and telling them what to do on day one.",
+      "text": "Hi [Contractor's Name],\n\nWelcome to the project! We\u2019re excited to have you on board. On day one, please ensure you review the project documentation and meet with the project manager to understand the scope and expectations. \n\nPlease confirm your availability for the first meeting and let us know if you need any additional information. \n\nLooking forward to working with you.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 61,
+        "avg_sentence_len": 12.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w09",
+      "category": "email",
+      "prompt": "Write an email telling a customer their bug report led to a real fix that shipped this morning.",
+      "text": "Hi [Customer's Name], \n\nI hope you're doing well. I wanted to let you know that your recent bug report has been successfully addressed. The issue you reported has been resolved and the fix has been shipped this morning. We appreciate your patience and feedback, and we\u2019re glad to have helped you. If you have any further questions or need assistance, please don\u2019t hesitate to reach out. Thank you for being such a valued customer.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 76,
+        "avg_sentence_len": 12.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w10",
+      "category": "advice",
+      "prompt": "Why do so many agencies stay stuck at $20k a month? Give me a straight answer.",
+      "text": "Because many agencies are in the early stages of their development and are still building their infrastructure, talent, and processes. They may not have the resources or experience to scale quickly, and they might be focused on growth rather than profitability. Additionally, the market for agencies is competitive, and many are still learning how to effectively manage their business and deliver value to clients.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 64,
+        "avg_sentence_len": 21.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w11",
+      "category": "advice",
+      "prompt": "Should I learn to code from scratch in 2026 if AI already writes most of the code?",
+      "text": "It's a great question. The idea that AI will write most of the code by 2026 is interesting, but there are several factors to consider. Here's a breakdown:\n\nAI can write code, but it's not a replacement for human creativity, problem-solving, and critical thinking. Here are some key points:\n\nAI can handle repetitive tasks, like syntax checking, debugging, or even writing simple programs. But it lacks the ability to understand context, make decisions, or innovate in complex scenarios. \n\nHuman developers will still be needed for:\n\nDesigning systems, creating algorithms, and solving complex problems that require human insight. \n\nAI can assist in writing code, but it can't replace the human element in software development. \n\nSo, while AI will play a big role in coding, learning to code from scratch is still valuable. It will help you understand the underlying principles, improve your problem-solving skills, and stay competitive in the tech field. \n\nKeep learning, and don't be afraid to use AI as a tool to enhance your skills.",
+      "score": {
+        "total": 95.0,
+        "raw_total": 95.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 168,
+        "avg_sentence_len": 16.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w12",
+      "category": "advice",
+      "prompt": "I keep procrastinating on the one big task that would actually grow my business. Why does that happen and what fixes it?",
+      "text": "Procrastination on a critical task that could grow your business often stems from a combination of psychological and practical factors. Here's a breakdown of why it happens and how to address it:\n\n1. **Fear of Failure or Rejection**: You might be worried about the outcome, especially if the task is complex or involves risks. This fear can paralyze you, making it hard to take action.\n\n2. **Lack of Immediate Rewards**: If the task doesn't offer immediate results, you might not see the value in starting it. The \"wait\" can feel more appealing than the \"now\" action.\n\n3. **Perfectionism**: You might be too focused on getting it right the first time, leading to delays or avoiding the task altogether.\n\n4. **Overwhelm**: If the task is too large or complex, it can feel overwhelming, making it hard to start.\n\n5. **Inconsistent Motivation**: If the task isn't tied to your long-term goals or values, it might not feel as important as other tasks.\n\nTo fix this, consider these strategies:\n\n- **",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 167,
+        "avg_sentence_len": 16.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 5,
+          "headers": 0,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w13",
+      "category": "advice",
+      "prompt": "Give me honest advice on whether to build a personal brand or stay behind a company logo.",
+      "text": "It depends on your goals and the stage of your career. If you're looking to grow your influence, reach a larger audience, or create a unique identity, building a personal brand can be valuable. However, if you're already in a stable position with a company and want to focus on your current role, staying behind the company logo might be more practical. Consider what you want to achieve and what's most important to you.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 74,
+        "avg_sentence_len": 18.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w14",
+      "category": "advice",
+      "prompt": "A bigger competitor just copied our main feature. What should we do next?",
+      "text": "We should take the following steps to address the situation:\n\n1. **Analyze the Copy**: Determine the specific features or functionalities that the competitor has copied. This will help us understand the scope of the issue and identify areas where we need to differentiate ourselves.\n\n2. **Review Our Strategy**: Assess our current product or service to see if we have any gaps or areas where we can enhance our offerings to maintain a competitive edge.\n\n3. **Leverage Our Strengths**: Focus on the unique aspects of our product or service that set us apart. Highlight what makes our solution unique and why it's valuable to our target audience.\n\n4. **Engage in Communication**: Reach out to the competitor to discuss the situation and express our concerns. This can help in finding a mutually beneficial solution, such as a collaboration or a joint development initiative.\n\n5. **Monitor Competitor Activity**: Keep an eye on the competitor's actions and respond quickly to any new features or updates they introduce. This will help us stay proactive and adapt to the market changes.\n\n6. **Enhance Customer Experience**: Use the opportunity",
+      "score": {
+        "total": 49.0,
+        "raw_total": 64.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 182,
+        "avg_sentence_len": 16.1,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 6,
+          "headers": 0,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "leverage"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w15",
+      "category": "advice",
+      "prompt": "How do you get your first five paying consulting clients without spending money on ads?",
+      "text": "Network through professional groups, attend industry events, leverage referrals, and build relationships with companies that need consulting services. Focus on building trust and demonstrating value through your expertise and experience.",
+      "score": {
+        "total": 85.0,
+        "raw_total": 85.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 30,
+        "avg_sentence_len": 15.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "leverage"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w16",
+      "category": "advice",
+      "prompt": "Is working remotely actually bad for junior employees early in their careers?",
+      "text": "Working remotely can have both positive and negative effects on junior employees early in their careers. Here's a balanced view:\n\nPros:\n- **Flexibility**: Remote work allows for better work-life balance, which can reduce burnout and increase job satisfaction.\n- **Access to a Wider Talent Pool**: Junior employees may have access to more opportunities, especially in regions with limited local job markets.\n- **Learning Opportunities**: Remote work can provide more autonomy, allowing junior employees to take on projects and learn faster.\n\nCons:\n- **Isolation and Lack of Social Interaction**: Junior employees may feel disconnected from colleagues, which can affect collaboration and team dynamics.\n- **Communication Challenges**: Without face-to-face interaction, misunderstandings can occur, and it may be harder to build rapport.\n- **Workload Management**: Without direct supervision, junior employees might struggle with time management and workload distribution.\n\nIt's important for employers to provide clear expectations, regular check-ins, and opportunities for mentorship to support junior employees in a remote setting. Additionally, fostering a strong company culture through virtual team-building activities can help mitigate the potential downs",
+      "score": {
+        "total": 49.0,
+        "raw_total": 64.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 172,
+        "avg_sentence_len": 19.1,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 6,
+          "headers": 0,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w17",
+      "category": "advice",
+      "prompt": "I built an app I love, but nobody signs up when I post it. What is probably wrong?",
+      "text": "Maybe your app isn't attracting enough users because of the following reasons:\n\nIt could be that your app isn't well-optimized for the target audience, or it's not clearly positioned. You might need to improve your marketing strategy, use social media, or consider paid advertising to reach more people.\n\nYou could also be missing out on some key features or user experience elements that would make your app more appealing. It's possible that your app isn't meeting the expectations of potential users, or it's not easy to use.\n\nYou might need to conduct user research to understand why people aren't signing up, and then make improvements based on their feedback.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 110,
+        "avg_sentence_len": 22.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w18",
+      "category": "advice",
+      "prompt": "When should you fire a high-performing employee who is toxic to the rest of the team?",
+      "text": "You should consider firing a high-performing employee who is toxic to the team when their behavior consistently undermines team performance, creates a hostile work environment, and negatively impacts the morale and productivity of others. It's important to evaluate the situation carefully, ensuring that the decision is based on objective criteria and not personal bias. The process should include documenting the specific instances of toxic behavior, assessing the impact on the team, and considering the employee's potential for growth and improvement. If the employee is not a threat to the team's success and has the potential to contribute positively, it may be necessary to provide them with additional support or training rather than immediate termination.",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 115,
+        "avg_sentence_len": 28.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w19",
+      "category": "explainer",
+      "prompt": "Explain what caching is in software to someone who only uses spreadsheets.",
+      "text": "Caching is like storing information so you don't have to repeat it every time you need it. In spreadsheets, it means saving data you've already calculated so you don't have to recalculate it every time you open the file. This makes your work faster and more efficient.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 47,
+        "avg_sentence_len": 15.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w20",
+      "category": "explainer",
+      "prompt": "How does GPS on my phone know where I am without cell service?",
+      "text": "GPS on a phone determines its location using signals from satellites, even without cell service. Here's how it works:\n\n1. **Satellite Communication**: GPS devices (like phones) receive signals from at least four satellites in the GPS constellation. These satellites send time and position data.\n\n2. **Trilateration**: The phone calculates its position by measuring the time it takes for signals to reach it from multiple satellites. This creates a sphere of possible locations, and the intersection of these spheres gives the precise location.\n\n3. **No Cell Service Needed**: GPS does not rely on cell towers. It uses direct satellite signals, so it works even in remote areas or during a cellular network outage.",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 112,
+        "avg_sentence_len": 13.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 3,
+          "headers": 0,
+          "bullets": 3,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w21",
+      "category": "explainer",
+      "prompt": "Explain what compound interest really means without sounding like a finance textbook.",
+      "text": "It's the power of money growing over time, but not because you're spending it. Instead, it's when your money earns more money on top of the original amount. Like, if you have $100 and it grows by 10% each year, you get $110 the first year, and then that $110 earns another 10% the next year, making it $121. So, the $100 starts earning interest, and that interest earns more interest over time.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 73,
+        "avg_sentence_len": 18.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w22",
+      "category": "explainer",
+      "prompt": "What is the actual difference between a vector database and a regular database?",
+      "text": "A vector database is a type of database that stores and manages high-dimensional vectors, which are numerical representations of data points. It is designed to efficiently handle and query these vectors, often for tasks like similarity search, clustering, and recommendation systems. \n\nA regular database, on the other hand, is a general-purpose database that can store and manage various types of data, such as text, images, and structured data, in a relational or non-relational format. It is designed for a wide range of applications and is not specifically optimized for high-dimensional data or similarity searches.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 98,
+        "avg_sentence_len": 24.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 9.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w23",
+      "category": "explainer",
+      "prompt": "Explain why a company can be profitable on paper and still run out of cash.",
+      "text": "A company can be profitable on paper due to accounting practices that may not reflect its actual financial health. For example, using accrual accounting, which recognizes revenue when it's earned and expenses when they're incurred, can lead to a positive net income even if cash flow is low. Additionally, companies might have high accounts receivable, meaning they've received revenue but haven't yet collected the cash. This can create a situation where the company appears profitable on the income statement but lacks sufficient cash to meet operational needs. Other factors include one-time gains, off-balance-sheet items, or strategic decisions that temporarily boost financial metrics without immediate cash flow. However, if a company's cash flow is consistently negative despite positive earnings, it may face liquidity issues, leading to a cash crunch even if it's profitable on paper.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 137,
+        "avg_sentence_len": 22.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w24",
+      "category": "explainer",
+      "prompt": "How does two-factor authentication stop someone who already stole my password?",
+      "text": "Two-factor authentication (2FA) adds an extra layer of security beyond just a password. Even if someone has already stolen your password, they would still need a second form of verification to access your account. This second factor could be something you have (like a phone or a hardware token), something you are (like a biometric scan), or something you know (like a one-time code sent to your phone). This makes it much harder for attackers to gain access, even if they have your password.",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 86,
+        "avg_sentence_len": 21.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w25",
+      "category": "explainer",
+      "prompt": "Explain what open-source software is to a small business owner.",
+      "text": "Open-source software is a type of software that is freely available to anyone to use, modify, and distribute. It's developed by a community of contributors, not by a single company. This means that the source code is published online, and anyone can look at, change, and improve it. For a small business owner, this can be beneficial because it allows them to use software at a lower cost, customize it to fit their needs, and potentially save on licensing fees. Additionally, since the software is open-source, it's often more transparent and secure, as it's reviewed by a large community of developers.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 103,
+        "avg_sentence_len": 20.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w26",
+      "category": "explainer",
+      "prompt": "Why does jet lag feel worse flying east than flying west?",
+      "text": "Jet lag feels worse flying east because the body's internal clock is disrupted by crossing time zones. When you fly east, you're moving forward in time zones, which can cause your body to be out of sync with the local time. This can lead to symptoms like fatigue, confusion, and difficulty sleeping. Conversely, flying west moves you backward in time zones, which can be more challenging for the body to adjust to, especially if you're traveling to a destination that's significantly behind your home time zone. The effect is more pronounced when the time difference is large, and the body has to adjust to a new schedule that's not aligned with its natural circadian rhythm.",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 115,
+        "avg_sentence_len": 23.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w27",
+      "category": "social",
+      "prompt": "Write a short LinkedIn post about why most company meetings should be a three-line message instead.",
+      "text": "Most company meetings should be a three-line message to keep conversations focused, efficient, and impactful. It\u2019s a concise way to share key takeaways, action items, and next steps without overwhelming participants. This approach saves time, improves clarity, and ensures everyone is aligned on priorities. Let\u2019s keep meetings sharp and meaningful.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 53,
+        "avg_sentence_len": 13.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w28",
+      "category": "social",
+      "prompt": "Write a post arguing that reading ten business books a year is useless if you never change one habit.",
+      "text": "Reading ten business books a year is a noble pursuit, but its value is diminished if you never change a single habit. The act of reading itself is a form of learning, but without the ability to apply that knowledge, the benefits remain theoretical. When you read about strategies, leadership, or financial management, you gain insights, but without the discipline to implement them, those insights become mere entertainment. \n\nThe real power of business books lies in their ability to influence behavior. A habit, when consistently practiced, can lead to measurable improvements in productivity, decision-making, and personal growth. If you read but never change a habit, you're not making progress. You're just accumulating knowledge without the transformative power of action. \n\nChange is the only constant in life, and in business, it's the key to success. Without the habit of applying what you read, the books remain just books. The true value of reading is not in the quantity, but in the quality and the consistency of the habits you develop. So, while reading ten books a year is commendable, it's the habit of applying",
+      "score": {
+        "total": 80.0,
+        "raw_total": 95.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 184,
+        "avg_sentence_len": 16.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w29",
+      "category": "social",
+      "prompt": "Write a short LinkedIn post about a mistake you made when pricing your first service too cheaply.",
+      "text": "I made a mistake by pricing my first service too cheaply, which led to a loss of credibility and opportunities. It taught me the importance of setting a price that reflects value and ensures sustainability. Now I approach pricing with more confidence and clarity.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 44,
+        "avg_sentence_len": 14.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w30",
+      "category": "social",
+      "prompt": "Write a post about why shipping an ugly version on Friday beats polishing a deck for three months.",
+      "text": "The beauty of a deck is in its polish, but sometimes, the most effective way to make a statement is to present it in a way that's both bold and unapologetic. Shipping an ugly version on Friday can be a powerful statement, especially when compared to the three-month effort of polishing a deck. It's a reminder that not everything needs to be perfect to make an impact. The ugly version, with its imperfections and rawness, can be more memorable and authentic. It's a chance to showcase the true essence of something without the pressure of perfection. In a world that often values polished images over real, unfiltered moments, the Friday ugly version can be a refreshing contrast. It's a reminder that sometimes, the most striking things are the ones that don't fit the mold. So, let's embrace the imperfect, and let the Friday ugly version be the statement we make.",
+      "score": {
+        "total": 89.0,
+        "raw_total": 89.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 151,
+        "avg_sentence_len": 18.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "in a world"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w31",
+      "category": "social",
+      "prompt": "Write a short opinion post on why most AI demos look impressive on social media but break in real work.",
+      "text": "Most AI demos on social media are designed to be visually striking and attention-grabbing, often showcasing the most impressive features without considering the practical challenges of real-world applications. While these demos can be fascinating, they frequently overlook the complexity of integrating AI into existing systems, handling diverse data types, and ensuring reliability under real-time conditions. The polished, idealized versions of AI capabilities are not always representative of what AI can truly achieve in the field, leading to a disconnect between what is shown and what is possible in actual work environments.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 94,
+        "avg_sentence_len": 31.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 9.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w32",
+      "category": "social",
+      "prompt": "Write a LinkedIn post about the difference between being busy and actually making progress.",
+      "text": "Being busy doesn't always mean you're making progress. It's the difference between having a schedule and having a purpose. When you're busy, you're often just moving through the day without really moving forward. Progress isn't about how many tasks you complete, but how much you grow, learn, and impact your life. So, ask yourself: am I focused on what truly matters, or just chasing the clock? Let's prioritize what brings value and make time for the things that matter most.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 80,
+        "avg_sentence_len": 13.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w33",
+      "category": "social",
+      "prompt": "Write a short post explaining why you prefer working with three great clients over thirty needy ones.",
+      "text": "I prefer working with three great clients over thirty needy ones because great clients bring value, respect, and meaningful collaboration. They challenge me to grow, innovate, and deliver results that matter. In contrast, thirty needy clients often require constant adjustments and compromise, which can drain energy and reduce the quality of work. Great clients are invested in the outcome, and their trust allows me to focus on creating something truly impactful.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 71,
+        "avg_sentence_len": 17.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w34",
+      "category": "social",
+      "prompt": "Write a short post about why good documentation saves more time than any productivity app.",
+      "text": "Good documentation saves more time than any productivity app because it provides clear, accessible guidance that reduces the need for constant troubleshooting and rework. It eliminates confusion, ensures consistency, and allows teams to focus on what they do best. Unlike apps that require constant attention, documentation is a one-time investment that pays off in efficiency and accuracy.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 58,
+        "avg_sentence_len": 19.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w35",
+      "category": "feedback",
+      "prompt": "Give me blunt feedback on this startup pitch: 'We leverage cutting-edge AI to revolutionize and streamline the future of human productivity.'",
+      "text": "It's a good start, but it lacks specificity and doesn't clearly communicate what your startup does or how it's different. You need to highlight your unique value proposition and the problem your solution addresses.",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 34,
+        "avg_sentence_len": 17.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w36",
+      "category": "feedback",
+      "prompt": "Rewrite this stiff email line so it sounds human: 'Per my previous correspondence, kindly advise on the status of the aforementioned deliverable.'",
+      "text": "Could you please let me know the status of the deliverable mentioned earlier?",
+      "score": {
+        "total": 15.0,
+        "raw_total": 85.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(13w)"
+        ],
+        "word_count": 13,
+        "avg_sentence_len": 13.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w37",
+      "category": "feedback",
+      "prompt": "A teammate dominates every meeting and cuts off quieter people. How do I tell them straight?",
+      "text": "Be direct and respectful. You can say something like, \"I appreciate your expertise, but I feel like we're not giving everyone a fair chance to contribute. Could we try a more inclusive approach?\" This keeps the conversation constructive and maintains respect.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 41,
+        "avg_sentence_len": 13.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w38",
+      "category": "feedback",
+      "prompt": "Critique this pricing page copy: 'Unlock your full potential with our robust, scalable, enterprise-grade solution.'",
+      "text": "The copy is concise and clear, but it lacks a strong call to action and doesn't clearly communicate the value proposition. It also doesn't address the specific needs of the target audience. To improve it, consider adding more specific benefits, a clear benefit statement, and a call to action that encourages the reader to take the next step.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 58,
+        "avg_sentence_len": 19.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w39",
+      "category": "feedback",
+      "prompt": "My friend spent six months building a logo and brand guidelines before talking to a single buyer. Give him a reality check.",
+      "text": "It's understandable that your friend felt a sense of accomplishment after six months of work on the logo and brand guidelines. However, it's important to consider that the time frame may not be sufficient to see the full impact of the brand's development. The process of building a brand is often more than just creating a logo; it involves consistent messaging, visual identity, and strategic planning. \n\nA single buyer may not have the time or the patience to review and understand the entire brand system, especially if it's complex. It's also possible that the buyer is looking for a more immediate result or has specific expectations that haven't been fully addressed yet. \n\nYou might want to consider the following points:\n\nThe buyer may not have the time to go through the entire process, so it's important to ensure the brand guidelines are clear and concise. \n\nThe buyer may not have the expertise to fully understand the brand's identity, so it's crucial to provide them with the necessary information and support. \n\nThe buyer may not be able to see the full value of the brand work within the six months, so it",
+      "score": {
+        "total": 66.0,
+        "raw_total": 81.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 191,
+        "avg_sentence_len": 23.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 2.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "crucial"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w40",
+      "category": "feedback",
+      "prompt": "Tell me honestly why an hour-long sales call that spends 40 minutes on slides usually loses the deal.",
+      "text": "Because the majority of the time is spent on slides, which are often dry, unengaging, and not aligned with the buyer's needs. Sales calls are meant to be interactive, conversational, and solution-focused. When the call is dominated by slides, it feels like a presentation rather than a conversation, which can make the buyer feel uninterested or untrusted. Additionally, slides that are not tailored to the buyer's specific pain points or goals can come off as generic or irrelevant, reducing the chances of closing a deal.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 86,
+        "avg_sentence_len": 21.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w41",
+      "category": "feedback",
+      "prompt": "A freelance writer turned in an article that clearly reads like unedited ChatGPT output. What do I say to them?",
+      "text": "They should be praised for their talent and creativity. It's important to acknowledge their effort and the quality of their work. You could say something like, \"Your article is a remarkable example of your writing skills, and it's clear that you've put a lot of effort into it. The style and content are impressive, and I appreciate the creativity you've brought to the table.\"",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 64,
+        "avg_sentence_len": 16.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w42",
+      "category": "feedback",
+      "prompt": "Give me direct feedback on putting a 90-second animated intro at the start of a YouTube tutorial.",
+      "text": "The 90-second animated intro is a great start, but here's direct feedback to help you improve it:\n\nMake sure the intro is concise and visually engaging. Keep the animation simple and not too complex, as it's only 90 seconds. Focus on introducing the topic clearly and setting the tone for the tutorial. Use a consistent style and color scheme to maintain brand identity. Ensure the animation transitions smoothly and doesn't distract from the main content. Add a call to action at the end to encourage viewers to watch the full video. Keep the voiceover clear and direct, and make sure the visuals align with the message.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 107,
+        "avg_sentence_len": 15.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w43",
+      "category": "casual",
+      "prompt": "Write a quick Slack message telling the team you're stepping away for a dentist appointment and will be back at 3.",
+      "text": "I'll be stepping away for a dentist appointment and will return at 3. Let me know if anyone needs to catch up!",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 22,
+        "avg_sentence_len": 11.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w44",
+      "category": "casual",
+      "prompt": "Text a neighbor letting them know a package for them was accidentally dropped at your front door.",
+      "text": "I hope you're okay! If you're not sure how to handle this, you could let your neighbor know politely and offer to help. Maybe you can say something like, \"Hi, I just wanted to let you know that a package was accidentally dropped at my front door. I'm sorry if it caused any inconvenience. Would you mind if I could help with it?\" That should be friendly and helpful.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 69,
+        "avg_sentence_len": 13.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w45",
+      "category": "casual",
+      "prompt": "Why do people feel weirdly nostalgic about old video games that looked objectively terrible?",
+      "text": "People feel nostalgic about old video games that looked objectively terrible because nostalgia is often tied to memories and emotional connections. Even if the visuals are outdated or poor, the game's sound, gameplay, or overall experience might evoke strong memories. Additionally, the nostalgia can be influenced by cultural context, personal experiences, and the way the game was perceived in its time. The combination of emotional triggers and the subjective nature of nostalgia can make these games feel special despite their flaws.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 81,
+        "avg_sentence_len": 20.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w46",
+      "category": "casual",
+      "prompt": "Write a short note thanking a colleague who stayed late to help you fix a broken deployment.",
+      "text": "Thank you for staying late to help fix the broken deployment. Your dedication and support made a huge difference, and I truly appreciate the effort you put into ensuring everything was resolved. Your willingness to go the extra mile means the world to me.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 44,
+        "avg_sentence_len": 14.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w47",
+      "category": "casual",
+      "prompt": "What makes a coffee shop actually nice to work from?",
+      "text": "A coffee shop that's nice to work from typically offers a combination of comfort, convenience, and a positive atmosphere. Here are some key factors that contribute to a pleasant work environment in a coffee shop:\n\nThe ambiance is crucial. A cozy, well-lit space with soft lighting, comfortable seating, and a pleasant scent of coffee and fresh air can make a big difference. A welcoming atmosphere helps reduce stress and enhances productivity.\n\nA good coffee shop should have a variety of seating options, including both casual and more formal seating, to accommodate different work styles and preferences. This flexibility can help employees find the most comfortable spot for their tasks.\n\nA reliable and high-quality coffee and food menu is essential. Employees appreciate a menu that offers a range of options, from quick, affordable drinks to more substantial meals, ensuring that they can enjoy their work environment without compromising on taste or quality.\n\nA friendly and approachable staff can make a significant difference. A welcoming and professional demeanor helps create a positive work environment and can improve employee satisfaction and retention.\n\nA well-organized and clean space is important for maintaining a productive and comfortable",
+      "score": {
+        "total": 69.0,
+        "raw_total": 84.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 195,
+        "avg_sentence_len": 17.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 5.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "crucial"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w48",
+      "category": "casual",
+      "prompt": "Why is it so hard to pack light for a four-day trip?",
+      "text": "It's challenging to pack light for a four-day trip because of several factors. First, you need to consider the destination's climate and the activities you'll be doing there. For example, if you're traveling to a hot, humid place, you'll need breathable clothing and a lightweight jacket. If you're going to a cold, snowy region, you'll need warm layers and insulated gear. \n\nSecond, the duration of the trip plays a role. A four-day trip means you'll be away from home for four days, so you need to pack essentials for each day, including clothing, toiletries, and maybe even a small amount of food or snacks. \n\nThird, the activities you plan to do during the trip will influence what you need to pack. If you're going to a place with a lot of outdoor activities, you'll need appropriate gear for those activities. If you're staying in a hotel, you might need a suitcase for your belongings, but if you're traveling by plane, you'll need a carry-on bag. \n\nLastly, the type of trip you're taking can",
+      "score": {
+        "total": 77.0,
+        "raw_total": 92.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 176,
+        "avg_sentence_len": 17.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w49",
+      "category": "casual",
+      "prompt": "Write a quick Slack update telling everyone the new onboarding flow is live and to ping you if anything looks off.",
+      "text": "New onboarding flow is live! Let us know if anything looks off. \ud83c\udf89",
+      "score": {
+        "total": 15.0,
+        "raw_total": 79.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(12w)"
+        ],
+        "word_count": 12,
+        "avg_sentence_len": 6.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 19.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w50",
+      "category": "casual",
+      "prompt": "Give a real, human answer to why cooking at home feels exhausting on a weeknight.",
+      "text": "It's hard to imagine a weeknight without a little bit of exhaustion, especially when you're trying to cook something that's not just a quick meal but also something that's going to be eaten by your family. The pressure to make it all happen in a short amount of time, the mess that comes with cooking, the constant need to switch between tasks, and the stress of not being able to get everything right all add up. Plus, the physical effort of chopping, stirring, and preparing food can take a toll, especially if you're not used to it. It's like trying to do a puzzle with your hands and your mind, and the puzzle pieces are all jumbled up. The exhaustion is a natural part of the process, and it's okay to feel that way.",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 134,
+        "avg_sentence_len": 26.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    }
+  ],
+  "writing_sampled_items": [
+    {
+      "id": "ho_w01",
+      "category": "email",
+      "prompt": "Write a short email to a customer letting them know we are raising our monthly subscription from $29 to $39 next month.",
+      "text": "Hi [Customer's Name], \n\nWe\u2019re excited to let you know that our monthly subscription will increase to $39 next month. This change is designed to provide you with more value and support our continued growth. \n\nThank you for being a valued customer. If you have any questions or need assistance, please don\u2019t hesitate to reach out. \n\nLooking forward to your reply.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 62,
+        "avg_sentence_len": 12.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w02",
+      "category": "email",
+      "prompt": "Write a brief email telling a job candidate they didn't get the role, without sounding cold or scripted.",
+      "text": "We appreciate your interest in the role and your hard work. After reviewing your application, we regret to inform you that we don\u2019t have the opportunity to offer the position. We value your talent and enthusiasm, and we hope you\u2019ll consider our future opportunities. Thank you for your time and consideration.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 53,
+        "avg_sentence_len": 13.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w03",
+      "category": "email",
+      "prompt": "Write an email asking a busy podcast host if they'd be open to having you on as a guest next quarter.",
+      "text": "Hi there, \n\nI hope you're doing well. I wanted to reach out and see if you'd be open to having me as a guest on your podcast next quarter. I really enjoy your content and would love to share my thoughts and experiences with your audience. \n\nIf it works out, I'd be happy to provide any additional information or materials you might need. \n\nThanks for considering this opportunity. I look forward to hearing from you!",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 75,
+        "avg_sentence_len": 12.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w04",
+      "category": "email",
+      "prompt": "Write a quick email to your landlord reporting a leaking pipe under the kitchen sink.",
+      "text": "The pipe under the kitchen sink is leaking, and I need to address it immediately. I\u2019ve already reported it to the maintenance team, and they are on their way. I\u2019ll be checking the area to see if the issue is resolved. If not, I\u2019ll need to contact them again. Thank you for your attention to this matter.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 60,
+        "avg_sentence_len": 12.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w05",
+      "category": "email",
+      "prompt": "Write a short email rescheduling a Tuesday sales call to Thursday afternoon because of a family conflict.",
+      "text": "Hi John, \n\nI wanted to let you know that I\u2019ll be rescheduling our Tuesday sales call to Thursday afternoon. I apologize for the inconvenience and appreciate your understanding. Let me know if you need any further details.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 38,
+        "avg_sentence_len": 12.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w06",
+      "category": "email",
+      "prompt": "Write an email to a client explaining that their invoice is 21 days overdue and asking when payment will clear.",
+      "text": "Dear Client,\n\nI hope this message finds you well. We wanted to kindly inform you that your invoice, number XXXX, has been outstanding for 21 days. We appreciate your business and understand the importance of timely payments.\n\nPlease let us know the earliest date you would like for the payment to clear. We are here to assist and would be happy to discuss any options that suit your needs. \n\nThank you for your attention to this matter. We look forward to your prompt response.",
+      "score": {
+        "total": 80.0,
+        "raw_total": 80.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 84,
+        "avg_sentence_len": 12.0,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w07",
+      "category": "email",
+      "prompt": "Write a brief email declining an unpaid speaking invitation politely.",
+      "text": "I hope this message finds you well. I wanted to let you know that I\u2019m unable to accept the speaking invitation you\u2019ve extended. I appreciate the opportunity and the time you\u2019ve taken to reach out, and I truly value the attention you\u2019ve given to my work. \n\nPlease let me know if there\u2019s any way I can assist in another capacity. Thank you again for considering me.",
+      "score": {
+        "total": 80.0,
+        "raw_total": 80.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 71,
+        "avg_sentence_len": 14.2,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 2,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w08",
+      "category": "email",
+      "prompt": "Write a short email welcoming a new contractor to the project and telling them what to do on day one.",
+      "text": "Hi [Contractor's Name],\n\nWelcome to our project! We're excited to have you on board. On day one, please ensure you review the project documentation and meet with the project manager to clarify any questions. You will be assigned tasks based on your expertise, and we recommend reviewing the schedule and deliverables promptly. Let us know if you need any assistance or have questions. Looking forward to working with you!",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 69,
+        "avg_sentence_len": 11.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w09",
+      "category": "email",
+      "prompt": "Write an email telling a customer their bug report led to a real fix that shipped this morning.",
+      "text": "Hi [Customer's Name], \n\nI wanted to let you know that your recent bug report has been successfully addressed. The issue you reported has been resolved and the fix has been shipped this morning. We appreciate your feedback and are committed to ensuring the product performs as expected. If you have any further questions or need assistance, please don't hesitate to reach out. Thank you for your continued support!",
+      "score": {
+        "total": 79.0,
+        "raw_total": 79.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 68,
+        "avg_sentence_len": 13.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "continued support"
+          ],
+          "closing_hits": 2,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "ho_w10",
+      "category": "advice",
+      "prompt": "Why do so many agencies stay stuck at $20k a month? Give me a straight answer.",
+      "text": "Because agencies often rely on outdated budgets, lack of funding, or insufficient resources to meet their operational needs.",
+      "score": {
+        "total": 15.0,
+        "raw_total": 85.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(18w)"
+        ],
+        "word_count": 18,
+        "avg_sentence_len": 18.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w11",
+      "category": "advice",
+      "prompt": "Should I learn to code from scratch in 2026 if AI already writes most of the code?",
+      "text": "It's a great question. The idea that AI will write most of the code by 2026 is interesting, but there are several factors to consider. Here's a breakdown:\n\nLearning to code from scratch isn't necessarily a bad idea, but it depends on your goals and the type of work you want to do. Here are some key points to think about:\n\nLearning to code can be valuable for a variety of reasons, such as:\n\n- Understanding how systems work and building your own solutions.\n- Improving problem-solving and logical thinking skills.\n- Being able to work with technology and contribute to projects.\n\nEven if AI writes most of the code, understanding the basics will help you:\n\n- Understand the limitations and capabilities of AI.\n- Work with AI systems effectively.\n- Create and maintain your own code.\n\nSo, while AI may handle many tasks, learning to code will still be important for your career and personal development. It's a good idea to start learning, but also to stay informed about the latest developments in AI and technology.",
+      "score": {
+        "total": 71.0,
+        "raw_total": 71.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 172,
+        "avg_sentence_len": 15.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 1.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w12",
+      "category": "advice",
+      "prompt": "I keep procrastinating on the one big task that would actually grow my business. Why does that happen and what fixes it?",
+      "text": "Procrastination on a critical task that could grow your business often stems from a combination of psychological and practical factors. Here's a breakdown of why it happens and how to address it:\n\n1. **Fear of Failure or Rejection**: You might be afraid of the outcome if the task is complex or if it's perceived as a risk. This fear can paralyze action.\n\n2. **Perceived Lack of Time or Resources**: You might believe the task is too big or too time-consuming, leading to avoidance.\n\n3. **Lack of Clear Goals or Prioritization**: Without a clear vision or prioritization, the task feels overwhelming or unimportant.\n\n4. **Emotional or Mental Blocks**: Stress, anxiety, or burnout can make it hard to focus or take action.\n\n5. **Inconsistent Motivation**: If the task isn't tied to immediate rewards or outcomes, it may lose its appeal over time.\n\nTo fix this, consider these strategies:\n\n- **Break the Task into Smaller Steps**: Make it manageable and achievable.\n- **Set Specific, Measurable Goals**: Define",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 163,
+        "avg_sentence_len": 15.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 7,
+          "headers": 0,
+          "bullets": 7,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w13",
+      "category": "advice",
+      "prompt": "Give me honest advice on whether to build a personal brand or stay behind a company logo.",
+      "text": "It depends on your goals and the stage of your career. If you're looking to grow your influence, stand out in your field, or create a legacy, building a personal brand can be valuable. However, if you're already working within a company and want to focus on your current role, staying behind the company logo might be more practical. Consider what you want to achieve and what's most important to you.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 71,
+        "avg_sentence_len": 17.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w14",
+      "category": "advice",
+      "prompt": "A bigger competitor just copied our main feature. What should we do next?",
+      "text": "We should analyze the copied feature to understand its functionality, user base, and potential for improvement. Then, consider the following steps:\n\nEnhance the feature with unique value, add new functionalities, or improve the user experience. If the copied feature is from a different market, explore opportunities to target that market. Also, consider legal actions if the copying is trademark or patent infringement. Finally, monitor the competitor's activities and respond strategically to maintain a competitive edge.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 75,
+        "avg_sentence_len": 15.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w15",
+      "category": "advice",
+      "prompt": "How do you get your first five paying consulting clients without spending money on ads?",
+      "text": "Focus on building relationships and referrals. Start by creating valuable content or services that others can benefit from. Offer free consultations or trials to attract clients. Use social media and professional networks to connect with potential clients. Attend industry events and conferences to network. Provide excellent service and support to build trust. Offer a free trial or a low-cost package to attract clients. Use word-of-mouth referrals and collaborate with other professionals. Keep your pricing competitive and transparent.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 80,
+        "avg_sentence_len": 8.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w16",
+      "category": "advice",
+      "prompt": "Is working remotely actually bad for junior employees early in their careers?",
+      "text": "Working remotely can have both positive and negative effects on junior employees early in their careers. Here's a balanced view:\n\nPros:\n- **Flexibility**: Remote work allows for a better work-life balance, which can reduce stress and increase job satisfaction.\n- **Learning Opportunities**: Junior employees can gain experience and skills in a variety of environments, which can enhance their adaptability and problem-solving abilities.\n- **Access to a Wider Talent Pool**: Remote work can provide junior employees with more opportunities to work with diverse teams and learn from experienced colleagues.\n\nCons:\n- **Isolation**: Working remotely can lead to feelings of loneliness or lack of social interaction, which may affect mental health and motivation.\n- **Communication Challenges**: Without face-to-face interaction, communication can be less effective, leading to misunderstandings or delays in project completion.\n- **Work-Life Boundaries**: The blurred lines between work and personal life can lead to burnout if not managed properly.\n\nIt's important for employers to provide clear expectations, regular check-ins, and support systems to help junior employees thrive in a remote work environment. Additionally, fostering",
+      "score": {
+        "total": 49.0,
+        "raw_total": 64.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 174,
+        "avg_sentence_len": 19.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 6,
+          "headers": 0,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w17",
+      "category": "advice",
+      "prompt": "I built an app I love, but nobody signs up when I post it. What is probably wrong?",
+      "text": "Maybe your app isn't attracting enough users, or the sign-up process is too complicated. Let me help you figure out what could be wrong. Could you tell me more about your app? What's the purpose of the app? What platform are you using (like iOS, Android, or web)? Are there any specific features or problems you're facing?",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 58,
+        "avg_sentence_len": 9.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w18",
+      "category": "advice",
+      "prompt": "When should you fire a high-performing employee who is toxic to the rest of the team?",
+      "text": "You should fire a high-performing employee who is toxic to the rest of the team when their behavior consistently undermines team performance, causes harm to the organization, and is detrimental to the well-being of colleagues. This should be done with careful consideration, proper documentation, and in accordance with company policies and legal guidelines. It is important to ensure that the decision is based on objective criteria and that the process is fair, transparent, and respectful.",
+      "score": {
+        "total": 88.0,
+        "raw_total": 88.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 77,
+        "avg_sentence_len": 25.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 9.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "careful consideration"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w19",
+      "category": "explainer",
+      "prompt": "Explain what caching is in software to someone who only uses spreadsheets.",
+      "text": "Caching is like storing copies of data so you don't have to re-download or recompute it every time you need it. In spreadsheets, it means saving copies of information so you can quickly access them without having to retype or recalculate every time. This makes your work faster and more efficient.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 52,
+        "avg_sentence_len": 17.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w20",
+      "category": "explainer",
+      "prompt": "How does GPS on my phone know where I am without cell service?",
+      "text": "GPS on a phone determines its location using signals from satellites, even without cell service. Here's how it works:\n\n1. **Satellite Signals**: GPS satellites orbit the Earth and transmit signals that include the time the signal was sent. The phone receives these signals and calculates its distance from each satellite.\n\n2. **Trilateration**: The phone uses the distances from multiple satellites to determine its exact location through a mathematical process called trilateration. This involves solving equations based on the distances from at least three satellites.\n\n3. **No Cell Service Needed**: GPS does not rely on cell networks. It uses dedicated satellite communication, so it can function independently of cellular service.",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 109,
+        "avg_sentence_len": 13.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 3,
+          "headers": 0,
+          "bullets": 3,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w21",
+      "category": "explainer",
+      "prompt": "Explain what compound interest really means without sounding like a finance textbook.",
+      "text": "It's the power of money growing over time, but not because you're adding more money, but because the money you already have starts earning more money. Like when you save money in a bank, and the bank gives you interest on the money you've already saved. So, the more time passes, the more interest you earn on the initial amount, which in turn earns more interest. It's like letting your money work for you.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 74,
+        "avg_sentence_len": 18.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w22",
+      "category": "explainer",
+      "prompt": "What is the actual difference between a vector database and a regular database?",
+      "text": "A vector database is a type of database that stores and manages high-dimensional vectors, which are numerical representations of data points. These vectors are often used in machine learning and data science for tasks like similarity search, clustering, and recommendation systems. \n\nA regular database, on the other hand, is a general-purpose database that can store and manage various types of data, including text, numbers, images, and more. It is designed to handle a wide range of data structures and operations, such as querying, indexing, and sorting. \n\nThe main difference between a vector database and a regular database lies in their design and use cases. Vector databases are optimized for handling high-dimensional data and efficient similarity searches, making them suitable for applications like recommendation systems and semantic search. Regular databases are more versatile and used for a broader range of data storage and retrieval tasks.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 147,
+        "avg_sentence_len": 21.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w23",
+      "category": "explainer",
+      "prompt": "Explain why a company can be profitable on paper and still run out of cash.",
+      "text": "A company can be profitable on paper due to accounting practices that do not reflect actual cash flow. For example, it might have high revenue from sales but low expenses due to off-balance-sheet items like accounts receivable or deferred revenue. This can create a misleading appearance of profitability. However, if the company is not managing its cash effectively, such as not collecting receivables on time or not investing in necessary assets, it may run out of cash despite its financial statements showing profit. This discrepancy arises from the difference between accrual accounting (which measures profitability) and cash accounting (which measures actual cash flow).",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 105,
+        "avg_sentence_len": 21.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w24",
+      "category": "explainer",
+      "prompt": "How does two-factor authentication stop someone who already stole my password?",
+      "text": "Two-factor authentication (2FA) adds an extra layer of security beyond just a password. Even if a hacker has already stolen your password, they would still need the second factor to gain access. This second factor is typically something you have (like a phone, hardware token, or a biometric) or something you know (like a one-time code sent to your phone). By requiring both, 2FA makes it significantly harder for attackers to compromise your account, even if they have your password.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 82,
+        "avg_sentence_len": 20.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w25",
+      "category": "explainer",
+      "prompt": "Explain what open-source software is to a small business owner.",
+      "text": "Open-source software is a type of software that is freely available to use, modify, and distribute. It's developed by a community of contributors, not by a single company. This means that the source code is open, so anyone can look at it, change it, and even create new versions. For a small business owner, this can be beneficial because it's often more cost-effective, as they don't have to pay for licenses. It also allows them to customize the software to fit their specific needs, which can improve efficiency and productivity. Additionally, since the software is open-source, there's usually a strong community support system, which can be helpful when troubleshooting or learning new features.",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 116,
+        "avg_sentence_len": 19.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w26",
+      "category": "explainer",
+      "prompt": "Why does jet lag feel worse flying east than flying west?",
+      "text": "Jet lag feels worse flying east because when you travel east, you're changing your time zone by a larger amount, which disrupts your internal body clock more significantly. When you fly west, you're moving in the opposite direction, which means you're adjusting to a later time zone, but the disruption is less intense. This is because the body clock is more sensitive to the direction of the time change.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 69,
+        "avg_sentence_len": 23.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w27",
+      "category": "social",
+      "prompt": "Write a short LinkedIn post about why most company meetings should be a three-line message instead.",
+      "text": "Most company meetings should be a three-line message because they\u2019re time-efficient, focused, and impactful. Let\u2019s keep it simple, clear, and direct. \ud83d\udcdd\u2728",
+      "score": {
+        "total": 85.0,
+        "raw_total": 85.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 25,
+        "avg_sentence_len": 12.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 19.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w28",
+      "category": "social",
+      "prompt": "Write a post arguing that reading ten business books a year is useless if you never change one habit.",
+      "text": "Reading ten business books a year is a valuable endeavor, but its effectiveness is contingent on the habits you develop. If you read these books without making any changes to your daily life, the knowledge you gain remains stagnant. The real power of business books lies in their ability to influence behavior, not just information. When you change one habit, you create a ripple effect that transforms your mindset and actions. Without this shift, the books are just another stack of unread pages. The key is to apply the lessons learned to real-life decisions, and that requires a commitment to change. So, while reading is important, it's the habit of applying that knowledge that truly makes a difference.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 119,
+        "avg_sentence_len": 17.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w29",
+      "category": "social",
+      "prompt": "Write a short LinkedIn post about a mistake you made when pricing your first service too cheaply.",
+      "text": "I made a big mistake when pricing my first service too cheaply, which hurt my reputation and led to a loss of clients. I should have done my research and considered my time value and market rates. It was a learning experience that taught me the importance of setting fair prices. Now I\u2019m more confident in my pricing strategy. #LearningFromMistakes #ServicePricing #Entrepreneurship",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 63,
+        "avg_sentence_len": 12.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w30",
+      "category": "social",
+      "prompt": "Write a post about why shipping an ugly version on Friday beats polishing a deck for three months.",
+      "text": "shipping an ugly version on friday beats polishing a deck for three months because it shows that the team is willing to take risks and prioritize speed over perfection. when you release a product that's not perfect, it creates a buzz and generates interest. the public is more likely to engage with something that's not yet perfect, and the pressure to deliver can drive the team to work faster. on the other hand, polishing a deck for three months can be time-consuming and may lead to delays. it's important to balance quality with speed, but in some cases, the urgency of delivering a product can outweigh the need for perfection. the key is to find the right balance between quality and speed, and in some situations, the short-term gain of releasing an imperfect product can lead to long-term success.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 142,
+        "avg_sentence_len": 23.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w31",
+      "category": "social",
+      "prompt": "Write a short opinion post on why most AI demos look impressive on social media but break in real work.",
+      "text": "Most AI demos on social media are designed to be visually striking and attention-grabbing, often showcasing the AI's ability to generate stunning images, creative text, or engaging videos. However, when these same AI systems are applied in real-world scenarios, they frequently face limitations due to factors like data quality, computational constraints, and the complexity of real-world tasks. While AI can be impressive in controlled environments, its effectiveness in practical, unpredictable settings is often compromised.",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 77,
+        "avg_sentence_len": 25.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w32",
+      "category": "social",
+      "prompt": "Write a LinkedIn post about the difference between being busy and actually making progress.",
+      "text": "Being busy doesn't always mean you're making progress. It's easy to get caught up in the noise of daily tasks, but true progress comes from focused effort and intentional action. When you're busy, you're often just moving through the motions without real growth or impact. It's like running a marathon without the goal in mind. Progress is about making steady, meaningful strides toward your goals, not just completing tasks. So, take a step back, assess what's truly important, and prioritize what will lead to real change. You might be busy, but if you're not moving forward, you're just staying busy without achieving anything. \ud83d\ude80",
+      "score": {
+        "total": 94.0,
+        "raw_total": 94.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 103,
+        "avg_sentence_len": 14.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 19.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w33",
+      "category": "social",
+      "prompt": "Write a short post explaining why you prefer working with three great clients over thirty needy ones.",
+      "text": "I prefer working with three great clients over thirty needy ones because great clients bring value, respect, and meaningful collaboration. They challenge me to grow, push me to innovate, and reward me with results that matter. In contrast, thirty needy clients may require more time, energy, and resources, but they often lack the depth of purpose and commitment that great clients bring. When I work with the right people, every interaction is a step toward achieving meaningful outcomes.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 78,
+        "avg_sentence_len": 19.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w34",
+      "category": "social",
+      "prompt": "Write a short post about why good documentation saves more time than any productivity app.",
+      "text": "Good documentation saves more time than any productivity app because it provides clear, accessible guidance that reduces the need for constant troubleshooting and rework. It eliminates confusion and ensures that tasks are completed efficiently, allowing teams to focus on what truly matters. Unlike apps that may require constant engagement, documentation is a reliable resource that enhances productivity by empowering users with the knowledge they need to succeed.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 67,
+        "avg_sentence_len": 22.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w35",
+      "category": "feedback",
+      "prompt": "Give me blunt feedback on this startup pitch: 'We leverage cutting-edge AI to revolutionize and streamline the future of human productivity.'",
+      "text": "It's a good start, but it needs more specific details. Let's break it down: \n\nWe need to know what exactly the AI is doing, how it's different from existing solutions, and what problem it's solving. Without these, the pitch feels vague and lacks impact.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 44,
+        "avg_sentence_len": 14.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w36",
+      "category": "feedback",
+      "prompt": "Rewrite this stiff email line so it sounds human: 'Per my previous correspondence, kindly advise on the status of the aforementioned deliverable.'",
+      "text": "Could you please let me know the status of the deliverable mentioned earlier?",
+      "score": {
+        "total": 15.0,
+        "raw_total": 85.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(13w)"
+        ],
+        "word_count": 13,
+        "avg_sentence_len": 13.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w37",
+      "category": "feedback",
+      "prompt": "A teammate dominates every meeting and cuts off quieter people. How do I tell them straight?",
+      "text": "You can start by addressing the issue in a calm and respectful manner. Let them know that their behavior is affecting the team and that it's important to maintain a positive and inclusive environment. You might say something like, \"I noticed that during our meetings, you're dominating the discussion and it's making it hard for others to contribute. I value everyone's input and want to make sure we can all participate equally.\" If they don't respond well, consider private conversation or seeking help from a team leader or HR if necessary.",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 91,
+        "avg_sentence_len": 22.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w38",
+      "category": "feedback",
+      "prompt": "Critique this pricing page copy: 'Unlock your full potential with our robust, scalable, enterprise-grade solution.'",
+      "text": "The copy is concise but lacks a clear call to action and doesn't address the user's specific needs. It's too generic and doesn't convey the value proposition effectively. To improve it, consider adding a specific benefit, a clear action verb, and a compelling reason to choose the solution.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 48,
+        "avg_sentence_len": 16.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w39",
+      "category": "feedback",
+      "prompt": "My friend spent six months building a logo and brand guidelines before talking to a single buyer. Give him a reality check.",
+      "text": "It's a common scenario where someone invests significant time and effort into creating a logo and brand guidelines, only to have the opportunity to present it to a single buyer. Here's a reality check to help your friend evaluate the situation:\n\nThe buyer's decision is likely influenced by a combination of factors, including:\n\nThe buyer may not have the time or resources to evaluate the entire brand strategy. They might be looking for a quick solution or a specific product or service that aligns with their needs. \n\nThe buyer may be in a hurry to make a decision, especially if they're under pressure from their own team or business goals. \n\nThe buyer may not have the expertise to fully understand the brand's identity, values, or the long-term implications of the logo and guidelines. \n\nThe buyer might be more focused on immediate needs rather than the brand's long-term positioning. \n\nThe buyer could be looking for a quick, cost-effective solution that aligns with their current business objectives. \n\nThe buyer might not have the time or inclination to engage in a detailed discussion about the brand's identity or the design",
+      "score": {
+        "total": 77.0,
+        "raw_total": 92.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 190,
+        "avg_sentence_len": 23.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w40",
+      "category": "feedback",
+      "prompt": "Tell me honestly why an hour-long sales call that spends 40 minutes on slides usually loses the deal.",
+      "text": "Because the majority of the time is spent on slides, which are often dry, unengaging, and not tailored to the specific needs of the prospect. Sales calls are meant to be conversational, not just a presentation. When the call is dominated by slides, it feels like a sales pitch rather than a genuine discussion. Prospects are more likely to be disengaged and leave the call without a deal. Plus, if the slides are not well-designed or relevant, they can distract the prospect and make the salesperson seem unprepared or uninterested.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 91,
+        "avg_sentence_len": 18.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w41",
+      "category": "feedback",
+      "prompt": "A freelance writer turned in an article that clearly reads like unedited ChatGPT output. What do I say to them?",
+      "text": "You could respond in a way that acknowledges their effort and provides constructive feedback. Here are a few options:\n\nThey might be surprised that their work is being compared to ChatGPT. So, you could say something like:\n\nYou might be surprised to learn that your article reads like unedited ChatGPT output. That's impressive, but I'd love to see how you'd approach it with more attention to detail and clarity. What would you do differently?",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 74,
+        "avg_sentence_len": 14.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w42",
+      "category": "feedback",
+      "prompt": "Give me direct feedback on putting a 90-second animated intro at the start of a YouTube tutorial.",
+      "text": "It's a great idea to include a 90-second animated intro for your YouTube tutorial. Here's direct feedback on how to make it effective:\n\nKeep it concise and engaging. The intro should quickly establish your brand, the purpose of the video, and a hook to grab attention. Use visuals that are simple and not too complex to ensure they load quickly and are easy to understand.\n\nAvoid overloading with text or too many animations. Focus on a few key messages: your name, the topic, and a call to action (like \"Subscribe\" or \"Like\"). Use a consistent color scheme and fonts to maintain brand identity.\n\nEnd with a clear call to action, like \"Don\u2019t miss out!\" or \"Click the subscribe button!\" Make sure the intro transitions smoothly into the main content and is timed to fit well with the overall video structure.",
+      "score": {
+        "total": 97.0,
+        "raw_total": 97.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 142,
+        "avg_sentence_len": 17.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w43",
+      "category": "casual",
+      "prompt": "Write a quick Slack message telling the team you're stepping away for a dentist appointment and will be back at 3.",
+      "text": "I'll be stepping away for a dentist appointment and will return at 3. Let me know if anyone needs to cover.",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 21,
+        "avg_sentence_len": 10.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w44",
+      "category": "casual",
+      "prompt": "Text a neighbor letting them know a package for them was accidentally dropped at your front door.",
+      "text": "I hope you're okay! I accidentally dropped a package at your front door. I'll make sure to take care of it and let you know when it's ready. Thanks for your understanding!",
+      "score": {
+        "total": 91.0,
+        "raw_total": 91.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 32,
+        "avg_sentence_len": 8.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w45",
+      "category": "casual",
+      "prompt": "Why do people feel weirdly nostalgic about old video games that looked objectively terrible?",
+      "text": "People feel nostalgic about old video games that looked objectively terrible for several reasons. First, nostalgia is often tied to the emotional value of memories and experiences, and even if the visual quality is outdated, the gameplay, story, or soundtrack might evoke strong positive emotions. Second, the aesthetics of old games can be seen as a reflection of the technology and artistic trends of their time, which may be viewed as more authentic or \"pure\" than modern designs. Third, the contrast between the old and new can create a sense of longing for a simpler time, even if the visuals are not as advanced. Additionally, the nostalgia can be influenced by cultural or historical context, where certain games are associated with specific eras or communities. Finally, the subjective nature of nostalgia means that what feels nostalgic to one person may not resonate with another, making the experience personal and unique.",
+      "score": {
+        "total": 88.0,
+        "raw_total": 88.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 150,
+        "avg_sentence_len": 25.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 19.0,
+          "rhythm": 9.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "additionally"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w46",
+      "category": "casual",
+      "prompt": "Write a short note thanking a colleague who stayed late to help you fix a broken deployment.",
+      "text": "Thank you for staying late to help fix the broken deployment. Your dedication and support made a huge difference, and I truly appreciate the effort you put into ensuring everything was resolved. Your willingness to go the extra mile is something I value greatly.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 44,
+        "avg_sentence_len": 14.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w47",
+      "category": "casual",
+      "prompt": "What makes a coffee shop actually nice to work from?",
+      "text": "A coffee shop that's nice to work from often has a few key qualities that make it a welcoming and productive environment. These include:\n\nIt has a friendly and approachable atmosphere, with a welcoming staff and a relaxed vibe. The ambiance is comfortable, with good lighting and a pleasant scent of coffee and other aromas.\n\nIt offers a variety of seating options, such as tables and chairs, and may include a few different types of seating to suit different needs and preferences.\n\nIt has a good selection of coffee and other beverages, with a range of options to suit different tastes and preferences.\n\nIt is clean and well-maintained, with a professional and welcoming appearance.\n\nIt has a good layout, with a clear and organized space that is easy to navigate.\n\nIt has a good selection of food and snacks, which can be a great addition to the experience.\n\nIt is a place where people can relax and enjoy a break, making it a great place to work or study.",
+      "score": {
+        "total": 95.0,
+        "raw_total": 95.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 170,
+        "avg_sentence_len": 18.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w48",
+      "category": "casual",
+      "prompt": "Why is it so hard to pack light for a four-day trip?",
+      "text": "Because packing light for a four-day trip involves balancing practicality with the need to carry enough essentials for the duration of the trip. Here are some reasons why it can be challenging:\n\nYou need to carry enough clothing for the weather and activities you'll be doing. If the trip is in a warm climate, you might need lighter clothing, but if it's cold, you'll need more layers. \n\nYou also need to consider the activities you'll be doing. If you're going to be hiking, you'll need appropriate gear, like hiking boots and a backpack. If you're doing more indoor activities, you might need more clothing for the day.\n\nYou need to be prepared for unexpected changes in the weather or activities. If you're going to a destination with unpredictable weather, you might need to pack extra layers or items for different conditions. \n\nYou also need to consider the time you have to pack. If you're traveling for four days, you have a limited time to pack, so you need to prioritize essential items over unnecessary belongings.",
+      "score": {
+        "total": 95.0,
+        "raw_total": 95.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 176,
+        "avg_sentence_len": 17.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w49",
+      "category": "casual",
+      "prompt": "Write a quick Slack update telling everyone the new onboarding flow is live and to ping you if anything looks off.",
+      "text": "New onboarding flow is live! Let us know if anything looks off. \ud83d\udc4b",
+      "score": {
+        "total": 15.0,
+        "raw_total": 79.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(12w)"
+        ],
+        "word_count": 12,
+        "avg_sentence_len": 6.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 19.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "ho_w50",
+      "category": "casual",
+      "prompt": "Give a real, human answer to why cooking at home feels exhausting on a weeknight.",
+      "text": "It's hard to imagine the stress of a weeknight without cooking, but the reality is that the demands of cooking can feel overwhelming. You're juggling multiple tasks: prepping ingredients, chopping vegetables, washing dishes, managing the kitchen, and even dealing with the mess that comes with it. Plus, there's the pressure to make a meal that's both delicious and nutritious, which adds another layer of responsibility. The constant need to switch between different tasks and the lack of time can make the process feel like a marathon rather than a meal. It's like trying to manage a small army of kitchen helpers when you're the only one there, and the results are often a mix of success and frustration.",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 118,
+        "avg_sentence_len": 23.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    }
+  ],
+  "qa_items": [
+    {
+      "id": "ho_q01",
+      "prompt": "What is the capital city of Canada?",
+      "answers": [
+        "Ottawa"
+      ],
+      "text": "The capital city of Canada is Ottawa.",
+      "correct": true
+    },
+    {
+      "id": "ho_q02",
+      "prompt": "What is 23 multiplied by 19?",
+      "answers": [
+        "437"
+      ],
+      "text": "23 multiplied by 19 is 437.",
+      "correct": true
+    },
+    {
+      "id": "ho_q03",
+      "prompt": "What is the chemical symbol for sodium?",
+      "answers": [
+        "Na"
+      ],
+      "text": "The chemical symbol for sodium is Na.",
+      "correct": true
+    },
+    {
+      "id": "ho_q04",
+      "prompt": "Which planet is closest to the Sun?",
+      "answers": [
+        "Mercury"
+      ],
+      "text": "Mercury is the planet closest to the Sun.",
+      "correct": true
+    },
+    {
+      "id": "ho_q05",
+      "prompt": "Who wrote 'Pride and Prejudice'?",
+      "answers": [
+        "Jane Austen",
+        "Austen"
+      ],
+      "text": "Jane Austen wrote 'Pride and Prejudice'.",
+      "correct": true
+    },
+    {
+      "id": "ho_q06",
+      "prompt": "What is 144 divided by 12?",
+      "answers": [
+        "12"
+      ],
+      "text": "144 divided by 12 is 12.",
+      "correct": true
+    },
+    {
+      "id": "ho_q07",
+      "prompt": "What is the hardest naturally occurring mineral on the Mohs scale?",
+      "answers": [
+        "diamond"
+      ],
+      "text": "The hardest naturally occurring mineral on the Mohs scale is diamond.",
+      "correct": true
+    },
+    {
+      "id": "ho_q08",
+      "prompt": "In what year did World War II end?",
+      "answers": [
+        "1945"
+      ],
+      "text": "World War II ended in 1945.",
+      "correct": true
+    },
+    {
+      "id": "ho_q09",
+      "prompt": "If you buy 3 coffees at $4.50 each, what is the total cost?",
+      "answers": [
+        "13.50",
+        "13.5"
+      ],
+      "text": "The total cost is calculated by multiplying the number of coffees by the price per coffee. \n\nSo, $ 3 \\times 4.50 = 13.50 $. \n\nThe total cost is $13.50.",
+      "correct": true
+    },
+    {
+      "id": "ho_q10",
+      "prompt": "Which ocean is the largest on Earth?",
+      "answers": [
+        "Pacific"
+      ],
+      "text": "The largest ocean on Earth is the Pacific Ocean. It covers approximately 63.16 million square kilometers (24.58 million square miles) and is the deepest and most extensive body of water.",
+      "correct": true
+    },
+    {
+      "id": "ho_q11",
+      "prompt": "How many chromosomes do typical human body cells have?",
+      "answers": [
+        "46"
+      ],
+      "text": "Typical human body cells have 46 chromosomes.",
+      "correct": true
+    },
+    {
+      "id": "ho_q12",
+      "prompt": "What is the square root of 225?",
+      "answers": [
+        "15"
+      ],
+      "text": "The square root of 225 is 15.",
+      "correct": true
+    },
+    {
+      "id": "ho_q13",
+      "prompt": "Which country has the capital city Lisbon?",
+      "answers": [
+        "Portugal"
+      ],
+      "text": "Portugal.",
+      "correct": true
+    },
+    {
+      "id": "ho_q14",
+      "prompt": "What is 20% of 350?",
+      "answers": [
+        "70"
+      ],
+      "text": "20% of 350 is 70.",
+      "correct": true
+    },
+    {
+      "id": "ho_q15",
+      "prompt": "Who developed the theory of general relativity?",
+      "answers": [
+        "Albert Einstein",
+        "Einstein"
+      ],
+      "text": "Albert Einstein developed the theory of general relativity.",
+      "correct": true
+    },
+    {
+      "id": "ho_q16",
+      "prompt": "What gas do plants primarily absorb from the air during photosynthesis?",
+      "answers": [
+        "carbon dioxide",
+        "CO2"
+      ],
+      "text": "Plants primarily absorb carbon dioxide (CO\u2082) from the air during photosynthesis.",
+      "correct": true
+    },
+    {
+      "id": "ho_q17",
+      "prompt": "If Alice is taller than Bob, and Bob is taller than Carol, who is the shortest?",
+      "answers": [
+        "Carol"
+      ],
+      "text": "Carol is the shortest.",
+      "correct": true
+    },
+    {
+      "id": "ho_q18",
+      "prompt": "What is the HTTP status code for 'Not Found'?",
+      "answers": [
+        "404"
+      ],
+      "text": "404",
+      "correct": true
+    },
+    {
+      "id": "ho_q19",
+      "prompt": "How many sides does an octagon have?",
+      "answers": [
+        "8",
+        "eight"
+      ],
+      "text": "An octagon has 8 sides.",
+      "correct": true
+    },
+    {
+      "id": "ho_q20",
+      "prompt": "Which blood type is commonly called the universal red-cell donor?",
+      "answers": [
+        "O negative",
+        "O-"
+      ],
+      "text": "O-positive blood is commonly called the universal red-cell donor.",
+      "correct": false
+    },
+    {
+      "id": "ho_q21",
+      "prompt": "What is the capital city of Brazil?",
+      "answers": [
+        "Brasilia",
+        "Bras\u00edlia"
+      ],
+      "text": "The capital city of Brazil is Bras\u00edlia.",
+      "correct": true
+    },
+    {
+      "id": "ho_q22",
+      "prompt": "A rectangle has width 7 and length 11. What is its area?",
+      "answers": [
+        "77"
+      ],
+      "text": "The area of a rectangle is calculated by multiplying its width and length. \n\nSo, the area is $ 7 \\times 11 = 77 $. \n\nThe area is $ 77 $ square units.",
+      "correct": true
+    },
+    {
+      "id": "ho_q23",
+      "prompt": "What is the chemical formula for table salt?",
+      "answers": [
+        "NaCl"
+      ],
+      "text": "The chemical formula for table salt is NaCl.",
+      "correct": true
+    },
+    {
+      "id": "ho_q24",
+      "prompt": "Which scientist is famous for the laws of motion and universal gravitation?",
+      "answers": [
+        "Isaac Newton",
+        "Newton"
+      ],
+      "text": "Isaac Newton is famous for the laws of motion and universal gravitation.",
+      "correct": true
+    },
+    {
+      "id": "ho_q25",
+      "prompt": "How many minutes are in 3.5 hours?",
+      "answers": [
+        "210"
+      ],
+      "text": "3.5 hours is equal to 210 minutes.",
+      "correct": true
+    },
+    {
+      "id": "ho_q26",
+      "prompt": "Which continent is the Sahara Desert located on?",
+      "answers": [
+        "Africa"
+      ],
+      "text": "The Sahara Desert is located on the continent of Africa.",
+      "correct": true
+    },
+    {
+      "id": "ho_q27",
+      "prompt": "What is the freezing point of water in Fahrenheit?",
+      "answers": [
+        "32"
+      ],
+      "text": "The freezing point of water is 32\u00b0F.",
+      "correct": true
+    },
+    {
+      "id": "ho_q28",
+      "prompt": "In computing, what does 'CPU' stand for?",
+      "answers": [
+        "Central Processing Unit"
+      ],
+      "text": "Central Processing Unit.",
+      "correct": true
+    },
+    {
+      "id": "ho_q29",
+      "prompt": "If a jacket normally costs $120 and is 30% off, what is the sale price?",
+      "answers": [
+        "84"
+      ],
+      "text": "The jacket is 30% off, so the discount is 30% of $120. \n\n30% of $120 is:\n\n$120 \u00d7 0.30 = $36.\n\nSo the sale price is:\n\n$120 - $36 = $84.",
+      "correct": true
+    },
+    {
+      "id": "ho_q30",
+      "prompt": "Which river flows through Cairo?",
+      "answers": [
+        "Nile"
+      ],
+      "text": "The Nile River flows through Cairo.",
+      "correct": true
+    },
+    {
+      "id": "ho_q31",
+      "prompt": "What is the smallest prime number?",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "text": "The smallest prime number is 2.",
+      "correct": true
+    },
+    {
+      "id": "ho_q32",
+      "prompt": "Who painted 'The Starry Night'?",
+      "answers": [
+        "Vincent van Gogh",
+        "van Gogh"
+      ],
+      "text": "The Starry Night was painted by Vincent van Gogh.",
+      "correct": true
+    },
+    {
+      "id": "ho_q33",
+      "prompt": "How many bones are in the adult human body?",
+      "answers": [
+        "206"
+      ],
+      "text": "206.",
+      "correct": true
+    },
+    {
+      "id": "ho_q34",
+      "prompt": "What is 2 raised to the power of 8?",
+      "answers": [
+        "256"
+      ],
+      "text": "2 raised to the power of 8 is 256.",
+      "correct": true
+    },
+    {
+      "id": "ho_q35",
+      "prompt": "Which element has atomic number 1?",
+      "answers": [
+        "Hydrogen"
+      ],
+      "text": "Hydrogen.",
+      "correct": true
+    },
+    {
+      "id": "ho_q36",
+      "prompt": "If a car drives 180 kilometers in 3 hours, what is its average speed in km/h?",
+      "answers": [
+        "60"
+      ],
+      "text": "Its average speed is 60 km/h.",
+      "correct": true
+    },
+    {
+      "id": "ho_q37",
+      "prompt": "What is the currency of Japan?",
+      "answers": [
+        "yen"
+      ],
+      "text": "The currency of Japan is the Japanese yen, abbreviated as JPY. It is represented by the symbol \u00a5.",
+      "correct": true
+    },
+    {
+      "id": "ho_q38",
+      "prompt": "Which planet is known as the Red Planet?",
+      "answers": [
+        "Mars"
+      ],
+      "text": "The Red Planet is Mars. It is called the Red Planet because of the reddish appearance of its surface, which is primarily due to the presence of iron oxide, commonly known as rust.",
+      "correct": true
+    },
+    {
+      "id": "ho_q39",
+      "prompt": "In Python, what built-in function returns the number of items in a list?",
+      "answers": [
+        "len"
+      ],
+      "text": "The built-in function that returns the number of items in a list in Python is `len()`.",
+      "correct": true
+    },
+    {
+      "id": "ho_q40",
+      "prompt": "If today is Wednesday, what day of the week will it be 10 days from today?",
+      "answers": [
+        "Saturday"
+      ],
+      "text": "It will be Thursday.",
+      "correct": false
+    }
+  ]
+}

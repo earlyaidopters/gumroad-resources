@@ -1,0 +1,7 @@
+# Tested with Python 3.12 on Apple Silicon (MPS).
+# Versions used for every result in this repo are listed on the right.
+torch>=2.6            # 2.15.0
+transformers>=5.0     # 5.27.1
+safetensors>=0.5      # 0.8.0
+huggingface_hub>=1.0  # 2.7.0
+numpy>=2.0            # 2.5.5

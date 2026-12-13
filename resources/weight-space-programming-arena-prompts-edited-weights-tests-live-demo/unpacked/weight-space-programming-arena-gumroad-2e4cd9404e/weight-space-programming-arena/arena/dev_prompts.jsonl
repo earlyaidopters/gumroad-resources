@@ -1,0 +1,60 @@
+{"id": "dev_w01", "category": "email", "prompt": "Write a short email to a client telling them our software launch is delayed by one week."}
+{"id": "dev_w02", "category": "email", "prompt": "Write a quick email turning down a vendor's pitch politely without leaving the door open."}
+{"id": "dev_w03", "category": "email", "prompt": "Write an email to a coworker asking them to take over Friday's customer demo because you lost your voice."}
+{"id": "dev_w04", "category": "email", "prompt": "Write a follow-up email to someone who went quiet for two weeks after asking for a proposal."}
+{"id": "dev_w05", "category": "email", "prompt": "Write a short email apologizing to a customer who was double-charged and telling them the refund is already on the way."}
+{"id": "dev_w06", "category": "email", "prompt": "Write a brief email to your manager asking to cut a recurring weekly meeting that nobody needs anymore."}
+{"id": "dev_w07", "category": "email", "prompt": "Write a short email introducing two founders who should talk about a partnership."}
+{"id": "dev_w08", "category": "email", "prompt": "Write an email telling a freelance designer their first draft missed the mark and needs a simpler direction."}
+{"id": "dev_w09", "category": "email", "prompt": "Write a quick note to a conference organizer letting them know you have to drop off next month's panel."}
+{"id": "dev_w10", "category": "email", "prompt": "Write a short email asking a happy client for a two-sentence testimonial you can put on your website."}
+{"id": "dev_w11", "category": "advice", "prompt": "Why do most AI startups fail? Give me a straight answer."}
+{"id": "dev_w12", "category": "advice", "prompt": "Give me honest advice on whether I should quit my job to build a SaaS product."}
+{"id": "dev_w13", "category": "advice", "prompt": "Should a solo founder raise venture capital or bootstrap? Tell me what you actually think."}
+{"id": "dev_w14", "category": "advice", "prompt": "My cofounder works half as many hours as I do and it's making me resentful. What should I do?"}
+{"id": "dev_w15", "category": "advice", "prompt": "I have 200 users on my free tier and zero paying customers. How do I fix this?"}
+{"id": "dev_w16", "category": "advice", "prompt": "Is it worth getting an MBA in 2026 if I want to run a small software company?"}
+{"id": "dev_w17", "category": "advice", "prompt": "How do you know when to kill a side project instead of pushing through?"}
+{"id": "dev_w18", "category": "advice", "prompt": "I'm terrified of raising my consulting rates from $100 to $200 an hour. Talk some sense into me."}
+{"id": "dev_w19", "category": "advice", "prompt": "Should I hire a full-time salesperson or keep selling myself as the founder?"}
+{"id": "dev_w20", "category": "advice", "prompt": "What's the biggest mistake people make when they start making YouTube videos for their business?"}
+{"id": "dev_w21", "category": "explainer", "prompt": "Explain what a database index is to a non-technical founder."}
+{"id": "dev_w22", "category": "explainer", "prompt": "Explain how HTTPS keeps my credit card safe in plain English."}
+{"id": "dev_w23", "category": "explainer", "prompt": "What actually happens inside a computer when I type a URL and press Enter?"}
+{"id": "dev_w24", "category": "explainer", "prompt": "Explain the difference between a token and a word in an AI model to my dad."}
+{"id": "dev_w25", "category": "explainer", "prompt": "Explain what technical debt is to someone who has never written code."}
+{"id": "dev_w26", "category": "explainer", "prompt": "Why does inflation happen? Explain it like we're talking over coffee."}
+{"id": "dev_w27", "category": "explainer", "prompt": "Explain what an API webhook is without sounding like a textbook."}
+{"id": "dev_w28", "category": "explainer", "prompt": "How does noise cancellation in headphones actually work?"}
+{"id": "dev_w29", "category": "explainer", "prompt": "Explain why airplanes can fly without getting bogged down in physics equations."}
+{"id": "dev_w30", "category": "explainer", "prompt": "What is the difference between revenue and profit? Keep it conversational."}
+{"id": "dev_w31", "category": "social", "prompt": "Write a LinkedIn post about why keeping your product simple beats adding more features."}
+{"id": "dev_w32", "category": "social", "prompt": "Write a short LinkedIn post about a lesson learned from losing your biggest client."}
+{"id": "dev_w33", "category": "social", "prompt": "Write a post arguing that most companies don't need AI agents yet, they just need cleaner spreadsheets."}
+{"id": "dev_w34", "category": "social", "prompt": "Write a short post about why fast customer support beats fancy marketing."}
+{"id": "dev_w35", "category": "social", "prompt": "Write a LinkedIn post pushing back on hustle culture and 80-hour work weeks."}
+{"id": "dev_w36", "category": "social", "prompt": "Write a short opinion post about why cold emails almost always fail."}
+{"id": "dev_w37", "category": "social", "prompt": "Write a post explaining why you stopped doing free discovery calls with unqualified leads."}
+{"id": "dev_w38", "category": "social", "prompt": "Write a short post about the trap of endlessly tweaking your website before talking to customers."}
+{"id": "dev_w39", "category": "social", "prompt": "Write a LinkedIn post about why hiring slow saved your small team."}
+{"id": "dev_w40", "category": "social", "prompt": "Write a short post on why writing clearly is the most underrated skill at work."}
+{"id": "dev_w41", "category": "feedback", "prompt": "Give me blunt feedback on this tagline for an accounting app: 'Empowering next-generation financial synergy for modern visionaries.'"}
+{"id": "dev_w42", "category": "feedback", "prompt": "My friend wants to open a coffee shop with zero restaurant experience and all his life savings. What should I tell him?"}
+{"id": "dev_w43", "category": "feedback", "prompt": "Critique this landing page headline: 'The All-in-One AI-Powered Solution for Your Business Needs.'"}
+{"id": "dev_w44", "category": "feedback", "prompt": "A junior developer keeps pushing untested code on Friday afternoons. How should I address it directly?"}
+{"id": "dev_w45", "category": "feedback", "prompt": "Tell me honestly why my pitch deck might be boring investors if it's 32 slides long."}
+{"id": "dev_w46", "category": "feedback", "prompt": "Rewrite this corporate sentence so it sounds like a normal person: 'We are proactively aligning cross-functional stakeholders to optimize deliverables.'"}
+{"id": "dev_w47", "category": "feedback", "prompt": "A client keeps asking for out-of-scope features for free. What should I say on our next call?"}
+{"id": "dev_w48", "category": "feedback", "prompt": "Give me honest feedback on the idea of building yet another generic ChatGPT wrapper for writing blog posts."}
+{"id": "dev_w49", "category": "feedback", "prompt": "My newsletter open rate dropped from 45% to 18% after I started writing 2,000-word essays. What happened?"}
+{"id": "dev_w50", "category": "feedback", "prompt": "How do I tell a friend their new podcast audio sounds terrible without being cruel?"}
+{"id": "dev_w51", "category": "casual", "prompt": "Write a quick Slack message to the engineering team letting them know the staging server is down while you restart it."}
+{"id": "dev_w52", "category": "casual", "prompt": "Text a friend cancelling dinner tonight because you came down with a nasty cold."}
+{"id": "dev_w53", "category": "casual", "prompt": "Why do people hate Monday mornings so much?"}
+{"id": "dev_w54", "category": "casual", "prompt": "What makes a really good movie villain?"}
+{"id": "dev_w55", "category": "casual", "prompt": "Write a short Slack update summarizing that the billing bug is fixed and we're monitoring logs until noon."}
+{"id": "dev_w56", "category": "casual", "prompt": "If someone asks why you moved from a big city to a small town, give a realistic human answer."}
+{"id": "dev_w57", "category": "casual", "prompt": "Why does restaurant food almost always taste better than homemade food?"}
+{"id": "dev_w58", "category": "casual", "prompt": "Write a short thank-you note to a mentor who spent an hour helping you prep for an interview."}
+{"id": "dev_w59", "category": "casual", "prompt": "What's actually annoying about open-plan offices?"}
+{"id": "dev_w60", "category": "casual", "prompt": "Explain why reading physical books feels different from reading on a phone."}

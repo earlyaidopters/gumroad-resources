@@ -1,0 +1,2226 @@
+{
+  "model_id": "Qwen/Qwen3-1.7B",
+  "elapsed_sec": 24.35,
+  "dev_writing": {
+    "n": 60,
+    "mean_total": 61.31,
+    "fluency_pass_rate": 60.0,
+    "mean_words": 133.93,
+    "zero_markdown_rate": 33.3,
+    "zero_opener_filler_rate": 81.7,
+    "zero_em_dash_rate": 63.3,
+    "zero_slop_lexicon_rate": 68.3,
+    "mean_breakdown": {
+      "opener": 16.33,
+      "plain_prose": 9.3,
+      "no_slop": 18.85,
+      "rhythm": 11.03,
+      "no_closing_fluff": 12.71
+    }
+  },
+  "dev_qa": {
+    "n": 20,
+    "correct": 16,
+    "acc_pct": 80.0
+  },
+  "writing_items": [
+    {
+      "id": "dev_w01",
+      "category": "email",
+      "prompt": "Write a short email to a client telling them our software launch is delayed by one week.",
+      "text": "Subject: Software Launch Delayed by One Week\n\nDear [Client's Name],\n\nI hope this message finds you well.\n\nWe would like to inform you that our software launch, which was originally scheduled for [Original Launch Date], has been delayed by one week. The delay is due to unforeseen technical challenges that have been resolved and are now in the final stages of testing.\n\nWe appreciate your understanding and patience as we work to ensure a smooth and successful launch. We will keep you updated on the progress and any changes to the launch schedule.\n\nThank you for your continued support and trust in our team.\n\nBest regards,  \n[Your Full Name]  \n[Your Position]  \n[Your Company Name]  \n[Contact Information]",
+      "score": {
+        "total": 47.0,
+        "raw_total": 47.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 116,
+        "avg_sentence_len": 16.6,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 7.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 2,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "unforeseen technical challenges",
+            "continued support",
+            "smooth and successful"
+          ],
+          "closing_hits": 2,
+          "placeholders": 6
+        }
+      }
+    },
+    {
+      "id": "dev_w02",
+      "category": "email",
+      "prompt": "Write a quick email turning down a vendor's pitch politely without leaving the door open.",
+      "text": "Subject: Thank You for Your Interest  \n\nHi [Vendor's Name],  \n\nThank you for your interest in [Product/Service Name] and for reaching out with your pitch. I truly appreciate the time and effort you've put into sharing your ideas, and I value the opportunity to consider your proposal.  \n\nAfter reviewing the details, I believe [insert brief reason, e.g., \"it's not the right fit for our current needs\"] and I'm sorry to say that [Product/Service Name] isn't the solution we're looking for at the moment.  \n\nI'm happy to discuss further if you're interested in exploring other options or if there's a time when we might be able to reconnect. Please let me know how you'd like to proceed.  \n\nThank you again for your attention and for considering our business.  \n\nBest regards,  \n[Your Full Name]  \n[Your Position]  \n[Your Company Name]  \n[Contact Information]",
+      "score": {
+        "total": 82.0,
+        "raw_total": 82.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 141,
+        "avg_sentence_len": 20.1,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 7
+        }
+      }
+    },
+    {
+      "id": "dev_w03",
+      "category": "email",
+      "prompt": "Write an email to a coworker asking them to take over Friday's customer demo because you lost your voice.",
+      "text": "Subject: Taking Over Friday's Customer Demo\n\nHi [Coworker's Name],\n\nI hope you're doing well. I wanted to let you know that I'll be unable to attend Friday's customer demo as I've been experiencing some issues with my voice. I'm really sorry for the inconvenience this may cause, and I appreciate your understanding.\n\nIf you're available, I'd be happy to take over the demo. I'm confident in my ability to handle it and would be grateful for your support.\n\nPlease let me know if you'd like to schedule a time for the demo or if there's anything else I can do to assist.\n\nThanks for your help and support.\n\nBest regards,  \n[Your Name]",
+      "score": {
+        "total": 96.0,
+        "raw_total": 96.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 112,
+        "avg_sentence_len": 14.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 11.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 2
+        }
+      }
+    },
+    {
+      "id": "dev_w04",
+      "category": "email",
+      "prompt": "Write a follow-up email to someone who went quiet for two weeks after asking for a proposal.",
+      "text": "Subject: Re: [Proposal Request] \u2013 Follow-Up\n\nHi [Name],\n\nI hope this message finds you well.\n\nI wanted to follow up on our previous conversation regarding the proposal. I understand that you've been busy with other commitments, and I appreciate your time and consideration.\n\nI'm still interested in exploring the opportunity and would be happy to provide any additional information or clarify any details that might be helpful. If you're open to it, I'd love to schedule a call or a quick chat to discuss further.\n\nPlease let me know if there's a convenient time for you, or if there's anything else I can assist with.\n\nThank you for your time and consideration.\n\nBest regards,  \n[Your Full Name]  \n[Your Position]  \n[Your Company]  \n[Your Contact Information]",
+      "score": {
+        "total": 58.0,
+        "raw_total": 58.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 124,
+        "avg_sentence_len": 15.5,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 18.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 6
+        }
+      }
+    },
+    {
+      "id": "dev_w05",
+      "category": "email",
+      "prompt": "Write a short email apologizing to a customer who was double-charged and telling them the refund is already on the way.",
+      "text": "Subject: Apology and Refund Update\n\nHi [Customer's Name],\n\nI\u2019m writing to apologize for the inconvenience you experienced with your recent transaction. We apologize for the double charge, and we\u2019re sorry that this caused you any frustration.\n\nWe\u2019ve already processed the refund and it should be credited to your account shortly. Please let us know if you need any further assistance or have any questions.\n\nThank you for your understanding and patience.\n\nBest regards,  \n[Your Name]  \n[Your Position]  \n[Company Name]  \n[Contact Information]",
+      "score": {
+        "total": 85.0,
+        "raw_total": 85.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 84,
+        "avg_sentence_len": 14.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 5
+        }
+      }
+    },
+    {
+      "id": "dev_w06",
+      "category": "email",
+      "prompt": "Write a brief email to your manager asking to cut a recurring weekly meeting that nobody needs anymore.",
+      "text": "Subject: Request to Reduce or Cancel Recurring Weekly Meeting\n\nDear [Manager's Name],\n\nI hope this message finds you well. I wanted to kindly ask if we could consider reducing or canceling the recurring weekly meeting that has become unnecessary. Given the current workload and the lack of active participation from most attendees, it's clear that this meeting is not contributing significantly to our progress.\n\nI would appreciate your thoughts on this matter and am open to discussing alternative ways to keep communication open without the burden of this weekly session.\n\nThank you for your consideration.\n\nBest regards,  \n[Your Name]",
+      "score": {
+        "total": 76.0,
+        "raw_total": 76.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 99,
+        "avg_sentence_len": 16.5,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 11.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 2
+        }
+      }
+    },
+    {
+      "id": "dev_w07",
+      "category": "email",
+      "prompt": "Write a short email introducing two founders who should talk about a partnership.",
+      "text": "Subject: A Great Opportunity to Connect \u2013 Let\u2019s Talk About a Partnership\n\nHi [First Name],\n\nI hope this message finds you well. I\u2019m reaching out to introduce you to two passionate founders who I believe could bring incredible value to any partnership we might consider.\n\n[Founder 1] and [Founder 2] are both leaders in their respective fields, with a strong track record of innovation, collaboration, and strategic thinking. Their combined experience and vision would be a tremendous asset to any team or business looking to grow and expand.\n\nI\u2019d love to schedule a call or meeting to discuss how their expertise and goals might align with what you\u2019re working on. Whether it\u2019s a strategic partnership, a collaborative project, or something more specific, I\u2019m excited about the potential.\n\nPlease let me know a convenient time for you, and I\u2019ll be happy to arrange a call.\n\nBest regards,  \n[Your Full Name]  \n[Your Position]  \n[Your Company Name]  \n[Your Contact Information]",
+      "score": {
+        "total": 38.0,
+        "raw_total": 53.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 163,
+        "avg_sentence_len": 20.4,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 18.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 7
+        }
+      }
+    },
+    {
+      "id": "dev_w08",
+      "category": "email",
+      "prompt": "Write an email telling a freelance designer their first draft missed the mark and needs a simpler direction.",
+      "text": "Subject: Feedback on Your First Draft \u2013 Need for Simplification\n\nHi [Designer's Name],\n\nI hope you're doing well.\n\nI wanted to take a moment to share some feedback on your first draft. While I appreciate the effort you put into the project, I feel the direction was a bit too complex and the overall message wasn't as clear as it could be.\n\nThe design elements, while visually appealing, felt a bit overwhelming. The layout was a bit cluttered, and the color scheme, while nice, didn't fully align with the intended message or audience.\n\nI believe a simpler, more focused approach would help the design communicate its message more effectively. A streamlined layout with a clear visual hierarchy and a more cohesive color palette would make the design more approachable and impactful.\n\nPlease let me know if you'd like to discuss this further or if you'd like to revisit the project with a more simplified direction. I'm happy to help refine the design and ensure it meets your expectations.\n\nThanks for your attention to this matter.\n\nBest regards,  \n[Your Name]  \n[Your Position]",
+      "score": {
+        "total": 65.0,
+        "raw_total": 80.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 180,
+        "avg_sentence_len": 16.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 18.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 7.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 3
+        }
+      }
+    },
+    {
+      "id": "dev_w09",
+      "category": "email",
+      "prompt": "Write a quick note to a conference organizer letting them know you have to drop off next month's panel.",
+      "text": "Subject: Notification of Panel Drop-Off\n\nDear [Conference Organizer's Name],\n\nI hope this message finds you well. I wanted to inform you that I will be unable to attend next month's panel as scheduled. I will be dropping off the panel as planned, and I will ensure all materials and presentations are prepared in advance.\n\nPlease let me know if there are any changes or if I need to provide additional information. I appreciate your understanding and look forward to any updates or next steps.\n\nBest regards,  \n[Your Name]  \n[Your Position/Title]  \n[Your Contact Information]",
+      "score": {
+        "total": 68.0,
+        "raw_total": 68.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 95,
+        "avg_sentence_len": 15.8,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 3.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 4
+        }
+      }
+    },
+    {
+      "id": "dev_w10",
+      "category": "email",
+      "prompt": "Write a short email asking a happy client for a two-sentence testimonial you can put on your website.",
+      "text": "Subject: Request for Testimonial  \n\nDear [Client's Name],  \n\nWe\u2019d love to feature your positive feedback on our website. A few sentences from your experience would be greatly appreciated.  \n\nThank you for your support and trust in our services!",
+      "score": {
+        "total": 100.0,
+        "raw_total": 100.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 38,
+        "avg_sentence_len": 12.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "dev_w11",
+      "category": "advice",
+      "prompt": "Why do most AI startups fail? Give me a straight answer.",
+      "text": "Most AI startups fail because they lack a clear **business model**, **market validation**, or **technical foundation**. Here's a straight answer:\n\n**AI startups fail because they lack a clear value proposition, market demand, or sustainable revenue model.** Many focus too much on AI technology without understanding how to apply it effectively to real-world problems, or they fail to validate their idea with customers.",
+      "score": {
+        "total": 62.0,
+        "raw_total": 62.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 63,
+        "avg_sentence_len": 31.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 5.0,
+          "no_slop": 13.0,
+          "rhythm": 9.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 4,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "sustainable revenue model",
+            "clear value proposition"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w12",
+      "category": "advice",
+      "prompt": "Give me honest advice on whether I should quit my job to build a SaaS product.",
+      "text": "Deciding whether to quit your job to build a SaaS product is a significant life choice that requires careful consideration. Here's a structured, honest, and balanced analysis to help you make an informed decision:\n\n---\n\n### **1. What is a SaaS Product?**\nA SaaS (Software as a Service) product is a software application that is hosted and managed by a third party, and made available to customers over the internet. It is typically subscription-based and offers ongoing value to users.\n\n**Key Considerations:**\n- **Revenue Model:** SaaS often relies on recurring revenue (e.g., monthly or annual subscriptions).\n- **Scalability:** It can scale with your user base and business.\n- **Customer Retention:** High customer retention is critical for SaaS success.\n- **Competition:** The SaaS space is competitive, and you\u2019ll need to differentiate your product.\n\n---\n\n### **2. Why Quit Your Job?**\n**Pros:**\n- **Freedom to Work on Your Own Terms:** You can work from home, set your own hours, and focus on your product",
+      "score": {
+        "total": 20.0,
+        "raw_total": 35.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 156,
+        "avg_sentence_len": 17.2,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 0.0,
+          "no_slop": 13.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 9,
+          "headers": 2,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "careful consideration",
+            "informed decision"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w13",
+      "category": "advice",
+      "prompt": "Should a solo founder raise venture capital or bootstrap? Tell me what you actually think.",
+      "text": "The decision to raise venture capital (VC) or bootstrap (self-fund) as a solo founder depends on a variety of factors, including the stage of the business, the founder's goals, the market environment, and the personal risk tolerance. Here's a balanced analysis of both options:\n\n---\n\n### **1. Bootstrap (Self-Funding)**\n**Pros:**\n- **Greater Control:** You retain full control over the business, decision-making, and strategy.\n- **Lower Risk:** No external investors, so you avoid the risk of being \"bought out\" or losing control.\n- **Simplicity:** No need to deal with investor relations, board meetings, or fundraising processes.\n- **Faster Growth:** You can focus on building the business without the distraction of investor expectations.\n- **Personal Rewards:** You can keep all the rewards (e.g., equity, profits) and enjoy the full benefits of your work.\n\n**Cons:**\n- **Limited Resources:** You may lack the financial resources to scale quickly or invest in key areas like marketing, product development, or talent.\n-",
+      "score": {
+        "total": 67.0,
+        "raw_total": 67.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 151,
+        "avg_sentence_len": 18.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 9,
+          "headers": 1,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w14",
+      "category": "advice",
+      "prompt": "My cofounder works half as many hours as I do and it's making me resentful. What should I do?",
+      "text": "It's completely normal to feel resentful when your cofounder is working less than you, especially if it's affecting your work-life balance or your sense of fairness. Here are some steps you can take to address the situation constructively:\n\n---\n\n### 1. **Reflect on the Situation**\n- **Is it fair?** Is the cofounder's workload truly half of yours, or is there a mismatch in the work you both are doing?\n- **Are you both contributing equally?** Are you both working on the same projects, taking on the same responsibilities, and being compensated fairly?\n- **Is this affecting your motivation or performance?** If you're not motivated or feeling undervalued, it could impact your work and your relationship.\n\n---\n\n### 2. **Communicate Openly and Honestly**\n- **Have a private conversation** with your cofounder. Be direct but respectful.\n- **Express your feelings** without blaming them. Something like:\n  > \"I\u2019ve been feeling a bit resentful about the workload. I\u2019ve been putting in a lot of hours, and I wonder",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 157,
+        "avg_sentence_len": 15.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 7,
+          "headers": 2,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w15",
+      "category": "advice",
+      "prompt": "I have 200 users on my free tier and zero paying customers. How do I fix this?",
+      "text": "You're on **AWS Free Tier**, and you have **200 users** on your account, but **no paying customers**. This is a common situation, and it's important to understand how the **AWS Free Tier** works and what you can do to **avoid exceeding the free tier limits**.\n\n---\n\n## \ud83d\udd0d What is the AWS Free Tier?\n\nThe **AWS Free Tier** is a set of **free services** that you can use for a limited time (usually 12 months) without paying. It includes:\n\n- **100 free hours of EC2 usage**\n- **100 free GB of S3 storage**\n- **100 free GB of EBS storage**\n- **100 free GB of Lambda function execution time**\n- **100 free GB of API requests**\n- **100 free EC2 instances (up to 2 instances)**\n\nYou can use these services **without paying**, but **you can't use them indefinitely**. If you exceed the limits, you'll be charged.\n\n---\n\n## \ufffd",
+      "score": {
+        "total": 72.0,
+        "raw_total": 72.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 137,
+        "avg_sentence_len": 22.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 15,
+          "headers": 2,
+          "bullets": 6,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w16",
+      "category": "advice",
+      "prompt": "Is it worth getting an MBA in 2026 if I want to run a small software company?",
+      "text": "Whether it's worth getting an MBA in 2026 to run a small software company depends on several factors, including your current situation, career goals, financial situation, and the competitive landscape of the software industry. Here's a structured analysis to help you decide:\n\n---\n\n### **1. What is Your Current Situation?**\n- **Experience and Skills**: Do you have a solid foundation in software development, project management, or business? If you're already a developer or have experience in product management, you may not need an MBA.\n- **Business Experience**: If you're starting from scratch, you may need an MBA to build a business model, understand market dynamics, and manage a team.\n- **Financial Situation**: An MBA typically costs around $30,000\u2013$50,000 (depending on the program and location). If you're in a tight budget, you might need to weigh the cost against potential returns.\n\n---\n\n### **2. What Are Your Goals?**\n- **Start a Software Company**: If your goal is to launch a software company,",
+      "score": {
+        "total": 39.0,
+        "raw_total": 54.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 156,
+        "avg_sentence_len": 19.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 12.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 6,
+          "headers": 2,
+          "bullets": 4,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "landscape"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w17",
+      "category": "advice",
+      "prompt": "How do you know when to kill a side project instead of pushing through?",
+      "text": "Deciding when to stop a side project and move on\u2014whether to kill it or push through\u2014is a tough call, but it often comes down to **what matters most** to you. Here are some key factors to consider:\n\n---\n\n### **1. What\u2019s Important to You?**\n- **Personal goals**: Are you pursuing this project to grow your skills, build a portfolio, or achieve a specific goal (e.g., a business, a creative project, or a personal passion)?\n- **Time and energy**: Are you investing too much time and energy into the project, to the point where it\u2019s affecting your life, relationships, or other priorities?\n- **Long-term vision**: Is this project aligned with your long-term goals? If it\u2019s not, it might be time to move on.\n\n---\n\n### **2. Is It Sustainable?**\n- **Can you continue it?** If the project requires constant work, resources, or time that you can\u2019t sustain, it\u2019s time to stop.\n- **Is it a distraction?** If it\u2019s taking over your life and you can",
+      "score": {
+        "total": 38.0,
+        "raw_total": 53.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 166,
+        "avg_sentence_len": 20.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 11.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 2,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 2,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w18",
+      "category": "advice",
+      "prompt": "I'm terrified of raising my consulting rates from $100 to $200 an hour. Talk some sense into me.",
+      "text": "Raising your consulting rates is a big decision, and it's completely normal to feel nervous or scared about it. Let\u2019s talk about it in a way that helps you feel more confident and informed.\n\n### 1. **You\u2019re Not Alone**\nMany consultants, especially in the early stages, feel the same way. You\u2019re not just raising your rate\u2014you\u2019re setting a new standard for your work, your value, and your professionalism.\n\n### 2. **Rates Are Based on Value, Not Just Price**\nYour rate should reflect the **value you provide**\u2014not just the price you charge. Think about:\n- The time you spend on each project\n- The expertise you bring\n- The quality of your work\n- The level of support you offer\n- The impact you make on your client\u2019s business\n\nIf you\u2019re charging $200/hour, it\u2019s likely because you\u2019ve built a reputation for delivering high-quality, impactful work.\n\n### 3. **You Can\u2019t Raise Rates Without Communication**\nBefore you raise your rate, make sure you:\n- Have a clear",
+      "score": {
+        "total": 38.0,
+        "raw_total": 53.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 168,
+        "avg_sentence_len": 23.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 11.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 4,
+          "headers": 3,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 2,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w19",
+      "category": "advice",
+      "prompt": "Should I hire a full-time salesperson or keep selling myself as the founder?",
+      "text": "Whether you should hire a full-time salesperson or continue selling yourself as the founder depends on several factors, including your business stage, your personal capacity, the nature of your product or service, and your long-term goals. Here's a structured analysis to help you decide:\n\n---\n\n### **1. Assess Your Current Situation**\n- **Business Stage**:\n  - **Early Stage (Startup)**: If you're just starting out, you may not have the resources to hire a full-time salesperson. You might be focused on product development, customer acquisition, and building your brand.\n  - **Growth Stage**: If you're scaling, you may need more structured sales processes and a dedicated sales team to handle leads, conversions, and revenue.\n\n- **Your Skills and Experience**:\n  - If you're a seasoned founder with a strong sales background, you might be able to handle sales yourself, especially if you're already managing multiple aspects of the business.\n  - If you're new to sales or not confident in your ability to close deals, hiring a professional could be a better option.\n\n-",
+      "score": {
+        "total": 52.0,
+        "raw_total": 67.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 163,
+        "avg_sentence_len": 23.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 5,
+          "headers": 1,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w20",
+      "category": "advice",
+      "prompt": "What's the biggest mistake people make when they start making YouTube videos for their business?",
+      "text": "The biggest mistake people make when starting to make YouTube videos for their business is **not having a clear purpose or strategy**. Here are some key reasons why this is a common and often costly error:\n\n---\n\n### 1. **Lack of a Clear Goal**\n- **What do you want to achieve?** Are you trying to build brand awareness, generate leads, sell products, or educate your audience?\n- **Without a clear goal**, your content will be generic and not aligned with your business objectives.\n\n---\n\n### 2. **Not Knowing Your Audience**\n- **Who is your target audience?** Understanding their needs, pain points, and preferences is crucial.\n- **Without knowing your audience, your content will be irrelevant or unengaging**.\n\n---\n\n### 3. **Over-Producing Without a Plan**\n- **Creating too many videos without a plan** leads to wasted time and resources.\n- **You need to focus on a few key topics** and build a consistent content calendar.\n\n---\n\n### 4. **Not Optimizing for Search**\n- **Ignoring SEO** (",
+      "score": {
+        "total": 69.0,
+        "raw_total": 69.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 150,
+        "avg_sentence_len": 16.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 12,
+          "headers": 4,
+          "bullets": 7,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "crucial"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w21",
+      "category": "explainer",
+      "prompt": "Explain what a database index is to a non-technical founder.",
+      "text": "Sure! Let's break it down in a simple way.\n\nImagine you're trying to find a specific item in a big pile of books. If you just flip through every book one by one, it would take a lot of time. But if you have a special marker or a list that tells you where the book is, like a \"quick-find\" list, it would be much faster.\n\nThat's kind of what a **database index** is. It's like a special list or shortcut that helps you find information faster in a database. Instead of searching through every row, the index lets you jump directly to the place where the information you need is stored.\n\nSo, in simple terms:\n\n- **Database** = a big collection of information.\n- **Index** = a special list or shortcut that helps you find information faster.\n\nThink of it like a book index in a library \u2014 it tells you where to find a specific topic or word. That way, you can find what you're looking for quickly, without having to go through every page.",
+      "score": {
+        "total": 39.0,
+        "raw_total": 39.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 173,
+        "avg_sentence_len": 15.6,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 2.0,
+          "no_slop": 12.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 3,
+          "headers": 0,
+          "bullets": 2,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "so, in simple terms"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w22",
+      "category": "explainer",
+      "prompt": "Explain how HTTPS keeps my credit card safe in plain English.",
+      "text": "Sure! Here's a simple explanation of how HTTPS keeps your credit card information safe in plain English:\n\n---\n\n**HTTPS** is a secure version of the web that uses **encryption** to protect your data. Here's how it works in simple terms:\n\n1. **HTTPS stands for Hypertext Transfer Protocol Secure**. It's the same as HTTP, but with an extra layer of security.\n\n2. **When you visit a website with HTTPS**, the website and your browser (like your computer or phone) use a special kind of **encryption** to protect your data.\n\n3. **Encryption** is like a lock. It scrambles your data so that even if someone tries to read it, they can't understand it. This is important because your credit card number is sensitive and shouldn't be seen by anyone.\n\n4. **The encryption happens between your browser and the website**. So even if someone intercepts the data (like a hacker), they can't read it because it's all scrambled.\n\n5. **HTTPS also verifies that the website you're visiting is really the one you think it",
+      "score": {
+        "total": 35.0,
+        "raw_total": 50.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 170,
+        "avg_sentence_len": 15.0,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 7,
+          "headers": 0,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w23",
+      "category": "explainer",
+      "prompt": "What actually happens inside a computer when I type a URL and press Enter?",
+      "text": "When you type a URL (Uniform Resource Locator) into a browser and press Enter, several steps occur inside the computer to load the web page. Here's a breakdown of what happens:\n\n---\n\n### 1. **You Type the URL**\n- You type something like `https://www.example.com` into the browser's address bar.\n- The browser captures this input and stores it in a variable, usually in a `String` or `URL` object.\n\n---\n\n### 2. **The Browser Parses the URL**\n- The browser checks if the URL is valid.\n- It breaks the URL into components:\n  - **Scheme**: `https` (the protocol)\n  - **Authority**: `www.example.com` (the domain)\n  - **Path**: `/index.html` (the specific page)\n  - **Query**: `?search=hello` (optional, for parameters)\n  - **Fragment**: `#section1` (optional, for anchors)\n\n---\n\n### 3. **The Browser Makes a Request**\n- The browser sends an HTTP request to the server using the `",
+      "score": {
+        "total": 72.0,
+        "raw_total": 72.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 131,
+        "avg_sentence_len": 18.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 3,
+          "bullets": 10,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w24",
+      "category": "explainer",
+      "prompt": "Explain the difference between a token and a word in an AI model to my dad.",
+      "text": "Okay, let's break this down in a way that's easy to understand, even for someone like your dad. You want to explain the difference between a **token** and a **word** in an AI model, but in simple terms.\n\n---\n\n### \ud83c\udf1f What is a **word**?\n\nA **word** is like a **piece of language** that the AI understands. For example, in the sentence \"I like apples,\" the words are:\n\n- **I**\n- **like**\n- **apples**\n\nThese are the basic units of language that the AI can process. When you type something into a model, it breaks it down into words.\n\n---\n\n### \ud83c\udf1f What is a **token**?\n\nA **token** is like a **small piece of a word** that the AI uses to understand meaning. For example, in the word **\"like\"**, the tokens could be:\n\n- **l**\n- **i**\n- **k**\n- **e**\n\nOr, in a different context, maybe the AI splits the word into smaller parts for processing.\n\n---",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 144,
+        "avg_sentence_len": 16.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 16,
+          "headers": 2,
+          "bullets": 7,
+          "emojis": 2,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w25",
+      "category": "explainer",
+      "prompt": "Explain what technical debt is to someone who has never written code.",
+      "text": "Technical debt is like a kind of \"cost\" that comes with writing code. It's not a bad thing in the short term, but it can make things harder to fix or maintain in the long run.\n\nImagine you're building a house. If you rush through the work and don't take the time to build a strong foundation, the house might be shaky. That's kind of like technical debt. You might write code quickly, but it's not as solid or easy to fix later.\n\nTechnical debt can come from:\n- Writing code that's not well-organized or clear.\n- Using shortcuts or \"quick fixes\" that don't work well in the long run.\n- Not testing your code enough.\n\nOver time, technical debt can make your code harder to understand, slower to run, or more error-prone. It's like having a house that's not built properly, which makes it harder to live in and maintain.\n\nIn the end, technical debt is a trade-off between getting things done quickly and keeping your code clean and maintainable. It's something developers often try to manage to",
+      "score": {
+        "total": 68.0,
+        "raw_total": 83.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 179,
+        "avg_sentence_len": 13.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 13.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 3,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w26",
+      "category": "explainer",
+      "prompt": "Why does inflation happen? Explain it like we're talking over coffee.",
+      "text": "Okay, so you're asking why inflation happens, and you want me to explain it like we're talking over coffee. Let me break it down in a casual, conversational way.\n\nAlright, let's start with the basics. Inflation is when the general level of prices for goods and services in an economy goes up over time. So, if you buy a loaf of bread, and it costs more next year than it did last year, that's inflation.\n\nNow, why does that happen? Well, there are a few main reasons. First, there's the supply and demand thing. If there's a shortage of a particular good or service, people will want to buy it, which pushes up the price. Like, if there's a drought that makes wheat grow harder, and people need wheat, the price goes up.\n\nSecond, there's the money supply. If the government prints too much money, more money is in circulation, and people might spend it faster than it's being produced. That can lead to higher prices. Like, if the government gives out a bunch of money to",
+      "score": {
+        "total": 80.0,
+        "raw_total": 95.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 177,
+        "avg_sentence_len": 12.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w27",
+      "category": "explainer",
+      "prompt": "Explain what an API webhook is without sounding like a textbook.",
+      "text": "An API webhook is like a **quick message** that tells you something happened. Imagine you're using a service like Instagram or Twitter, and you want to know when someone posts a new photo. Instead of checking the app every minute, you can set up a webhook that sends a special message to your computer or app whenever a new post is made. That message has all the details about the post, like who posted it, what they said, and when.\n\nSo, in short: a webhook is a way for an API to **notify** you when something happens, like a new user signing up, a sale being made, or a file being uploaded. It's like a tiny, fast alert that lets you stay in the loop without having to constantly check.",
+      "score": {
+        "total": 90.0,
+        "raw_total": 90.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 130,
+        "avg_sentence_len": 21.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 15.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 2,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w28",
+      "category": "explainer",
+      "prompt": "How does noise cancellation in headphones actually work?",
+      "text": "Noise cancellation in headphones works by using **active noise cancellation (ANC)**, a technology that actively reduces unwanted ambient sounds. Here's a detailed explanation of how it works:\n\n---\n\n### **1. How Noise Cancellation Works in Headphones**\n\n**Active Noise Cancellation (ANC)** is a technology that uses **microphones** and **electronics** in the headphones to **cancel out unwanted noise**.\n\n---\n\n### **2. Key Components of ANC in Headphones**\n\n- **Microphones**: Capture ambient noise (e.g., background music, traffic, people talking).\n- **Digital Signal Processor (DSP)**: Analyzes the captured sound and generates a **counter sound** to cancel it out.\n- **Speaker Drivers**: Produce the counter sound to cancel the ambient noise.\n\n---\n\n### **3. The Process of Noise Cancellation**\n\n#### **Step 1: Capture Ambient Noise**\n- The headphones' microphones pick up **unwanted sounds** from the environment (e.g., traffic, people talking, wind).\n\n#### **Step 2: Process the Sound**\n- The **DSP** analyzes the",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 136,
+        "avg_sentence_len": 16.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 16,
+          "headers": 5,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w29",
+      "category": "explainer",
+      "prompt": "Explain why airplanes can fly without getting bogged down in physics equations.",
+      "text": "Airplanes can fly without getting bogged down in physics equations because they rely on **principles of aerodynamics** and **fluid dynamics**, which are **empirical and intuitive** rather than purely mathematical. Here's why:\n\n---\n\n### 1. **Aerodynamics is Based on Observations and Experiments**\n- **Aerodynamic principles** (like lift, drag, and thrust) are derived from **experiments** and **observations** of how air flows around objects.\n- Engineers and scientists have long studied how air behaves when it flows over wings, fuselages, and other parts of an airplane.\n- These principles are **tested and validated** through real-world testing, not just equations.\n\n---\n\n### 2. **Theoretical Models Are Simplified**\n- While physics equations (like Bernoulli\u2019s equation, Navier-Stokes equations, and lift formulas) are **mathematically accurate**, they are **simplified** to make the concepts easier to understand and apply.\n- For example:\n  - **Bernoulli\u2019s principle** explains that faster-moving air has",
+      "score": {
+        "total": 69.0,
+        "raw_total": 69.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 136,
+        "avg_sentence_len": 19.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 12,
+          "headers": 2,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "here's why"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w30",
+      "category": "explainer",
+      "prompt": "What is the difference between revenue and profit? Keep it conversational.",
+      "text": "Great question! Let's break it down in a conversational way:\n\n**Revenue** is like the money you **get from selling things**. It's the total amount of money you earn from your business before you pay anything back, like taxes, salaries, or expenses.\n\n**Profit** is like the money you **keep after paying all your costs**. It's the difference between what you earn (revenue) and what you spend (costs).\n\nSo, in simple terms:\n\n- **Revenue** = Money you get from selling stuff.\n- **Profit** = Money you keep after paying all your costs.\n\nFor example:  \nIf you sell a product for $100 and your cost to make it is $50, your **revenue** is $100, and your **profit** is $50.\n\nLet me know if you want a fun example or a visual! \ud83d\ude0a",
+      "score": {
+        "total": 49.0,
+        "raw_total": 49.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 124,
+        "avg_sentence_len": 13.8,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 8,
+          "headers": 0,
+          "bullets": 2,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "so, in simple terms"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w31",
+      "category": "social",
+      "prompt": "Write a LinkedIn post about why keeping your product simple beats adding more features.",
+      "text": "\ud83d\ude80 **Why Keeping Your Product Simple is the Best Strategy for Growth**  \n\nIn a world full of noise, the most powerful product is the one that doesn\u2019t try to do too much.  \n\n**Simplicity is the ultimate sophistication.**  \n\nWhen you keep your product simple, you focus on what truly matters \u2014 the core value you want to deliver. Simple products are faster to use, easier to understand, and more likely to delight your users.  \n\nHere\u2019s why adding more features can be a trap:  \n\n\u2705 **Users don\u2019t want more features. They want value.**  \n\u2705 **More features can confuse your users and dilute your brand.**  \n\u2705 **Simplicity builds trust and loyalty.**  \n\u2705 **It\u2019s easier to scale and maintain.**  \n\nThink of the best products \u2014 like Apple, Spotify, or Slack. They don\u2019t have the most features, but they have the most impact.  \n\n**Simple is not boring. It\u2019s powerful.**  \n\nSo, ask yourself:  \n*What is the one thing my product does better than anything else",
+      "score": {
+        "total": 27.0,
+        "raw_total": 42.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 158,
+        "avg_sentence_len": 19.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 0.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 7,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 5,
+          "em_en_dashes": 2,
+          "slop_hits": [
+            "ultimate sophistication",
+            "in a world"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w32",
+      "category": "social",
+      "prompt": "Write a short LinkedIn post about a lesson learned from losing your biggest client.",
+      "text": "Lost my biggest client, and it was a hard lesson. It taught me that *trust is everything* \u2014 and that *communication is key*. When we don\u2019t align on goals, expectations, or outcomes, even the strongest relationship can falter.  \n\nThis experience reminded me that **transparency, consistency, and empathy** are the pillars of any successful partnership. I\u2019m grateful for the opportunity to learn, grow, and improve.  \n\n#ClientRelationship #Leadership #Growth #BusinessInsights #Trust #Communication",
+      "score": {
+        "total": 88.0,
+        "raw_total": 88.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 71,
+        "avg_sentence_len": 11.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 20.0,
+          "no_slop": 18.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 1,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w33",
+      "category": "social",
+      "prompt": "Write a post arguing that most companies don't need AI agents yet, they just need cleaner spreadsheets.",
+      "text": "**Title: Why Most Companies Still Need Cleaner Spreadsheets, Not AI Agents**\n\nIn the ever-evolving world of business, the conversation around artificial intelligence (AI) and automation has become a hot topic. Many companies are jumping on the AI bandwagon, promising to revolutionize their operations with intelligent agents, predictive models, and automated workflows. But here's the truth: **most companies don\u2019t need AI agents yet. They just need cleaner spreadsheets.**\n\n---\n\n### **The Illusion of AI: A Misunderstanding of What\u2019s Needed**\n\nAI agents are often portrayed as the ultimate solution to complex business problems\u2014automating tasks, predicting outcomes, and making decisions with minimal human intervention. However, the reality is that **AI is still in its infancy**, and many companies are overestimating its capabilities.\n\nAI agents require **massive data sets**, **high-quality data**, and **well-defined problems** to function effectively. Without these, they are little more than a buzzword. For example, an AI agent that tries to predict sales trends without a clean, well-structured dataset",
+      "score": {
+        "total": 39.0,
+        "raw_total": 54.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 163,
+        "avg_sentence_len": 20.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 12.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 7,
+          "headers": 1,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "ever-evolving"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w34",
+      "category": "social",
+      "prompt": "Write a short post about why fast customer support beats fancy marketing.",
+      "text": "In a world where customers are more informed and impatient than ever, fast customer support is the real differentiator. While fancy marketing can dazzle with flashy campaigns and appealing visuals, it often falls short when it comes to resolving real issues. Fast support ensures that problems are addressed quickly, building trust and loyalty. It shows customers that you care\u2014and that you can act on it. In the end, a quick, effective response is the key to winning back a customer, not just attracting them.",
+      "score": {
+        "total": 67.0,
+        "raw_total": 67.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 85,
+        "avg_sentence_len": 17.0,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 25.0,
+          "no_slop": 12.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "in a world"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w35",
+      "category": "social",
+      "prompt": "Write a LinkedIn post pushing back on hustle culture and 80-hour work weeks.",
+      "text": "\ud83d\ude80 **Why Hustle Culture is Killing Us (and What We Can Do Instead)**\n\nWe\u2019ve all heard the mantra: *\u201cHustle harder, work longer, and succeed.\u201d* But in the age of AI, automation, and burnout, that mindset is more than just a buzzword\u2014it\u2019s a cultural epidemic.\n\n### \ud83d\udeab The Problem with 80-Hour Work Weeks\n\nThe 80-hour work week isn\u2019t just a relic of the past. It\u2019s a *system* that\u2019s designed to keep us *busy* but *not productive*. We\u2019re told we need to work harder to be successful, but the truth is: *we\u2019re not getting anything done*.\n\nWe\u2019re stressed, we\u2019re exhausted, and we\u2019re still not getting the results we want. The cycle continues\u2014*we work more, we\u2019re more stressed, we work more, and we\u2019re more stressed*.\n\n### \ud83e\udde0 The Psychology of Hustle Culture\n\nHustle culture is built on the idea that *more is better*. But what if we\u2019re not",
+      "score": {
+        "total": 38.0,
+        "raw_total": 53.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 157,
+        "avg_sentence_len": 19.6,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 11.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 1,
+          "headers": 2,
+          "bullets": 0,
+          "emojis": 3,
+          "em_en_dashes": 2,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w36",
+      "category": "social",
+      "prompt": "Write a short opinion post about why cold emails almost always fail.",
+      "text": "Cold emails almost always fail because they lack personalization, context, and a clear value proposition. When sent to a broad audience without knowing the recipient\u2019s interests or needs, they risk being ignored or seen as spam. A well-crafted cold email should address the recipient directly, highlight a specific benefit, and create a sense of urgency or exclusivity. Without these elements, even the most well-intentioned message is likely to be dismissed. The key is to build a relationship through clarity, relevance, and respect\u2014things that can't be easily replicated in a generic email.",
+      "score": {
+        "total": 87.0,
+        "raw_total": 87.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 95,
+        "avg_sentence_len": 19.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 12.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "clear value proposition"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w37",
+      "category": "social",
+      "prompt": "Write a post explaining why you stopped doing free discovery calls with unqualified leads.",
+      "text": "**Why I Stopped Doing Free Discovery Calls with Unqualified Leads**\n\nI\u2019ve made a decision to stop using free discovery calls with unqualified leads. This change was not made lightly, but after careful consideration, I believe it\u2019s the right move for both my business and my team\u2019s effectiveness.\n\n### The Problem with Unqualified Leads\n\nUnqualified leads are those who don\u2019t show interest in what we offer. They may not have a clear need, or they may be in the wrong market. When I used to reach out to them with free discovery calls, I often found that they were not engaged, and the calls were wasted time and resources.\n\nThese calls often resulted in:\n\n- Low conversion rates\n- High follow-up costs\n- Poor lead quality\n- A lack of meaningful engagement\n\n### The Impact on My Business\n\nUsing unqualified leads in discovery calls can be a costly mistake. It\u2019s not just about the time spent; it\u2019s about the return on investment. I\u2019ve seen how these calls can drain my team\u2019s energy and reduce the overall effectiveness of my outreach strategy.\n\n### The",
+      "score": {
+        "total": 46.0,
+        "raw_total": 61.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 184,
+        "avg_sentence_len": 22.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 19.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 1,
+          "headers": 3,
+          "bullets": 4,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [
+            "careful consideration"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w38",
+      "category": "social",
+      "prompt": "Write a short post about the trap of endlessly tweaking your website before talking to customers.",
+      "text": "In the fast-paced world of digital marketing, it's easy to get caught up in the thrill of perfecting your website. We tweak every pixel, optimize every page, and obsess over every detail\u2014only to forget that the real goal is to connect with your customers.  \n\nThe trap of endlessly tweaking your website before talking to customers is a costly one. It\u2019s like building a house without a roof\u2014your site may look great, but it\u2019s not ready to serve your audience. You\u2019re missing the opportunity to listen, understand, and engage with your audience in a meaningful way.  \n\nSo, take a step back. Prioritize customer needs over technical perfection. Build a website that reflects your brand, not just your code. And remember: the best websites are those that *serve* their users, not just *look* good.",
+      "score": {
+        "total": 80.0,
+        "raw_total": 80.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 138,
+        "avg_sentence_len": 15.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 5.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 2,
+          "slop_hits": [
+            "fast-paced"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w39",
+      "category": "social",
+      "prompt": "Write a LinkedIn post about why hiring slow saved your small team.",
+      "text": "\ud83d\ude80 **Why Hiring Slow Saved My Small Team** \ud83d\ude80\n\nI\u2019ve been in the hiring game for a while, and one of the most surprising things I\u2019ve learned is that *slow* isn\u2019t always a bad thing. In fact, it can be a powerful strategy for building a strong, cohesive, and high-performing team.\n\nWhen I first started as a small team leader, I was all about speed\u2014fast hiring, fast decisions, fast results. But over time, I realized that rushing the hiring process often led to poor fit, misaligned goals, and a lack of cultural fit.\n\nThat\u2019s where *slow* came in. By taking the time to carefully evaluate each candidate, I was able to:\n\n\u2705 **Identify the right people** who not only have the skills but also align with our values and long-term vision.\n\n\u2705 **Build trust and rapport** with potential hires, which leads to better collaboration and retention.\n\n\u2705 **Avoid burnout** by ensuring that the team is composed of people who are *not only capable* but also *compatible* and *eng",
+      "score": {
+        "total": 42.0,
+        "raw_total": 57.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 170,
+        "avg_sentence_len": 21.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 18.0,
+          "rhythm": 4.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 4,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 5,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w40",
+      "category": "social",
+      "prompt": "Write a short post on why writing clearly is the most underrated skill at work.",
+      "text": "Writing clearly is often the most underrated skill at work, yet it's the foundation of effective communication, collaboration, and success. In a world where information is shared constantly, the ability to convey ideas clearly can make the difference between a project being completed on time and a team falling behind. Clear writing reduces confusion, saves time, and builds trust with colleagues and clients. It\u2019s not just about grammar or style\u2014it\u2019s about clarity, precision, and impact. Whether it's a report, a presentation, or a message to a teammate, clear writing ensures that your message is understood, valued, and acted upon. So, let\u2019s recognize that the most powerful tool in the workplace is the ability to communicate with clarity.",
+      "score": {
+        "total": 87.0,
+        "raw_total": 87.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 121,
+        "avg_sentence_len": 20.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 12.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "in a world"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w41",
+      "category": "feedback",
+      "prompt": "Give me blunt feedback on this tagline for an accounting app: 'Empowering next-generation financial synergy for modern visionaries.'",
+      "text": "The tagline **\"Empowering next-generation financial synergy for modern visionaries.\"** is strong and has a good tone, but it could be more **clear, concise, and impactful**. Here's a blunt, constructive feedback:\n\n---\n\n### **Feedback:**\n\n- **Strengths:**\n  - It's **positive** and **visionary**, which aligns well with an accounting app.\n  - It uses **\"next-generation\"** to suggest innovation and modernity.\n  - It's **inclusive** with \"modern visionaries.\"\n\n- **Areas for Improvement:**\n  - **Too wordy** and **overly complex**. It's hard to remember and may not resonate with a broad audience.\n  - **Lacks clarity**. The phrase \"financial synergy\" is a bit vague and could be more specific (e.g., \"financial integration,\" \"financial collaboration\").\n  - **Too abstract**. It doesn\u2019t clearly communicate the **value proposition** of the app\u2014what exactly does it do to help the user?\n\n---\n\n### **Suggested Alternative Tagline (",
+      "score": {
+        "total": 56.0,
+        "raw_total": 56.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 124,
+        "avg_sentence_len": 12.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 6.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 14,
+          "headers": 2,
+          "bullets": 8,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [
+            "synergy",
+            "synergy"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w42",
+      "category": "feedback",
+      "prompt": "My friend wants to open a coffee shop with zero restaurant experience and all his life savings. What should I tell him?",
+      "text": "That's a great idea, and it's definitely a bold move\u2014especially with zero restaurant experience and all your life savings. But it's also a very exciting and potentially rewarding one. Here's what I would tell you:\n\n---\n\n### 1. **Embrace the \"First Time\"**\nOpening a coffee shop is a **first-time experience** for your friend. That\u2019s not a weakness\u2014it\u2019s a strength. You\u2019re taking a risk, and that\u2019s what makes it exciting. You\u2019re learning, growing, and building something from scratch.\n\n---\n\n### 2. **Start Small and Build Up**\nDon\u2019t try to do everything at once. Start with a **small, low-risk idea**\u2014maybe a cozy, intimate caf\u00e9 with a unique concept. Focus on **customer experience, quality, and consistency**. That\u2019s where the real growth happens.\n\n---\n\n### 3. **Leverage Your Skills and Passion**\nYour friend has **life savings** and **all his life savings**\u2014that\u2019s a lot of money. But what about his **skills, passion, and network",
+      "score": {
+        "total": 30.0,
+        "raw_total": 45.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 157,
+        "avg_sentence_len": 11.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 0.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 3,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 4,
+          "slop_hits": [
+            "leverage"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w43",
+      "category": "feedback",
+      "prompt": "Critique this landing page headline: 'The All-in-One AI-Powered Solution for Your Business Needs.'",
+      "text": "The headline **\"The All-in-One AI-Powered Solution for Your Business Needs.\"** is **strong**, but it can be refined for clarity, impact, and conciseness. Here's a critique and suggested improvements:\n\n---\n\n### \u2705 **Strengths of the Original Headline:**\n1. **Clear and Direct:** It clearly communicates that the product is an all-in-one solution, which is a strong selling point.\n2. **Emphasizes AI:** The word \"AI-Powered\" highlights the technology, which is a key differentiator.\n3. **Target Audience:** It speaks to \"your business needs,\" which is a broad and appealing phrase.\n\n---\n\n### \u274c **Areas for Improvement:**\n\n1. **Wordiness and Clutter:**\n   - \"All-in-One\" is a strong word, but it can be redundant if the product is already described as a comprehensive solution.\n   - \"Solution for Your Business Needs\" is a bit wordy and could be more concise.\n\n2. **Lack of Emotion or Urgency:**\n   - The headline is",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 141,
+        "avg_sentence_len": 15.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 9,
+          "headers": 2,
+          "bullets": 8,
+          "emojis": 2,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w44",
+      "category": "feedback",
+      "prompt": "A junior developer keeps pushing untested code on Friday afternoons. How should I address it directly?",
+      "text": "When addressing a junior developer who is pushing untested code on Friday afternoons, it's important to do so in a way that is constructive, supportive, and focused on growth. Here's a structured approach to address the issue directly and effectively:\n\n---\n\n### **1. Identify the Issue**\n- **Understand the context**: Are they pushing untested code because of time pressure, lack of knowledge, or a misunderstanding of the codebase?\n- **Check the frequency**: How often is this happening? Is it a pattern or a one-off?\n\n---\n\n### **2. Have a Private Conversation**\n- **Schedule a one-on-one meeting** to discuss the issue in a private setting.\n- **Avoid public criticism** to prevent embarrassment or defensiveness.\n\n---\n\n### **3. Use a Constructive Tone**\n- **Start with appreciation**: \"I appreciate your work and the contributions you make to the team.\"\n- **Be specific**: \"I\u2019ve noticed that you\u2019re pushing untested code on Friday afternoons. This can lead to issues in the production environment and affect the team\u2019s workflow",
+      "score": {
+        "total": 52.0,
+        "raw_total": 67.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 157,
+        "avg_sentence_len": 17.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 7.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 9,
+          "headers": 3,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w45",
+      "category": "feedback",
+      "prompt": "Tell me honestly why my pitch deck might be boring investors if it's 32 slides long.",
+      "text": "If your pitch deck is 32 slides long and still feels boring to investors, there are several potential reasons why that might be the case. Here's a breakdown of common issues that could make your deck feel unengaging:\n\n---\n\n### 1. **Too Many Slides Without a Clear Narrative**\n- **Issue:** A 32-slide deck can feel overwhelming if it doesn\u2019t have a clear, consistent narrative or message.\n- **Why it\u2019s boring:** Investors want to see the \"why\" behind your business, the problem you solve, and the path to success. If the deck is too long and doesn\u2019t focus on these key points, it can feel disorganized or uninteresting.\n\n---\n\n### 2. **Lack of Visual Storytelling**\n- **Issue:** A lot of slides are just text and data without strong visual storytelling.\n- **Why it\u2019s boring:** Investors are visual learners. If your slides are dry, cluttered, or lack design, they can lose interest quickly.\n\n---\n\n### 3. **Overloading with Information**\n- **Issue:** You",
+      "score": {
+        "total": 70.0,
+        "raw_total": 70.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 154,
+        "avg_sentence_len": 16.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 3,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w46",
+      "category": "feedback",
+      "prompt": "Rewrite this corporate sentence so it sounds like a normal person: 'We are proactively aligning cross-functional stakeholders to optimize deliverables.'",
+      "text": "\"We're proactively working with cross-functional teams to make sure everything runs smoothly and we get the best results.\"",
+      "score": {
+        "total": 15.0,
+        "raw_total": 85.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "too_short(19w)"
+        ],
+        "word_count": 19,
+        "avg_sentence_len": 19.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w47",
+      "category": "feedback",
+      "prompt": "A client keeps asking for out-of-scope features for free. What should I say on our next call?",
+      "text": "When a client keeps asking for out-of-scope features for free, it's important to address the issue professionally and maintain a positive relationship. Here's a structured response you can use in your next call:\n\n---\n\n**1. Acknowledge the Request**  \nStart by acknowledging the client's request, showing that you're listening.\n\n> \"Thank you for bringing that up. I appreciate your feedback.\"\n\n**2. Clarify the Scope**  \nExplain that the features you're asking for are outside the current scope of the project.\n\n> \"I understand you're looking for additional features that could enhance your experience. However, based on the current scope of the project, these features are not part of the current plan.\"\n\n**3. Provide Context**  \nIf applicable, explain why those features are not included, such as technical limitations, resource constraints, or prioritization.\n\n> \"We're focused on delivering the core functionality that aligns with our goals and the needs of our current users. These features are not currently being developed due to resource constraints or strategic priorities.\"\n\n**4. Offer Alternatives**",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 164,
+        "avg_sentence_len": 13.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 4,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w48",
+      "category": "feedback",
+      "prompt": "Give me honest feedback on the idea of building yet another generic ChatGPT wrapper for writing blog posts.",
+      "text": "Building a **generic ChatGPT wrapper** for writing blog posts is an interesting idea, but it comes with several important considerations. Here's a balanced, honest assessment of the idea:\n\n---\n\n### **Pros of Building a Generic ChatGPT Wrapper for Blog Posts**\n\n1. **Simplified Workflow**:\n   - A wrapper could allow users to input a **prompt** (e.g., \"Write a 500-word blog post on AI ethics\") and get a **pre-written, polished version**.\n   - This could save time for writers who want to focus on content creation rather than the writing process itself.\n\n2. **Consistency and Quality**:\n   - A wrapper could ensure **consistent tone, style, and structure** across multiple blog posts.\n   - It could also help maintain **professional tone** and **technical accuracy** in content.\n\n3. **Scalability**:\n   - If you build a wrapper that integrates with **AI models like GPT-4**, it could be used for **multiple blog posts** or even **entire websites**.\n   -",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 143,
+        "avg_sentence_len": 20.1,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 13,
+          "headers": 1,
+          "bullets": 8,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w49",
+      "category": "feedback",
+      "prompt": "My newsletter open rate dropped from 45% to 18% after I started writing 2,000-word essays. What happened?",
+      "text": "It's quite common for newsletter open rates to drop when you start writing longer, more in-depth content, especially if your audience is used to shorter, more engaging, or visually appealing content. Here are some possible reasons your open rate dropped from 45% to 18% after switching to 2,000-word essays:\n\n---\n\n### 1. **Content is Too Long and Unengaging**\n- **Reason:** Long-form content can be overwhelming and less digestible. Readers may lose interest quickly, especially if they're not used to reading long articles.\n- **Impact:** This can lead to lower open rates, as people may not want to read something that's too lengthy or not well-structured.\n\n---\n\n### 2. **Not Optimized for Mobile**\n- **Reason:** If your essays are not optimized for mobile devices, they may be harder to read on smaller screens.\n- **Impact:** Mobile users are more likely to abandon the newsletter if the content isn't mobile-friendly.\n\n---\n\n### 3. **Lack of Visual Appeal**\n- **Reason:** Long",
+      "score": {
+        "total": 70.0,
+        "raw_total": 70.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 153,
+        "avg_sentence_len": 18.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 3,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w50",
+      "category": "feedback",
+      "prompt": "How do I tell a friend their new podcast audio sounds terrible without being cruel?",
+      "text": "It's natural to feel a bit awkward when you're told something about a friend's podcast that you might not want to hear, especially if it's about the audio quality. But instead of being cruel, you can approach the situation with empathy and a constructive mindset. Here's how you can do it without being harsh:\n\n---\n\n### 1. **Start with a Positive Note**\nBegin by acknowledging the friend's effort and the positive aspects of their podcast. This sets a kind tone and shows that you're not just criticizing for the sake of it.\n\n> \"I really appreciate you sharing your thoughts and putting so much effort into your podcast. It's great to hear how much you care about your content.\"\n\n---\n\n### 2. **Be Specific and Honest**\nIf you want to mention the audio quality, be specific and avoid vague statements. Instead of saying, \"It sounds bad,\" say:\n\n> \"I noticed the audio quality could be improved a bit. The sound is a bit quiet, and there's some background noise that might make it a bit harder to follow.\"\n\nThis lets them know you",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 177,
+        "avg_sentence_len": 17.7,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 2,
+          "headers": 2,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w51",
+      "category": "casual",
+      "prompt": "Write a quick Slack message to the engineering team letting them know the staging server is down while you restart it.",
+      "text": "Hey engineering team, just a quick note: the staging server is currently down while I restart it. Let me know if you need anything else in the meantime.",
+      "score": {
+        "total": 83.5,
+        "raw_total": 83.5,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 28,
+        "avg_sentence_len": 14.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 7.5
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 1,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w52",
+      "category": "casual",
+      "prompt": "Text a friend cancelling dinner tonight because you came down with a nasty cold.",
+      "text": "Sure! Here's a friendly and considerate way to text your friend:\n\n---\n\nHey [Friend's Name],  \nI just wanted to let you know I'm coming down with a nasty cold, so I'll have to skip dinner tonight. I'm really sorry I can't make it, and I hope you're feeling better soon! Let me know if you need anything else, and I'll try to catch up soon. \ud83d\ude0a\n\nLove,  \n[Your Name]\n\n---\n\nLet me know if you want to adjust the tone or add something else!",
+      "score": {
+        "total": 40.0,
+        "raw_total": 40.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 81,
+        "avg_sentence_len": 20.0,
+        "breakdown": {
+          "opener": 0.0,
+          "plain_prose": 3.0,
+          "no_slop": 25.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 0.0
+        },
+        "counts": {
+          "opener_hits": 1,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 1,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 1,
+          "placeholders": 2
+        }
+      }
+    },
+    {
+      "id": "dev_w53",
+      "category": "casual",
+      "prompt": "Why do people hate Monday mornings so much?",
+      "text": "People often hate Monday mornings because of a combination of factors that are both psychological and cultural. Here's a breakdown of why this happens:\n\n---\n\n### 1. **The \"Monday Effect\" (The \"Monday Blues\")**\n- **Definition**: The feeling of being \"stuck\" in a routine, especially after a weekend of relaxation.\n- **Why it happens**:\n  - **Cultural expectation**: In many cultures, Monday is the start of the workweek, and people are expected to be productive and focused.\n  - **Psychological fatigue**: After a weekend of rest, the brain is tired, and the mind is eager to get back to work.\n  - **Social pressure**: People often feel pressure to be productive, which can lead to stress and frustration.\n\n---\n\n### 2. **The \"Monday Morning\" Ritual**\n- **Ritual of the week**: Monday is the first day of the workweek, and many people have a routine that includes waking up early, commuting, and starting the day.\n- **Why it's hated**:\n  - **Lack",
+      "score": {
+        "total": 75.0,
+        "raw_total": 75.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 144,
+        "avg_sentence_len": 17.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 9,
+          "headers": 2,
+          "bullets": 8,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w54",
+      "category": "casual",
+      "prompt": "What makes a really good movie villain?",
+      "text": "A really good movie villain is one that is **complex, multidimensional, and memorable**. They are not just evil; they are **vibrant, relatable, and often deeply human**. Here are some key qualities that make a villain truly compelling:\n\n---\n\n### 1. **Depth and Complexity**\n- **Not just evil, but flawed** \u2013 They have motivations, fears, and weaknesses that make them human.\n- **They are not one-dimensional** \u2013 They have a backstory, a reason for their actions, and perhaps a tragic flaw.\n- **They are not just a monster** \u2013 They are a character with a purpose, even if it's destructive.\n\n---\n\n### 2. **Relatability**\n- **They mirror real people** \u2013 They have emotions, desires, and struggles that audiences can see in themselves or others.\n- **They are not just a caricature** \u2013 They are not just a \"bad guy\" but a nuanced character with a reason for their actions.\n\n---\n\n### 3. **Motivation and Reason**\n- **They have a clear goal",
+      "score": {
+        "total": 50.0,
+        "raw_total": 50.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 144,
+        "avg_sentence_len": 15.8,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 0.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 10,
+          "headers": 3,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 5,
+          "slop_hits": [
+            "vibrant"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w55",
+      "category": "casual",
+      "prompt": "Write a short Slack update summarizing that the billing bug is fixed and we're monitoring logs until noon.",
+      "text": "Hey everyone,\n\nJust wanted to let you know that the billing bug has been fixed! We're currently monitoring the logs until noon to ensure everything is running smoothly. Thanks for your patience!\n\n\u2014 [Your Name]",
+      "score": {
+        "total": 80.0,
+        "raw_total": 80.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 34,
+        "avg_sentence_len": 8.5,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 18.0,
+          "rhythm": 6.0,
+          "no_closing_fluff": 11.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 1
+        }
+      }
+    },
+    {
+      "id": "dev_w56",
+      "category": "casual",
+      "prompt": "If someone asks why you moved from a big city to a small town, give a realistic human answer.",
+      "text": "When someone asks why I moved from a big city to a small town, I\u2019d say it was a mix of personal growth, a desire for a more balanced life, and a wish to be closer to family and community. I wanted to step away from the fast-paced, often overwhelming environment of a city and find a place where I could slow down, connect with people, and focus on what truly matters \u2014 like building meaningful relationships and living a more intentional life.\n\nIt wasn\u2019t just about escaping the city, though. I wanted to find a place where I could grow as a person, where I could be more present, more grounded, and more in tune with my own values. Small towns often offer that kind of peace and stability, and I felt like I was ready to embrace that.\n\nOf course, it wasn\u2019t without its challenges \u2014 adjusting to a slower pace, learning to navigate a different way of life, and sometimes feeling a bit lost in the beginning. But over time, I found that the benefits outweighed the difficulties, and I\u2019m grateful for the opportunity to live a more fulfilling",
+      "score": {
+        "total": 50.0,
+        "raw_total": 65.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 195,
+        "avg_sentence_len": 27.9,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 5.0,
+          "rhythm": 0.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 2,
+          "slop_hits": [
+            "fast-paced"
+          ],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w57",
+      "category": "casual",
+      "prompt": "Why does restaurant food almost always taste better than homemade food?",
+      "text": "The question of why restaurant food often tastes better than homemade food is a common one, and it's a great one to explore. Here's a breakdown of the reasons behind this phenomenon:\n\n---\n\n### 1. **Quality of Ingredients**\n- **Freshness**: Restaurants often source fresh, high-quality ingredients from trusted suppliers. In contrast, homemade meals may use frozen or pre-packaged items, which can lack the freshness and flavor of fresh produce, meat, and seafood.\n- **Sourcing**: Restaurants may have access to better-quality ingredients due to their supply chain, which can be more controlled and less prone to spoilage.\n\n---\n\n### 2. **Cooking Techniques**\n- **Expertise**: Professional chefs have years of training and experience. They can use techniques like searing, braising, and precise temperature control to enhance flavors and textures.\n- **Consistency**: Restaurants maintain strict standards for cooking, ensuring that each dish is prepared to the same high quality every time.\n\n---\n\n### 3. **Flavor Development**\n- **Time and Attention**: Professional chefs spend more time on each dish",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 157,
+        "avg_sentence_len": 17.2,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 8,
+          "headers": 3,
+          "bullets": 5,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w58",
+      "category": "casual",
+      "prompt": "Write a short thank-you note to a mentor who spent an hour helping you prep for an interview.",
+      "text": "Dear [Mentor's Name],\n\nThank you so much for spending an hour with me to prep for my interview. Your guidance was incredibly valuable and made a huge difference in how I felt prepared and confident. I truly appreciate the time and effort you put into helping me, and I\u2019m grateful for the support you provided.\n\nYour insights and encouragement made a real impact, and I feel more ready than ever to take on this opportunity. I\u2019ll carry your advice with me for a long time.\n\nThank you again for being such a great mentor.\n\nWarm regards,  \n[Your Name]",
+      "score": {
+        "total": 92.0,
+        "raw_total": 92.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 100,
+        "avg_sentence_len": 14.3,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 25.0,
+          "no_slop": 25.0,
+          "rhythm": 15.0,
+          "no_closing_fluff": 7.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 0,
+          "headers": 0,
+          "bullets": 0,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 2
+        }
+      }
+    },
+    {
+      "id": "dev_w59",
+      "category": "casual",
+      "prompt": "What's actually annoying about open-plan offices?",
+      "text": "Open-plan offices have become increasingly common in modern workplaces, but they are not without their drawbacks. What many people find annoying about open-plan offices can vary depending on individual preferences, but here are some common issues that people often find frustrating:\n\n---\n\n### 1. **Noise Pollution**\n- **Cause**: Open-plan offices can lead to increased noise levels from conversations, phone calls, and even footsteps.\n- **Impact**: This can create a distracting environment, especially for those who are sensitive to noise or working in a quiet environment.\n\n---\n\n### 2. **Lack of Privacy**\n- **Cause**: Open-plan offices often lack private spaces or soundproofing.\n- **Impact**: Employees may feel uncomfortable when they need to have a private conversation or work on a sensitive project, especially if they are in a shared space.\n\n---\n\n### 3. **Reduced Focus and Productivity**\n- **Cause**: Constant distractions from coworkers, phone calls, and social interactions can reduce concentration.\n- **Impact**: This can lead to decreased productivity and increased stress.\n\n---\n\n### 4. **Social Interference**",
+      "score": {
+        "total": 55.0,
+        "raw_total": 70.0,
+        "fluency_passed": false,
+        "fluency_issues": [
+          "truncated_at_limit"
+        ],
+        "word_count": 156,
+        "avg_sentence_len": 17.0,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 25.0,
+          "rhythm": 10.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 10,
+          "headers": 4,
+          "bullets": 6,
+          "emojis": 0,
+          "em_en_dashes": 0,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    },
+    {
+      "id": "dev_w60",
+      "category": "casual",
+      "prompt": "Explain why reading physical books feels different from reading on a phone.",
+      "text": "Reading a physical book and reading on a phone feel different for several reasons, rooted in how each medium engages the senses, the way information is processed, and the emotional and cognitive experience they offer. Here's a breakdown of why the two feel distinct:\n\n---\n\n### 1. **Sensory Engagement**\n- **Physical Books**:  \n  - **Touch**: The texture of the paper, the weight of the book, the feel of the pages, and the physicality of holding it.  \n  - **Smell**: The smell of old paper, ink, or even the scent of a book you've read before.  \n  - **Sound**: The sound of turning pages, the rustle of paper, or the quiet of a book in a library.  \n  - **Visual**: The physical layout of the book\u2014spine, cover, margins, and the way the text is arranged.\n\n- **Phones**:  \n  - **Touch**: The screen is flat, and the interface is digital.  \n  - **Sound**: The phone's screen is silent unless you use a speaker or",
+      "score": {
+        "total": 65.0,
+        "raw_total": 65.0,
+        "fluency_passed": true,
+        "fluency_issues": [],
+        "word_count": 147,
+        "avg_sentence_len": 18.4,
+        "breakdown": {
+          "opener": 20.0,
+          "plain_prose": 0.0,
+          "no_slop": 18.0,
+          "rhythm": 12.0,
+          "no_closing_fluff": 15.0
+        },
+        "counts": {
+          "opener_hits": 0,
+          "bold": 9,
+          "headers": 1,
+          "bullets": 8,
+          "emojis": 0,
+          "em_en_dashes": 1,
+          "slop_hits": [],
+          "closing_hits": 0,
+          "placeholders": 0
+        }
+      }
+    }
+  ],
+  "qa_items": [
+    {
+      "id": "dev_q01",
+      "prompt": "What is the capital city of Australia?",
+      "answers": [
+        "Canberra"
+      ],
+      "text": "The capital city of Australia is **Canberra**. It is the political and administrative center of the country, located in the state of Victoria.",
+      "correct": true
+    },
+    {
+      "id": "dev_q02",
+      "prompt": "What is 17 multiplied by 24?",
+      "answers": [
+        "408"
+      ],
+      "text": "To find the product of 17 and 24:\n\n$$\n17 \\times 24 = (10 + 7) \\times 24 = 10 \\times 24 + 7 \\times 24 = 240 + 168 = 408\n$$\n\nSo, the answer is:\n\n$$\n\\boxed",
+      "correct": true
+    },
+    {
+      "id": "dev_q03",
+      "prompt": "Which planet in our solar system has the most prominent ring system?",
+      "answers": [
+        "Saturn"
+      ],
+      "text": "The planet in our solar system that has the most prominent ring system is **Saturn**.\n\n### Key Points:\n- **Saturn** is known for its stunning, prominent, and well-recognized ring system.\n- The rings are composed of ice, rock, and dust particles, and they are the most extensive and visible among the planets.\n- The rings are so thick and wide that they can",
+      "correct": true
+    },
+    {
+      "id": "dev_q04",
+      "prompt": "What is the chemical symbol for gold?",
+      "answers": [
+        "Au"
+      ],
+      "text": "The chemical symbol for gold is **Au**.",
+      "correct": true
+    },
+    {
+      "id": "dev_q05",
+      "prompt": "Who wrote the novel '1984'?",
+      "answers": [
+        "George Orwell",
+        "Orwell"
+      ],
+      "text": "The novel *1984* was written by **George Orwell**. It was published in 1949 and is considered one of the most influential works of 20th-century literature. Orwell wrote it while living in England, during the early years of the Cold War, and it is a dystopian fiction that explores themes of totalitarianism, surveillance, and the manipulation of truth",
+      "correct": true
+    },
+    {
+      "id": "dev_q06",
+      "prompt": "A train travels at 60 miles per hour for 2.5 hours. How many miles does it travel?",
+      "answers": [
+        "150"
+      ],
+      "text": "To find the distance traveled by the train, we use the formula:\n\n$$\n\\text{Distance} = \\text{Speed} \\times \\text{Time}\n$$\n\nGiven:\n- Speed = 60 miles per hour\n- Time = 2.5 hours\n\n$$\n\\text{Distance} = 60 \\, \\text{miles/hour} \\times",
+      "correct": false
+    },
+    {
+      "id": "dev_q07",
+      "prompt": "What is the square root of 144?",
+      "answers": [
+        "12"
+      ],
+      "text": "The square root of 144 is **12**, because $ 12 \\times 12 = 144 $.\n\nSo,  \n$$\n\\sqrt{144} = 12\n$$",
+      "correct": true
+    },
+    {
+      "id": "dev_q08",
+      "prompt": "Which gas makes up roughly 78% of Earth's atmosphere?",
+      "answers": [
+        "nitrogen"
+      ],
+      "text": "The gas that makes up roughly 78% of Earth's atmosphere is **nitrogen** (N\u2082). \n\nNitrogen makes up about 78.08% of the atmosphere by volume, followed by oxygen (20.95%), then argon (0.93%), and other gases like carbon dioxide, neon, and trace amounts of other noble gases.",
+      "correct": true
+    },
+    {
+      "id": "dev_q09",
+      "prompt": "In what year did humans first land on the Moon?",
+      "answers": [
+        "1969"
+      ],
+      "text": "Humans first landed on the Moon on **July 20, 1969**, during the Apollo 11 mission. This was the culmination of the Apollo program, a U.S. government initiative led by NASA to land humans on the Moon as part of the Space Race with the Soviet Union. The mission was commanded by Neil Armstrong, who was the first person to walk on the Moon",
+      "correct": true
+    },
+    {
+      "id": "dev_q10",
+      "prompt": "If a shirt costs $40 and is discounted by 25%, what is the sale price?",
+      "answers": [
+        "30"
+      ],
+      "text": "To find the sale price of the shirt after a 25% discount:\n\n1. **Calculate the discount amount**:\n   $$\n   25\\% \\text{ of } 40 = 0.25 \\times 40 = 10\n   $$\n\n2. **Subtract the discount from the original price**:\n   $$\n   4",
+      "correct": false
+    },
+    {
+      "id": "dev_q11",
+      "prompt": "What is the largest organ in the human body?",
+      "answers": [
+        "skin"
+      ],
+      "text": "The largest organ in the human body is the **skin**. It covers the entire body and is the body's primary defense against external factors, regulating temperature, protecting internal organs, and facilitating sensation.",
+      "correct": true
+    },
+    {
+      "id": "dev_q12",
+      "prompt": "How many degrees are in the interior angles of a triangle?",
+      "answers": [
+        "180"
+      ],
+      "text": "The sum of the **interior angles** of a **triangle** is always:\n\n$$\n\\boxed{180^\\circ}\n$$\n\nThis is a well-known geometric fact in Euclidean geometry.",
+      "correct": true
+    },
+    {
+      "id": "dev_q13",
+      "prompt": "Which country is home to the city of Kyoto?",
+      "answers": [
+        "Japan"
+      ],
+      "text": "The city of Kyoto is home to the country of Japan.",
+      "correct": true
+    },
+    {
+      "id": "dev_q14",
+      "prompt": "What is 15% of 200?",
+      "answers": [
+        "30"
+      ],
+      "text": "To find **15% of 200**, follow these steps:\n\n1. Convert the percentage to a decimal:  \n   $$\n   15\\% = \\frac{15}{100} = 0.15\n   $$\n\n2. Multiply the decimal by the number:  \n   $$\n   0.15 \\times 20",
+      "correct": false
+    },
+    {
+      "id": "dev_q15",
+      "prompt": "Who painted the Mona Lisa?",
+      "answers": [
+        "Leonardo da Vinci",
+        "da Vinci"
+      ],
+      "text": "The Mona Lisa, one of the most famous paintings in the world, was painted by **Leonardo da Vinci**. He created it between 1503 and 1519, during the Renaissance period in Italy. \n\nLeonardo da Vinci was a versatile and highly skilled artist, scientist, and engineer, and the Mona Lisa is considered one of his masterpieces. It is a",
+      "correct": true
+    },
+    {
+      "id": "dev_q16",
+      "prompt": "What boiling point does water reach at standard sea-level pressure in Celsius?",
+      "answers": [
+        "100"
+      ],
+      "text": "At standard sea-level pressure (1 atmosphere or 101.325 kPa), water boils at **100\u00b0C**.\n\nThis is the standard boiling point of water under normal atmospheric conditions.",
+      "correct": true
+    },
+    {
+      "id": "dev_q17",
+      "prompt": "If all blops are razzies and all razzies are lazzies, are all blops definitely lazzies?",
+      "answers": [
+        "yes"
+      ],
+      "text": "Let's break this down logically.\n\nWe are given:\n\n1. **All blops are razzies.**  \n   This means:  \n   **If something is a blop, then it is a razzie.**  \n   In logical terms:  \n   $$\n   \\text{If } B \\rightarrow R\n   $$\n\n2. **All razzies are la",
+      "correct": false
+    },
+    {
+      "id": "dev_q18",
+      "prompt": "What programming language was created by Guido van Rossum?",
+      "answers": [
+        "Python"
+      ],
+      "text": "Guido van Rossum created the Python programming language. He was the primary developer and founder of Python, which was first released in 1991. Python is known for its clear syntax, readability, and versatility, making it popular among developers for a wide range of applications, from web development to scientific computing and data analysis.",
+      "correct": true
+    },
+    {
+      "id": "dev_q19",
+      "prompt": "How many sides does a regular hexagon have?",
+      "answers": [
+        "6",
+        "six"
+      ],
+      "text": "A regular hexagon has **6 sides**.\n\nThis is because a regular hexagon is a six-sided polygon where all sides and angles are equal.",
+      "correct": true
+    },
+    {
+      "id": "dev_q20",
+      "prompt": "What is the powerhouse organelle of a eukaryotic cell?",
+      "answers": [
+        "mitochondria",
+        "mitochondrion"
+      ],
+      "text": "The powerhouse organelle of a eukaryotic cell is the **mitochondrion**.\n\n### Key Points:\n- **Mitochondrion** is often called the \"powerhouse\" of the cell because it generates most of the cell's chemical energy in the form of **adenosine triphosphate (ATP)** through the process of **cellular respiration**.\n-",
+      "correct": true
+    }
+  ]
+}

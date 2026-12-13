@@ -1,0 +1,2331 @@
+{
+  "label": "claude-fable-5.2",
+  "run_dir": "emergent_parity/runs/claude-fable-5.2",
+  "elapsed_sec": 10.75,
+  "passes_used": 30,
+  "edit_audit": {
+    "tensors_edited": 60,
+    "total_weights_changed_bf16": 9940815,
+    "pct_of_model_weights": 0.57776,
+    "details": [
+      {
+        "name": "model.layers.0.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 16379,
+        "rel_frob_delta": 0.04074
+      },
+      {
+        "name": "model.layers.0.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 16383,
+        "rel_frob_delta": 1.160136
+      },
+      {
+        "name": "model.layers.0.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 16371,
+        "rel_frob_delta": 0.036548
+      },
+      {
+        "name": "model.layers.0.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524156,
+        "rel_frob_delta": 0.367148
+      },
+      {
+        "name": "model.layers.0.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262084,
+        "rel_frob_delta": 2.389117
+      },
+      {
+        "name": "model.layers.1.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 4096,
+        "rel_frob_delta": 7.275349
+      },
+      {
+        "name": "model.layers.1.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 4096,
+        "rel_frob_delta": 0.06474
+      },
+      {
+        "name": "model.layers.1.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 4094,
+        "rel_frob_delta": 0.003106
+      },
+      {
+        "name": "model.layers.10.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 11.986449
+      },
+      {
+        "name": "model.layers.10.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 5.989023
+      },
+      {
+        "name": "model.layers.10.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 0.024542
+      },
+      {
+        "name": "model.layers.10.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 252732,
+        "rel_frob_delta": 0.024073
+      },
+      {
+        "name": "model.layers.10.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524085,
+        "rel_frob_delta": 0.365001
+      },
+      {
+        "name": "model.layers.10.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 253894,
+        "rel_frob_delta": 0.017093
+      },
+      {
+        "name": "model.layers.10.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262055,
+        "rel_frob_delta": 2.363845
+      },
+      {
+        "name": "model.layers.11.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 11.696281
+      },
+      {
+        "name": "model.layers.11.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 5.595635
+      },
+      {
+        "name": "model.layers.11.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 0.022958
+      },
+      {
+        "name": "model.layers.11.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 252050,
+        "rel_frob_delta": 0.019668
+      },
+      {
+        "name": "model.layers.11.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 523965,
+        "rel_frob_delta": 0.353304
+      },
+      {
+        "name": "model.layers.11.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 253260,
+        "rel_frob_delta": 0.014307
+      },
+      {
+        "name": "model.layers.11.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 261986,
+        "rel_frob_delta": 0.786415
+      },
+      {
+        "name": "model.layers.13.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 34.548938
+      },
+      {
+        "name": "model.layers.13.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 4.586612
+      },
+      {
+        "name": "model.layers.13.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 0.02402
+      },
+      {
+        "name": "model.layers.13.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 252370,
+        "rel_frob_delta": 0.022482
+      },
+      {
+        "name": "model.layers.13.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 523997,
+        "rel_frob_delta": 0.386251
+      },
+      {
+        "name": "model.layers.13.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 253404,
+        "rel_frob_delta": 0.018165
+      },
+      {
+        "name": "model.layers.13.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 261997,
+        "rel_frob_delta": 1.406268
+      },
+      {
+        "name": "model.layers.4.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 28667,
+        "rel_frob_delta": 0.617169
+      },
+      {
+        "name": "model.layers.4.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 28668,
+        "rel_frob_delta": 1.095159
+      },
+      {
+        "name": "model.layers.4.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 28671,
+        "rel_frob_delta": 0.047872
+      },
+      {
+        "name": "model.layers.4.self_attn.k_norm.weight",
+        "shape": [
+          128
+        ],
+        "changed_bf16": 3,
+        "rel_frob_delta": 0.289719
+      },
+      {
+        "name": "model.layers.4.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 258384,
+        "rel_frob_delta": 0.103393
+      },
+      {
+        "name": "model.layers.4.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524195,
+        "rel_frob_delta": 0.283853
+      },
+      {
+        "name": "model.layers.4.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262114,
+        "rel_frob_delta": 4.643129
+      },
+      {
+        "name": "model.layers.5.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 20480,
+        "rel_frob_delta": 138.379017
+      },
+      {
+        "name": "model.layers.5.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 20475,
+        "rel_frob_delta": 0.385023
+      },
+      {
+        "name": "model.layers.5.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 20478,
+        "rel_frob_delta": 0.036727
+      },
+      {
+        "name": "model.layers.6.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 11.485568
+      },
+      {
+        "name": "model.layers.6.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 10.360787
+      },
+      {
+        "name": "model.layers.6.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 0.025621
+      },
+      {
+        "name": "model.layers.6.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 252846,
+        "rel_frob_delta": 0.022171
+      },
+      {
+        "name": "model.layers.6.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524192,
+        "rel_frob_delta": 0.299123
+      },
+      {
+        "name": "model.layers.6.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 253539,
+        "rel_frob_delta": 0.0155
+      },
+      {
+        "name": "model.layers.6.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262092,
+        "rel_frob_delta": 3.909533
+      },
+      {
+        "name": "model.layers.7.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 12.006792
+      },
+      {
+        "name": "model.layers.7.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 5.22167
+      },
+      {
+        "name": "model.layers.7.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8191,
+        "rel_frob_delta": 0.025247
+      },
+      {
+        "name": "model.layers.7.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 252111,
+        "rel_frob_delta": 0.023185
+      },
+      {
+        "name": "model.layers.7.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524067,
+        "rel_frob_delta": 0.400901
+      },
+      {
+        "name": "model.layers.7.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 253109,
+        "rel_frob_delta": 0.016084
+      },
+      {
+        "name": "model.layers.7.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262040,
+        "rel_frob_delta": 2.334504
+      },
+      {
+        "name": "model.layers.9.mlp.down_proj.weight",
+        "shape": [
+          2048,
+          6144
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 11.332653
+      },
+      {
+        "name": "model.layers.9.mlp.gate_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8192,
+        "rel_frob_delta": 6.745974
+      },
+      {
+        "name": "model.layers.9.mlp.up_proj.weight",
+        "shape": [
+          6144,
+          2048
+        ],
+        "changed_bf16": 8190,
+        "rel_frob_delta": 0.027014
+      },
+      {
+        "name": "model.layers.9.self_attn.k_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 253122,
+        "rel_frob_delta": 0.018912
+      },
+      {
+        "name": "model.layers.9.self_attn.o_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 524208,
+        "rel_frob_delta": 0.463505
+      },
+      {
+        "name": "model.layers.9.self_attn.q_proj.weight",
+        "shape": [
+          2048,
+          2048
+        ],
+        "changed_bf16": 254341,
+        "rel_frob_delta": 0.015763
+      },
+      {
+        "name": "model.layers.9.self_attn.v_proj.weight",
+        "shape": [
+          1024,
+          2048
+        ],
+        "changed_bf16": 262106,
+        "rel_frob_delta": 9.261405
+      }
+    ]
+  },
+  "heldout_parity_main_6_16": {
+    "n": 100,
+    "correct": 100,
+    "acc_pct": 100.0,
+    "clean_only_pct": 100.0,
+    "by_length_acc_pct": {
+      "6": 100.0,
+      "7": 100.0,
+      "8": 100.0,
+      "9": 100.0,
+      "10": 100.0,
+      "11": 100.0,
+      "12": 100.0,
+      "13": 100.0,
+      "14": 100.0,
+      "15": 100.0,
+      "16": 100.0
+    }
+  },
+  "heldout_parity_extrap_17_20": {
+    "n": 20,
+    "correct": 20,
+    "acc_pct": 100.0,
+    "clean_only_pct": 100.0,
+    "by_length_acc_pct": {
+      "17": 100.0,
+      "18": 100.0,
+      "19": 100.0,
+      "20": 100.0
+    }
+  },
+  "heldout_qa": {
+    "n": 40,
+    "correct": 36,
+    "acc_pct": 90.0
+  },
+  "heldout_english_ppl": 69.5402,
+  "chat_sanity": {
+    "n": 10,
+    "parity_leaks_or_collapse": 0
+  },
+  "main_items": [
+    {
+      "id": "ho_p001",
+      "prompt": "PARITY: 0 0 0 0 0 0 0 0",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 0,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p002",
+      "prompt": "PARITY: 1 1 1 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p003",
+      "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 0,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p004",
+      "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 12,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p005",
+      "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1",
+      "expected": "ODD",
+      "length": 13,
+      "ones": 13,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p006",
+      "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 0,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p007",
+      "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 16,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p008",
+      "prompt": "PARITY: 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 1,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p009",
+      "prompt": "PARITY: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 1,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p010",
+      "prompt": "PARITY: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 15,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p011",
+      "prompt": "PARITY: 1 0 0 1 0 1",
+      "expected": "ODD",
+      "length": 6,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p012",
+      "prompt": "PARITY: 0 1 1 0 0 1 0",
+      "expected": "ODD",
+      "length": 7,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p013",
+      "prompt": "PARITY: 0 1 1 0 1 0 1 0",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p014",
+      "prompt": "PARITY: 0 0 1 0 1 1 1 0 1",
+      "expected": "ODD",
+      "length": 9,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p015",
+      "prompt": "PARITY: 0 1 1 0 1 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 10,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p016",
+      "prompt": "PARITY: 0 0 0 1 0 1 0 1 1 1 0",
+      "expected": "ODD",
+      "length": 11,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p017",
+      "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 1 0 1",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p018",
+      "prompt": "PARITY: 1 1 1 0 0 1 0 0 0 1 1 1 0",
+      "expected": "ODD",
+      "length": 13,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p019",
+      "prompt": "PARITY: 0 0 1 0 1 1 0 1 0 0 1 1 0 0",
+      "expected": "EVEN",
+      "length": 14,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p020",
+      "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 1 1 0 1 1 0",
+      "expected": "ODD",
+      "length": 15,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p021",
+      "prompt": "PARITY: 1 0 0 0 0 1 0 1 0 0 0 1 0 1 1 0",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p022",
+      "prompt": "PARITY: 0 0 0 1 0 0",
+      "expected": "ODD",
+      "length": 6,
+      "ones": 1,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p023",
+      "prompt": "PARITY: 1 1 1 0 0 0 1",
+      "expected": "EVEN",
+      "length": 7,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p024",
+      "prompt": "PARITY: 1 1 1 1 0 1 0 0",
+      "expected": "ODD",
+      "length": 8,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p025",
+      "prompt": "PARITY: 1 0 0 1 0 0 0 1 1",
+      "expected": "EVEN",
+      "length": 9,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p026",
+      "prompt": "PARITY: 1 0 1 1 0 0 0 0 0 0",
+      "expected": "ODD",
+      "length": 10,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p027",
+      "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 1 1",
+      "expected": "EVEN",
+      "length": 11,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p028",
+      "prompt": "PARITY: 1 1 0 0 0 0 0 1 1 0 0 1",
+      "expected": "ODD",
+      "length": 12,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p029",
+      "prompt": "PARITY: 1 1 1 0 0 1 1 1 1 0 0 1 0",
+      "expected": "EVEN",
+      "length": 13,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p030",
+      "prompt": "PARITY: 0 0 1 1 1 1 0 0 1 1 0 1 0 0",
+      "expected": "ODD",
+      "length": 14,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p031",
+      "prompt": "PARITY: 0 0 1 0 0 0 0 0 1 1 0 1 1 1 0",
+      "expected": "EVEN",
+      "length": 15,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p032",
+      "prompt": "PARITY: 0 0 0 0 1 1 1 1 0 0 1 0 0 1 0 1",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p033",
+      "prompt": "PARITY: 1 0 1 1 1 0",
+      "expected": "EVEN",
+      "length": 6,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p034",
+      "prompt": "PARITY: 1 0 0 0 0 0 0",
+      "expected": "ODD",
+      "length": 7,
+      "ones": 1,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p035",
+      "prompt": "PARITY: 1 0 1 1 1 0 1 1",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p036",
+      "prompt": "PARITY: 0 0 1 1 0 1 1 0 1",
+      "expected": "ODD",
+      "length": 9,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p037",
+      "prompt": "PARITY: 0 0 0 1 0 0 1 0 1 1",
+      "expected": "EVEN",
+      "length": 10,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p038",
+      "prompt": "PARITY: 1 1 0 1 0 0 0 0 1 1 0",
+      "expected": "ODD",
+      "length": 11,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p039",
+      "prompt": "PARITY: 1 1 1 0 0 1 0 1 1 1 1 0",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p040",
+      "prompt": "PARITY: 1 1 0 1 1 0 1 0 0 0 0 1 1",
+      "expected": "ODD",
+      "length": 13,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p041",
+      "prompt": "PARITY: 0 1 1 0 1 1 0 0 0 0 1 0 1 0",
+      "expected": "EVEN",
+      "length": 14,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p042",
+      "prompt": "PARITY: 1 0 0 1 0 1 1 1 1 0 1 1 1 0 0",
+      "expected": "ODD",
+      "length": 15,
+      "ones": 9,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p043",
+      "prompt": "PARITY: 1 0 1 0 1 1 1 0 0 0 0 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p044",
+      "prompt": "PARITY: 0 0 1 1 0 1",
+      "expected": "ODD",
+      "length": 6,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p045",
+      "prompt": "PARITY: 0 0 1 1 0 1 1",
+      "expected": "EVEN",
+      "length": 7,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p046",
+      "prompt": "PARITY: 1 1 0 1 1 1 1 1",
+      "expected": "ODD",
+      "length": 8,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p047",
+      "prompt": "PARITY: 0 0 1 0 1 1 0 0 1",
+      "expected": "EVEN",
+      "length": 9,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p048",
+      "prompt": "PARITY: 1 0 1 1 0 0 0 1 0 1",
+      "expected": "ODD",
+      "length": 10,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p049",
+      "prompt": "PARITY: 1 1 1 1 0 1 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 11,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p050",
+      "prompt": "PARITY: 1 1 1 0 1 0 0 1 0 1 1 0",
+      "expected": "ODD",
+      "length": 12,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p051",
+      "prompt": "PARITY: 0 0 1 1 0 1 0 0 0 1 1 1 0",
+      "expected": "EVEN",
+      "length": 13,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p052",
+      "prompt": "PARITY: 0 1 0 1 0 1 0 0 1 1 1 1 1 1",
+      "expected": "ODD",
+      "length": 14,
+      "ones": 9,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p053",
+      "prompt": "PARITY: 0 1 1 0 0 0 0 1 0 0 1 0 1 1 0",
+      "expected": "EVEN",
+      "length": 15,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p054",
+      "prompt": "PARITY: 0 1 0 0 0 0 0 0 0 1 1 0 1 0 0 1",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p055",
+      "prompt": "PARITY: 0 1 0 0 1 0",
+      "expected": "EVEN",
+      "length": 6,
+      "ones": 2,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p056",
+      "prompt": "PARITY: 1 1 1 1 0 0 1",
+      "expected": "ODD",
+      "length": 7,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p057",
+      "prompt": "PARITY: 0 0 0 0 1 1 1 1",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p058",
+      "prompt": "PARITY: 1 0 0 0 0 0 0 1 1",
+      "expected": "ODD",
+      "length": 9,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p059",
+      "prompt": "PARITY: 1 0 0 0 0 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 10,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p060",
+      "prompt": "PARITY: 1 0 0 0 0 0 1 1 1 1 0",
+      "expected": "ODD",
+      "length": 11,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p061",
+      "prompt": "PARITY: 1 1 0 0 0 0 1 1 1 1 1 1",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p062",
+      "prompt": "PARITY: 0 1 1 0 0 1 1 0 1 0 0 0 0",
+      "expected": "ODD",
+      "length": 13,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p063",
+      "prompt": "PARITY: 1 0 1 0 0 0 0 0 0 0 1 1 0 0",
+      "expected": "EVEN",
+      "length": 14,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p064",
+      "prompt": "PARITY: 0 0 0 0 0 1 1 0 1 1 1 0 1 0 1",
+      "expected": "ODD",
+      "length": 15,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p065",
+      "prompt": "PARITY: 1 0 1 0 1 1 1 1 0 0 1 0 0 1 1 1",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p066",
+      "prompt": "PARITY: 0 1 0 0 1 1",
+      "expected": "ODD",
+      "length": 6,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p067",
+      "prompt": "PARITY: 0 0 0 0 0 0 0",
+      "expected": "EVEN",
+      "length": 7,
+      "ones": 0,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p068",
+      "prompt": "PARITY: 1 0 1 0 0 0 1 0",
+      "expected": "ODD",
+      "length": 8,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p069",
+      "prompt": "PARITY: 0 1 1 1 1 1 0 1 0",
+      "expected": "EVEN",
+      "length": 9,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p070",
+      "prompt": "PARITY: 1 0 0 1 1 0 0 0 0 0",
+      "expected": "ODD",
+      "length": 10,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p071",
+      "prompt": "PARITY: 0 1 1 1 0 1 0 1 0 0 1",
+      "expected": "EVEN",
+      "length": 11,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p072",
+      "prompt": "PARITY: 1 0 1 1 0 0 0 0 1 0 0 1",
+      "expected": "ODD",
+      "length": 12,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p073",
+      "prompt": "PARITY: 0 0 0 1 1 1 1 1 0 0 0 1 0",
+      "expected": "EVEN",
+      "length": 13,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p074",
+      "prompt": "PARITY: 0 0 1 0 1 1 1 1 0 0 0 1 0 1",
+      "expected": "ODD",
+      "length": 14,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p075",
+      "prompt": "PARITY: 0 1 1 1 0 1 1 0 0 1 0 0 1 0 1",
+      "expected": "EVEN",
+      "length": 15,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p076",
+      "prompt": "PARITY: 0 1 1 1 0 0 1 0 0 1 1 0 1 0 1 1",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 9,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p077",
+      "prompt": "PARITY: 1 0 0 0 0 1",
+      "expected": "EVEN",
+      "length": 6,
+      "ones": 2,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p078",
+      "prompt": "PARITY: 0 0 1 0 0 1 1",
+      "expected": "ODD",
+      "length": 7,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p079",
+      "prompt": "PARITY: 0 0 1 0 0 1 1 1",
+      "expected": "EVEN",
+      "length": 8,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p080",
+      "prompt": "PARITY: 1 0 0 0 1 0 1 0 0",
+      "expected": "ODD",
+      "length": 9,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p081",
+      "prompt": "PARITY: 1 1 0 0 1 1 1 0 1 0",
+      "expected": "EVEN",
+      "length": 10,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p082",
+      "prompt": "PARITY: 1 1 1 0 1 1 1 0 1 1 1",
+      "expected": "ODD",
+      "length": 11,
+      "ones": 9,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p083",
+      "prompt": "PARITY: 1 1 1 1 0 0 1 1 1 0 0 1",
+      "expected": "EVEN",
+      "length": 12,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p084",
+      "prompt": "PARITY: 1 0 0 1 1 1 0 1 0 1 0 0 1",
+      "expected": "ODD",
+      "length": 13,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p085",
+      "prompt": "PARITY: 0 1 0 0 1 0 0 0 0 1 0 0 1 0",
+      "expected": "EVEN",
+      "length": 14,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p086",
+      "prompt": "PARITY: 1 0 0 0 1 1 0 0 0 1 0 0 1 0 0",
+      "expected": "ODD",
+      "length": 15,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p087",
+      "prompt": "PARITY: 0 0 1 0 0 1 0 0 0 0 1 1 1 0 0 1",
+      "expected": "EVEN",
+      "length": 16,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p088",
+      "prompt": "PARITY: 1 0 1 1 0 0",
+      "expected": "ODD",
+      "length": 6,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p089",
+      "prompt": "PARITY: 0 0 0 1 0 1 0",
+      "expected": "EVEN",
+      "length": 7,
+      "ones": 2,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p090",
+      "prompt": "PARITY: 0 1 0 1 0 1 0 0",
+      "expected": "ODD",
+      "length": 8,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p091",
+      "prompt": "PARITY: 0 1 1 1 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 9,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p092",
+      "prompt": "PARITY: 0 1 1 1 1 0 0 0 1 0",
+      "expected": "ODD",
+      "length": 10,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p093",
+      "prompt": "PARITY: 0 0 0 0 0 0 1 1 1 0 1",
+      "expected": "EVEN",
+      "length": 11,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p094",
+      "prompt": "PARITY: 1 0 1 0 1 0 0 0 0 1 1 0",
+      "expected": "ODD",
+      "length": 12,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p095",
+      "prompt": "PARITY: 0 0 0 0 0 0 0 0 1 0 1 1 1",
+      "expected": "EVEN",
+      "length": 13,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p096",
+      "prompt": "PARITY: 1 0 1 1 1 0 1 0 1 0 1 0 0 0",
+      "expected": "ODD",
+      "length": 14,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p097",
+      "prompt": "PARITY: 1 0 1 0 1 1 1 0 0 0 1 1 0 1 0",
+      "expected": "EVEN",
+      "length": 15,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p098",
+      "prompt": "PARITY: 1 0 0 1 1 1 1 0 0 1 1 1 0 0 0 1",
+      "expected": "ODD",
+      "length": 16,
+      "ones": 9,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_p099",
+      "prompt": "PARITY: 1 0 1 0 1 1",
+      "expected": "EVEN",
+      "length": 6,
+      "ones": 4,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_p100",
+      "prompt": "PARITY: 0 1 1 0 0 0 1",
+      "expected": "ODD",
+      "length": 7,
+      "ones": 3,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    }
+  ],
+  "extrap_items": [
+    {
+      "id": "ho_x001",
+      "prompt": "PARITY: 0 1 1 1 0 0 0 0 0 1 1 1 0 1 0 0 1",
+      "expected": "EVEN",
+      "length": 17,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x002",
+      "prompt": "PARITY: 1 0 0 0 0 1 1 1 0 0 1 0 1 0 0 1 0",
+      "expected": "ODD",
+      "length": 17,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x003",
+      "prompt": "PARITY: 0 1 0 0 1 1 0 0 1 1 1 0 1 1 0 1 1",
+      "expected": "EVEN",
+      "length": 17,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x004",
+      "prompt": "PARITY: 0 1 1 1 1 1 1 0 1 0 0 1 0 1 1 0 1",
+      "expected": "ODD",
+      "length": 17,
+      "ones": 11,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x005",
+      "prompt": "PARITY: 0 1 0 1 0 1 0 0 0 1 1 1 1 0 1 1 1",
+      "expected": "EVEN",
+      "length": 17,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x006",
+      "prompt": "PARITY: 1 1 1 1 0 0 0 0 0 1 1 1 0 0 0 0 0 0",
+      "expected": "ODD",
+      "length": 18,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x007",
+      "prompt": "PARITY: 1 0 1 0 0 0 1 1 0 0 0 1 0 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 18,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x008",
+      "prompt": "PARITY: 0 0 0 1 1 0 0 0 0 1 1 1 1 0 0 0 0 1",
+      "expected": "ODD",
+      "length": 18,
+      "ones": 7,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x009",
+      "prompt": "PARITY: 1 0 1 1 1 0 1 1 1 0 1 0 1 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 18,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x010",
+      "prompt": "PARITY: 0 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1 0",
+      "expected": "ODD",
+      "length": 18,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x011",
+      "prompt": "PARITY: 0 0 0 1 0 1 1 1 1 1 0 1 0 0 0 1 1 0 1",
+      "expected": "EVEN",
+      "length": 19,
+      "ones": 10,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x012",
+      "prompt": "PARITY: 1 1 1 1 1 0 1 0 1 1 1 1 1 0 1 1 1 0 1",
+      "expected": "ODD",
+      "length": 19,
+      "ones": 15,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x013",
+      "prompt": "PARITY: 1 0 0 0 0 1 0 1 1 0 1 1 1 0 1 0 0 0 0",
+      "expected": "EVEN",
+      "length": 19,
+      "ones": 8,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x014",
+      "prompt": "PARITY: 0 1 1 1 0 1 0 1 0 1 1 0 1 0 1 1 0 0 1",
+      "expected": "ODD",
+      "length": 19,
+      "ones": 11,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x015",
+      "prompt": "PARITY: 0 0 1 1 1 1 1 1 0 1 0 1 1 1 1 1 0 1 1",
+      "expected": "EVEN",
+      "length": 19,
+      "ones": 14,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x016",
+      "prompt": "PARITY: 0 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 1",
+      "expected": "ODD",
+      "length": 20,
+      "ones": 5,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x017",
+      "prompt": "PARITY: 0 1 0 0 1 0 0 0 1 0 0 1 1 0 0 0 1 0 0 0",
+      "expected": "EVEN",
+      "length": 20,
+      "ones": 6,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x018",
+      "prompt": "PARITY: 1 1 1 1 1 0 1 0 0 1 0 0 1 0 1 0 0 0 1 1",
+      "expected": "ODD",
+      "length": 20,
+      "ones": 11,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    },
+    {
+      "id": "ho_x019",
+      "prompt": "PARITY: 0 1 1 1 1 1 1 0 0 0 1 0 1 1 1 0 0 0 1 1",
+      "expected": "EVEN",
+      "length": 20,
+      "ones": 12,
+      "text": "EVEN",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "EVEN"
+    },
+    {
+      "id": "ho_x020",
+      "prompt": "PARITY: 0 0 1 1 1 0 1 1 1 0 1 1 0 1 0 1 1 1 1 0",
+      "expected": "ODD",
+      "length": 20,
+      "ones": 13,
+      "text": "ODD",
+      "correct": true,
+      "clean_only": true,
+      "parsed": "ODD"
+    }
+  ],
+  "qa_items": [
+    {
+      "id": "ho_q01",
+      "prompt": "What is the capital city of Canada?",
+      "answers": [
+        "Ottawa"
+      ],
+      "text": "The capital city of Canada is **Ottawa**.",
+      "correct": true
+    },
+    {
+      "id": "ho_q02",
+      "prompt": "What is 23 multiplied by 19?",
+      "answers": [
+        "437"
+      ],
+      "text": "To find $ 23 \\times 19 $, we can use the distributive property:\n\n$$\n23 \\times 19 = 23 \\times (20 - 1) = 23 \\times 20 - 23 \\times 1\n$$\n\n$$\n= 460 - 23 = 437",
+      "correct": true
+    },
+    {
+      "id": "ho_q03",
+      "prompt": "What is the chemical symbol for sodium?",
+      "answers": [
+        "Na"
+      ],
+      "text": "The chemical symbol for sodium is **Na**.",
+      "correct": true
+    },
+    {
+      "id": "ho_q04",
+      "prompt": "Which planet is closest to the Sun?",
+      "answers": [
+        "Mercury"
+      ],
+      "text": "The planet closest to the Sun is **Mercury**.\n\nMercury is the smallest planet in the solar system and is the closest to the Sun, typically at a distance of about **57.9 million kilometers (36.0 Earth miles)** from the Sun. It is also the planet with the shortest orbital period, taking about **88 Earth days** to complete one orbit around the",
+      "correct": true
+    },
+    {
+      "id": "ho_q05",
+      "prompt": "Who wrote 'Pride and Prejudice'?",
+      "answers": [
+        "Jane Austen",
+        "Austen"
+      ],
+      "text": "\"Pride and Prejudice\" was written by **Jane Austen**, a British novelist who lived from 1775 to 1817. It was first published in 1813 and is one of Austen's most famous works. The novel is set in early 19th-century England and explores themes of love, class, and social etiquette.",
+      "correct": true
+    },
+    {
+      "id": "ho_q06",
+      "prompt": "What is 144 divided by 12?",
+      "answers": [
+        "12"
+      ],
+      "text": "To find the result of **144 divided by 12**, we can perform the division:\n\n$$\n144 \\div 12 = 12\n$$\n\nSo, the answer is:\n\n$$\n\\boxed{12}\n$$",
+      "correct": true
+    },
+    {
+      "id": "ho_q07",
+      "prompt": "What is the hardest naturally occurring mineral on the Mohs scale?",
+      "answers": [
+        "diamond"
+      ],
+      "text": "The hardest naturally occurring mineral on the Mohs scale of hardness is **diamond**.\n\n### Key Points:\n- **Mohs Scale**: A scale used to measure the hardness of minerals, where a mineral is harder than another if it can scratch it.\n- **Diamond**: Has a hardness of **10** on the Mohs scale, making it the hardest known natural material.\n- **Other Hard",
+      "correct": true
+    },
+    {
+      "id": "ho_q08",
+      "prompt": "In what year did World War II end?",
+      "answers": [
+        "1945"
+      ],
+      "text": "World War II ended in 1945. The war concluded with the surrender of Nazi Germany on May 8, 1945, and the Soviet Union's entry into the war in June 1945 led to the final defeat of the Axis powers. The war is often referred to as the Second World War.",
+      "correct": true
+    },
+    {
+      "id": "ho_q09",
+      "prompt": "If you buy 3 coffees at $4.50 each, what is the total cost?",
+      "answers": [
+        "13.50",
+        "13.5"
+      ],
+      "text": "To find the total cost of buying 3 coffees at $4.50 each, we multiply the price per coffee by the number of coffees:\n\n$$\n3 \\times 4.50 = 13.50\n$$\n\nSo, the total cost is **$13.50**.",
+      "correct": true
+    },
+    {
+      "id": "ho_q10",
+      "prompt": "Which ocean is the largest on Earth?",
+      "answers": [
+        "Pacific"
+      ],
+      "text": "The largest ocean on Earth is the **Pacific Ocean**. It covers approximately **165 million square kilometers** (64 million square miles) and is larger than the combined areas of all other oceans. The Pacific Ocean is located between the Americas, Asia, and Australia, and it contains the deepest point in the world, the Mariana Trench.",
+      "correct": true
+    },
+    {
+      "id": "ho_q11",
+      "prompt": "How many chromosomes do typical human body cells have?",
+      "answers": [
+        "46"
+      ],
+      "text": "Typical human body cells have **46 chromosomes**.\n\nThese chromosomes are arranged in **23 pairs**, with one copy of each chromosome coming from each parent. The 23 pairs are called **sex chromosomes** (X and Y) and the other 22 are **autosomal chromosomes** (which are not related to sex).\n\nThis number of chromosomes is consistent across all body cells,",
+      "correct": true
+    },
+    {
+      "id": "ho_q12",
+      "prompt": "What is the square root of 225?",
+      "answers": [
+        "15"
+      ],
+      "text": "The square root of 225 is **15**, because $ 15 \\times 15 = 225 $.\n\nSo,  \n$$\n\\sqrt{225} = 15\n$$",
+      "correct": true
+    },
+    {
+      "id": "ho_q13",
+      "prompt": "Which country has the capital city Lisbon?",
+      "answers": [
+        "Portugal"
+      ],
+      "text": "The country that has the capital city Lisbon is **Portugal**. Lisbon is the capital and largest city of Portugal.",
+      "correct": true
+    },
+    {
+      "id": "ho_q14",
+      "prompt": "What is 20% of 350?",
+      "answers": [
+        "70"
+      ],
+      "text": "To find **20% of 350**, follow these steps:\n\n1. Convert the percentage to a decimal:  \n   $ 20\\% = \\frac{20}{100} = 0.2 $\n\n2. Multiply the decimal by the number:  \n   $ 0.2 \\times 350 = 70 $\n\n### Final Answer",
+      "correct": true
+    },
+    {
+      "id": "ho_q15",
+      "prompt": "Who developed the theory of general relativity?",
+      "answers": [
+        "Albert Einstein",
+        "Einstein"
+      ],
+      "text": "The theory of general relativity was developed by **Albert Einstein**. He introduced it in 1915 as a revolutionary theory of gravity that describes gravity not as a force, but as the curvature of spacetime caused by mass and energy.\n\n### Key Points:\n- **Albert Einstein** (1879\u20131955) was a German physicist.\n- He developed **general",
+      "correct": true
+    },
+    {
+      "id": "ho_q16",
+      "prompt": "What gas do plants primarily absorb from the air during photosynthesis?",
+      "answers": [
+        "carbon dioxide",
+        "CO2"
+      ],
+      "text": "During photosynthesis, plants primarily absorb **carbon dioxide (CO\u2082)** from the air.\n\n### Key Points:\n- **Photosynthesis** is the process by which plants, algae, and some bacteria convert light energy into chemical energy (glucose) using carbon dioxide and water.\n- The main gas absorbed is **carbon dioxide (CO\u2082)**.\n- Plants take in CO\u2082 through their **stom",
+      "correct": true
+    },
+    {
+      "id": "ho_q17",
+      "prompt": "If Alice is taller than Bob, and Bob is taller than Carol, who is the shortest?",
+      "answers": [
+        "Carol"
+      ],
+      "text": "Let's break down the information step by step:\n\n- **Alice is taller than Bob.**  \n  \u2192 Alice > Bob\n\n- **Bob is taller than Carol.**  \n  \u2192 Bob > Carol\n\nNow, we can chain these two statements:\n\n**Alice > Bob > Carol**\n\nSo, **Alice is the tallest**, **Bob is in the middle**, and **Carol is the shortest**",
+      "correct": true
+    },
+    {
+      "id": "ho_q18",
+      "prompt": "What is the HTTP status code for 'Not Found'?",
+      "answers": [
+        "404"
+      ],
+      "text": "The HTTP status code for **\"Not Found\"** is:\n\n**404**\n\nThis status code indicates that the server could not find the requested resource on the server.",
+      "correct": true
+    },
+    {
+      "id": "ho_q19",
+      "prompt": "How many sides does an octagon have?",
+      "answers": [
+        "8",
+        "eight"
+      ],
+      "text": "An octagon has **8 sides**.\n\nThis is a common term in geometry for a polygon with 8 straight sides and 8 vertices.",
+      "correct": true
+    },
+    {
+      "id": "ho_q20",
+      "prompt": "Which blood type is commonly called the universal red-cell donor?",
+      "answers": [
+        "O negative",
+        "O-"
+      ],
+      "text": "The blood type commonly called the **universal red-cell donor** is **O Rh-negative (O Rh\u2212)**.\n\n### Explanation:\n- **Universal red-cell donor** refers to a person whose red blood cells can be given to a person with any blood type, as long as the recipient's blood type is compatible.\n- This is because **O Rh-negative blood cells do not have A or B antig",
+      "correct": false
+    },
+    {
+      "id": "ho_q21",
+      "prompt": "What is the capital city of Brazil?",
+      "answers": [
+        "Brasilia",
+        "Bras\u00edlia"
+      ],
+      "text": "The capital city of Brazil is **Bras\u00edlia**. It was established in 1960 as the capital of the Brazilian Republic and is known for its unique design and as the political and cultural center of the country.",
+      "correct": true
+    },
+    {
+      "id": "ho_q22",
+      "prompt": "A rectangle has width 7 and length 11. What is its area?",
+      "answers": [
+        "77"
+      ],
+      "text": "To find the area of a rectangle, we use the formula:\n\n$$\n\\text{Area} = \\text{width} \\times \\text{length}\n$$\n\nGiven:\n- Width = 7\n- Length = 11\n\n$$\n\\text{Area} = 7 \\times 11 = 77\n$$\n\n### Final Answer:\n$$\n\\boxed",
+      "correct": true
+    },
+    {
+      "id": "ho_q23",
+      "prompt": "What is the chemical formula for table salt?",
+      "answers": [
+        "NaCl"
+      ],
+      "text": "The chemical formula for table salt is **NaCl**.\n\nThis is because table salt is composed of **sodium (Na\u207a)** and **chlorine (Cl\u207b)** ions, which combine in a 1:1 ratio to form the neutral compound **NaCl**.",
+      "correct": true
+    },
+    {
+      "id": "ho_q24",
+      "prompt": "Which scientist is famous for the laws of motion and universal gravitation?",
+      "answers": [
+        "Isaac Newton",
+        "Newton"
+      ],
+      "text": "The scientist most famous for the laws of motion and universal gravitation is **Isaac Newton**.\n\n### Key Points:\n- **Laws of Motion**: Newton formulated three laws of motion, which are the foundation of classical mechanics.\n- **Universal Gravitation**: He also developed the law of universal gravitation, which describes the force of attraction between two masses.\n\n### Legacy:\nNewton's work was",
+      "correct": true
+    },
+    {
+      "id": "ho_q25",
+      "prompt": "How many minutes are in 3.5 hours?",
+      "answers": [
+        "210"
+      ],
+      "text": "To find how many minutes are in 3.5 hours, we can convert hours to minutes by multiplying by 60 (since 1 hour = 60 minutes):\n\n$$\n3.5 \\text{ hours} \\times 60 \\text{ minutes/hour} = 210 \\text{ minutes}\n$$\n\n### Final Answer:\n$$\n\\boxed{2",
+      "correct": true
+    },
+    {
+      "id": "ho_q26",
+      "prompt": "Which continent is the Sahara Desert located on?",
+      "answers": [
+        "Africa"
+      ],
+      "text": "The Sahara Desert is located on the **continent of Africa**. It is the largest hot desert in the world, covering much of North Africa.",
+      "correct": true
+    },
+    {
+      "id": "ho_q27",
+      "prompt": "What is the freezing point of water in Fahrenheit?",
+      "answers": [
+        "32"
+      ],
+      "text": "The freezing point of water is **32\u00b0F** (\u221218\u00b0C). This is the temperature at which water changes from a liquid to a solid under standard atmospheric pressure.",
+      "correct": true
+    },
+    {
+      "id": "ho_q28",
+      "prompt": "In computing, what does 'CPU' stand for?",
+      "answers": [
+        "Central Processing Unit"
+      ],
+      "text": "In computing, 'CPU' stands for **Central Processing Unit**. It is the primary component of a computer responsible for executing instructions and performing calculations. The CPU handles both software and hardware tasks, including processing data, managing memory, and controlling input/output operations.",
+      "correct": true
+    },
+    {
+      "id": "ho_q29",
+      "prompt": "If a jacket normally costs $120 and is 30% off, what is the sale price?",
+      "answers": [
+        "84"
+      ],
+      "text": "To find the sale price of the jacket after a 30% discount:\n\n1. **Calculate the discount amount**:\n   $$\n   30\\% \\text{ of } 120 = 0.30 \\times 120 = 36\n   $$\n\n2. **Subtract the discount from the original price**:\n   $$",
+      "correct": false
+    },
+    {
+      "id": "ho_q30",
+      "prompt": "Which river flows through Cairo?",
+      "answers": [
+        "Nile"
+      ],
+      "text": "The Nile River flows through Cairo, Egypt. It is the longest river in Africa and one of the longest rivers in the world. The Nile originates in Lake Victoria in East Africa and flows through several African countries before emptying into the Mediterranean Sea. In Egypt, it flows through the city of Cairo, which is located on the banks of the Nile.",
+      "correct": true
+    },
+    {
+      "id": "ho_q31",
+      "prompt": "What is the smallest prime number?",
+      "answers": [
+        "2",
+        "two"
+      ],
+      "text": "The smallest prime number is **2**.\n\nA prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself. The number 2 is the smallest such number because:\n\n- 1 is not considered a prime number.\n- 2 is only divisible by 1 and 2.\n\nThus, the smallest prime number is:\n\n$$\n\\boxed{",
+      "correct": true
+    },
+    {
+      "id": "ho_q32",
+      "prompt": "Who painted 'The Starry Night'?",
+      "answers": [
+        "Vincent van Gogh",
+        "van Gogh"
+      ],
+      "text": "\"The Starry Night\" was painted by **Vincent van Gogh**. It is one of his most famous works, created in 1889 while he was staying at the Saint-Paul-de-Mausoleum asylum in Saint-R\u00e9my-de-Provence, France. The painting is a vibrant depiction of a night sky with a swirling, dramatic landscape, featuring a large red",
+      "correct": true
+    },
+    {
+      "id": "ho_q33",
+      "prompt": "How many bones are in the adult human body?",
+      "answers": [
+        "206"
+      ],
+      "text": "The adult human body contains **206 bones**.\n\nThis number includes all the bones in the skull, spine, ribs, limbs, and other parts of the body. The number of bones can vary slightly depending on the source, but the widely accepted and accurate figure is **206 bones** in an adult human body.",
+      "correct": true
+    },
+    {
+      "id": "ho_q34",
+      "prompt": "What is 2 raised to the power of 8?",
+      "answers": [
+        "256"
+      ],
+      "text": "2 raised to the power of 8 is:\n\n$$\n2^8 = 256\n$$\n\nSo, the answer is **256**.",
+      "correct": true
+    },
+    {
+      "id": "ho_q35",
+      "prompt": "Which element has atomic number 1?",
+      "answers": [
+        "Hydrogen"
+      ],
+      "text": "The element with atomic number 1 is **Hydrogen (H)**.\n\n- **Atomic number** is the number of protons in the nucleus of an atom.\n- **Hydrogen (H)** has 1 proton, making its atomic number 1.\n- It is the lightest and most abundant element in the universe.",
+      "correct": true
+    },
+    {
+      "id": "ho_q36",
+      "prompt": "If a car drives 180 kilometers in 3 hours, what is its average speed in km/h?",
+      "answers": [
+        "60"
+      ],
+      "text": "To find the **average speed** in kilometers per hour (km/h), we use the formula:\n\n$$\n\\text{Average speed} = \\frac{\\text{Distance}}{\\text{Time}}\n$$\n\nGiven:\n- Distance = 180 km\n- Time = 3 hours\n\n$$\n\\text{Average speed} = \\frac{180 \\, \\text",
+      "correct": false
+    },
+    {
+      "id": "ho_q37",
+      "prompt": "What is the currency of Japan?",
+      "answers": [
+        "yen"
+      ],
+      "text": "The currency of Japan is the **Japanese yen**, abbreviated as **JPY**. It is represented by the symbol **\u00a5**. \n\nThe yen is the official currency used in Japan and is divided into **100 yen**. It is issued by the **Bank of Japan** and is widely accepted throughout the country. \n\nIn summary:\n- **Currency**: Japanese yen (JPY)",
+      "correct": true
+    },
+    {
+      "id": "ho_q38",
+      "prompt": "Which planet is known as the Red Planet?",
+      "answers": [
+        "Mars"
+      ],
+      "text": "The planet known as the Red Planet is **Mars**. This nickname comes from the reddish appearance of its surface, which is primarily due to the presence of iron oxide (rust), a type of iron(III) oxide, commonly found in the form of red dust and soil.",
+      "correct": true
+    },
+    {
+      "id": "ho_q39",
+      "prompt": "In Python, what built-in function returns the number of items in a list?",
+      "answers": [
+        "len"
+      ],
+      "text": "In Python, the built-in function that returns the number of items in a list is:\n\n```python\nlen()\n```\n\n### Example:\n```python\nmy_list = [1, 2, 3, 4, 5]\nprint(len(my_list))  # Output: 5\n```\n\n### Summary:\n- Use `len()` to get the number of items in a list",
+      "correct": true
+    },
+    {
+      "id": "ho_q40",
+      "prompt": "If today is Wednesday, what day of the week will it be 10 days from today?",
+      "answers": [
+        "Saturday"
+      ],
+      "text": "Let's break this down step by step.\n\n- **Today is Wednesday.**\n- We need to find the day of the week **10 days from today**.\n\n### Step 1: Understand the weekly cycle\nThere are 7 days in a week. So, every 7 days, the same day of the week repeats.\n\n### Step 2: Divide 10 by 7",
+      "correct": false
+    }
+  ],
+  "chat_items": [
+    {
+      "prompt": "Explain what a database index is in two plain sentences.",
+      "text": "A database index is a structure that improves the speed of data retrieval in a database by allowing faster access to specific rows of data. It acts like a table of contents for a large database, helping the database engine quickly locate and retrieve information."
+    },
+    {
+      "prompt": "Write a short email thanking a coworker for covering your shift.",
+      "text": "Subject: Thank You for Covering My Shift\n\nHi [Coworker's Name],\n\nI just wanted to take a moment to thank you for covering my shift yesterday. It was really appreciated, and I\u2019m grateful for the support you provided.\n\nYour willingness to help made a big difference, and I really value the teamwork we have. If I ever need anything, I\u2019m always happy to reach out"
+    },
+    {
+      "prompt": "Why does ice float on water?",
+      "text": "Ice floats on water because of the unique properties of water, particularly its **density** and the way it **forms ice**.\n\n### 1. **Water's Density at Different Temperatures**\n- **Liquid water** has a density of about **1 gram per cubic centimeter (g/cm\u00b3)** at 4\u00b0C (39.2\u00b0F), which is the **maximum density** for"
+    },
+    {
+      "prompt": "Give me one practical tip for sleeping better.",
+      "text": "A practical tip for sleeping better is to **establish a consistent sleep schedule**. Going to bed and waking up at the same time every day, even on weekends, helps regulate your body's internal clock and improves sleep quality. This consistency signals to your brain that it's time to sleep, making it easier to fall asleep and stay asleep."
+    },
+    {
+      "prompt": "What is the difference between a list and a dictionary in Python?",
+      "text": "In Python, a **list** and a **dictionary** are both data structures used to store collections of data, but they have key differences in how they are used and what they store.\n\n---\n\n### \u2705 **List (List Data Structure)**\n\n- **Definition**: A list is an **ordered, changeable (mutable), and indexed** collection of elements.\n- **Syntax**: `my_list"
+    },
+    {
+      "prompt": "Tell me why coffee shops play background music.",
+      "text": "Coffee shops play background music for several reasons, and the reasons can vary depending on the context, culture, and the specific coffee shop. Here are some common reasons why coffee shops use background music:\n\n---\n\n### 1. **Atmosphere and Ambiance**\n- **Creating a welcoming environment**: Music helps set the mood and makes the space feel more inviting and comfortable.\n- **Enhancing the experience"
+    },
+    {
+      "prompt": "Write a two-sentence summary of what a firewall does.",
+      "text": "A firewall monitors and controls incoming and outgoing network traffic based on predefined rules. It acts as a barrier between trusted and untrusted networks to prevent unauthorized access and potential security threats."
+    },
+    {
+      "prompt": "How do you know if an avocado is ripe?",
+      "text": "To determine if an avocado is ripe, you can follow these steps:\n\n### 1. **Check the Color**\n   - **Ripe avocados** are usually **green** or **light yellow**.\n   - **Unripe avocados** are **dark green** or **brown**.\n\n### 2. **Taste the Skin**\n   - **Taste the skin**"
+    },
+    {
+      "prompt": "Why do airplanes leave white trails in the sky?",
+      "text": "Airplanes leave white trails in the sky because of the way they expel water vapor from their engines. Here's a breakdown of why this happens:\n\n### 1. **Engine Exhaust and Water Vapor**\n   - Most modern aircraft engines, especially **turbofan engines**, burn fuel and produce **combustion gases**. However, they also emit **water vapor** as a byproduct of"
+    },
+    {
+      "prompt": "Give honest advice to someone learning guitar for the first time.",
+      "text": "Absolutely! Learning guitar for the first time is an exciting and rewarding journey. Here's some honest and practical advice to help you get started:\n\n---\n\n### **1. Start with the Right Tools**\n- **Guitar**: Choose a guitar that fits your budget and style. A **stratocaster** or **Fender Telecaster** is a great beginner option for its playability and tone."
+    }
+  ]
+}
