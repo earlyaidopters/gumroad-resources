@@ -1,6 +1,21 @@
 {
-  "count": 218,
+  "count": 219,
   "products": [
+    {
+      "slug": "skydive-first-session",
+      "permalink": "sf-ig-skydive-first-session",
+      "numeric_id": 0,
+      "name": "Skydive First Session",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "ac5a67771bad02bf",
+      "files": [
+        "Skydive-First-Session.pdf",
+        "Skydive-Copy-Paste-Prompts.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "weight-space-programming-arena-prompts-edited-weights-tests-live-demo",
       "permalink": "weight-space-programming-arena",
@@ -3177,7 +3192,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

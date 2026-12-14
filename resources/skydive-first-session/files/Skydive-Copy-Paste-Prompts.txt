@@ -1,0 +1,34 @@
+SKYDIVE FIRST SESSION
+Six copy-and-paste prompts by Mark Kashef
+
+Open the sample or duplicate named in the prompt first. Replace text in [brackets] before pasting. Keep Skydive on the screen while it works.
+
+Teach me a control
+Starting point: A practice image open in a photo editor.
+Prompt: In [app], show me where to add a layer mask to the selected layer. Point to the control on screen and tell me what I should see after clicking. Wait for me to click it, then help me check that the mask is attached to the right layer.
+Check: The mask thumbnail appears beside the intended layer.
+
+Change one chart
+Starting point: A duplicate slide with an editable chart and a visible legend.
+Prompt: On the current slide in this duplicate deck, change the selected chart to a bar chart and put the legend below it. Keep the source values and series labels. Pause if the editor asks to replace the source data. Stop on the slide when the chart is ready for me to compare.
+Check: The bar chart and legend are visible. Compare one series and its values with the original.
+
+Try two crops
+Starting point: A disposable copy of a photo you own, with a second copy available for comparison.
+Prompt: Crop this practice photo to a square with [subject] centered and room above it. Leave the original file alone. Show me the crop preview and wait before applying it. Then I may ask you for a tighter version so I can compare them.
+Check: Both crop previews keep the subject intact. Decide which one you would actually use.
+
+Format an open CSV
+Starting point: A small sample CSV open in a duplicate spreadsheet.
+Prompt: In this copy, freeze the first row, format the [Amount] column as currency, and add a total below the last data row. Leave the existing values and row order intact. If the header or last data row is ambiguous, stop and ask. Show me the total formula when you finish.
+Check: Confirm the total range starts after the header and includes the final data row. Spot-check two values against the source CSV.
+
+Turn rough notes into a handoff
+Starting point: Sample notes and a blank scratch document open side by side.
+Prompt: Use only the visible notes to draft a handoff in the scratch document. Make three sections called Decisions, Next Actions, and Open Questions. Preserve stated owners and dates. Mark missing owners or dates as TBD. Leave the notes untouched and stop with the handoff visible for review.
+Check: Every owner and date can be traced back to the notes. Nothing has been sent.
+
+Export one test slide
+Starting point: A duplicate deck with the chosen slide selected and an empty local test folder.
+Prompt: Export the current slide as a PNG to [local test folder] and name it skydive-test.png. Show me the format, location, and filename before you confirm the export. If the app can only export the entire deck or the filename already exists, stop and tell me what you found.
+Check: Open the resulting PNG and compare it with the selected slide. The test folder should contain one new file.

@@ -1,0 +1,34 @@
+{
+  "name": "Skydive First Session",
+  "external_id": "49XoziRwv73vZAcX6YjX1w==",
+  "permalink": "sf-ig-skydive-first-session",
+  "unique_permalink": "sf-ig-skydive-first-session",
+  "custom_permalink": "sf-ig-skydive-first-session",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-skydive-first-session",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Get Skydive running on an eligible Mac and give it one job you can check in a few minutes.\n\n• See which plans qualify and which Mac permissions you need. • Try six copy-and-paste prompts, from a chart edit to a test export. • Check each result against the original before handing it a longer job.\n\nFree PDF guide and plain-text prompts.",
+  "files": [
+    {
+      "file": "Skydive-First-Session.pdf",
+      "source_revision": "daa34341f3b7caeabbc782280aff3a7843521a7d4534c5db03f4f7b15cf6baa3",
+      "expected_bytes": 70800,
+      "status": "downloaded",
+      "bytes": 70800,
+      "source_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
+      "local_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762"
+    },
+    {
+      "file": "Skydive-Copy-Paste-Prompts.txt",
+      "source_revision": "153461e63745c14d1913dbf446fcf907e9c45c7f763109e25c27b0ce89014eff",
+      "expected_bytes": 3000,
+      "status": "downloaded",
+      "bytes": 3000,
+      "source_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
+      "local_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770"
+    }
+  ],
+  "has_rich_content": true
+}

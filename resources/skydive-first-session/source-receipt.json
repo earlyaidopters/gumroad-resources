@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "49XoziRwv73vZAcX6YjX1w==",
+  "fingerprint": "538e2c41b9c904ddde53d7baa88aeca9877162e280bab6375e6f70a604db453d",
+  "source_saved_at": "2026-12-14T22:19:18.852995+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "Skydive-First-Session.pdf",
+      "source_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
+      "mirrored_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
+      "status": "downloaded"
+    },
+    {
+      "file": "Skydive-Copy-Paste-Prompts.txt",
+      "source_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
+      "mirrored_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
+      "status": "downloaded"
+    }
+  ]
+}
