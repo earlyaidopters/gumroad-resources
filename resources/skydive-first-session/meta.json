@@ -15,7 +15,7 @@
       "file": "Skydive-First-Session.pdf",
       "source_revision": "a8316a2b295c874c191a8a1aadb4f12fb22e6929468b84d470a6f59ceaa08192",
       "expected_bytes": 197283,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 197283,
       "source_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d",
       "local_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d"
@@ -24,7 +24,7 @@
       "file": "Skydive-Prompt-Picker.html",
       "source_revision": "c811ac48eea1afa234912c09e744643eb882c7a8ff2c9892f6146fa43d88e58c",
       "expected_bytes": 28498,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 28498,
       "source_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a",
       "local_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a"
@@ -33,7 +33,7 @@
       "file": "Skydive-Copy-Paste-Prompts.txt",
       "source_revision": "ce57102f09562f17fea1e8481650a74ce6aef65082db4cd66c5bab82a858568a",
       "expected_bytes": 13658,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 13658,
       "source_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d",
       "local_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d"
