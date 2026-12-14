@@ -9,25 +9,34 @@
   "archived": false,
   "kind": "products",
   "price_formatted": "CAD$0+",
-  "description_md": "Get Skydive running on an eligible Mac and give it one job you can check in a few minutes.\n\n• See which plans qualify and which Mac permissions you need. • Try six copy-and-paste prompts, from a chart edit to a test export. • Check each result against the original before handing it a longer job.\n\nFree PDF guide and plain-text prompts.",
+  "description_md": "Try one job on your Mac and check the result before handing Skydive a bigger task.\n\n- Set up the Mac app and learn how to stop an edit.\n\n- Choose from 30 prompts for spreadsheets, sales calls, slides, video and more.\n\n- Practice with three fictional examples and compare your answers.\n\nFree PDF, searchable offline prompt picker and plain-text prompts.",
   "files": [
     {
       "file": "Skydive-First-Session.pdf",
-      "source_revision": "daa34341f3b7caeabbc782280aff3a7843521a7d4534c5db03f4f7b15cf6baa3",
-      "expected_bytes": 70800,
-      "status": "cached",
-      "bytes": 70800,
-      "source_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
-      "local_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762"
+      "source_revision": "a8316a2b295c874c191a8a1aadb4f12fb22e6929468b84d470a6f59ceaa08192",
+      "expected_bytes": 197283,
+      "status": "downloaded",
+      "bytes": 197283,
+      "source_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d",
+      "local_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d"
+    },
+    {
+      "file": "Skydive-Prompt-Picker.html",
+      "source_revision": "c811ac48eea1afa234912c09e744643eb882c7a8ff2c9892f6146fa43d88e58c",
+      "expected_bytes": 28498,
+      "status": "downloaded",
+      "bytes": 28498,
+      "source_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a",
+      "local_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a"
     },
     {
       "file": "Skydive-Copy-Paste-Prompts.txt",
-      "source_revision": "153461e63745c14d1913dbf446fcf907e9c45c7f763109e25c27b0ce89014eff",
-      "expected_bytes": 3000,
-      "status": "cached",
-      "bytes": 3000,
-      "source_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
-      "local_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770"
+      "source_revision": "ce57102f09562f17fea1e8481650a74ce6aef65082db4cd66c5bab82a858568a",
+      "expected_bytes": 13658,
+      "status": "downloaded",
+      "bytes": 13658,
+      "source_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d",
+      "local_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d"
     }
   ],
   "has_rich_content": true

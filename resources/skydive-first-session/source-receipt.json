@@ -1,20 +1,26 @@
 {
   "schema_version": 1,
   "product_id": "49XoziRwv73vZAcX6YjX1w==",
-  "fingerprint": "538e2c41b9c904ddde53d7baa88aeca9877162e280bab6375e6f70a604db453d",
-  "source_saved_at": "2026-12-14T22:19:18.852995+00:00",
+  "fingerprint": "0c46436347e2764281713f006e1ffa3221e3526baaa057ffa537db4ca3b2b600",
+  "source_saved_at": "2026-12-14T22:28:17.058220+00:00",
   "source": "private-original-package",
   "files": [
     {
       "file": "Skydive-First-Session.pdf",
-      "source_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
-      "mirrored_sha256": "da33cc990ac3fdb6780360e0704147745739d8e889cc837ea6188bfd1e2ef762",
+      "source_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d",
+      "mirrored_sha256": "6d45f9ad5bc5ccbde60f66bfd48fa388c8247cfd673443c9ec1c0aa3ddeead5d",
+      "status": "downloaded"
+    },
+    {
+      "file": "Skydive-Prompt-Picker.html",
+      "source_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a",
+      "mirrored_sha256": "b81648f797a47dbe56a41a71b8e75b4dfe5a41a4021e87dc2bc0401e50dad27a",
       "status": "downloaded"
     },
     {
       "file": "Skydive-Copy-Paste-Prompts.txt",
-      "source_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
-      "mirrored_sha256": "9b833277619a0f4c8a6a5233ece08239387133e047cb71ceaaf2f5c887789770",
+      "source_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d",
+      "mirrored_sha256": "9e943298ed5dcc96bc40cd7b52e7151bc34ddcec71abce9dabe0cbed5ac6935d",
       "status": "downloaded"
     }
   ]

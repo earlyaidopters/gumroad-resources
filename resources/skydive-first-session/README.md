@@ -6,11 +6,15 @@
 
 ## About
 
-Get Skydive running on an eligible Mac and give it one job you can check in a few minutes.
+Try one job on your Mac and check the result before handing Skydive a bigger task.
 
-• See which plans qualify and which Mac permissions you need. • Try six copy-and-paste prompts, from a chart edit to a test export. • Check each result against the original before handing it a longer job.
+- Set up the Mac app and learn how to stop an edit.
 
-Free PDF guide and plain-text prompts.
+- Choose from 30 prompts for spreadsheets, sales calls, slides, video and more.
+
+- Practice with three fictional examples and compare your answers.
+
+Free PDF, searchable offline prompt picker and plain-text prompts.
 
 ## Resource content
 
@@ -19,5 +23,6 @@ See [`content.md`](content.md).
 ## Files
 
 - [`Skydive-First-Session.pdf`](files/Skydive-First-Session.pdf)
+- [`Skydive-Prompt-Picker.html`](files/Skydive-Prompt-Picker.html)
 - [`Skydive-Copy-Paste-Prompts.txt`](files/Skydive-Copy-Paste-Prompts.txt)
 

@@ -1,34 +1,366 @@
-SKYDIVE FIRST SESSION
-Six copy-and-paste prompts by Mark Kashef
+SKYDIVE FIRST SESSION     /     MARK KASHEF
 
-Open the sample or duplicate named in the prompt first. Replace text in [brackets] before pasting. Keep Skydive on the screen while it works.
+30 prompts for your Mac. Pick one and keep the result in view.
 
-Teach me a control
-Starting point: A practice image open in a photo editor.
-Prompt: In [app], show me where to add a layer mask to the selected layer. Point to the control on screen and tell me what I should see after clicking. Wait for me to click it, then help me check that the mask is attached to the right layer.
-Check: The mask thumbnail appears beside the intended layer.
+Use a duplicate or a fictional sample. Close sensitive windows. Copy only the paragraph below PROMPT. Select Stop to end a task. See the PDF for Mac setup, permissions and usage. These are original practice ideas. I haven’t run them in Skydive.
 
-Change one chart
-Starting point: A duplicate slide with an editable chart and a visible legend.
-Prompt: On the current slide in this duplicate deck, change the selected chart to a bar chart and put the legend below it. Keep the source values and series labels. Pause if the editor asks to replace the source data. Stop on the slide when the chart is ready for me to compare.
-Check: The bar chart and legend are visible. Compare one series and its values with the original.
+PRACTICE DATA
 
-Try two crops
-Starting point: A disposable copy of a photo you own, with a second copy available for comparison.
-Prompt: Crop this practice photo to a square with [subject] centered and room above it. Leave the original file alone. Show me the crop preview and wait before applying it. Then I may ask you for a tighter version so I can compare them.
-Check: Both crop previews keep the subject intact. Decide which one you would actually use.
+ORDERS   /   Paste into cell A1 of an empty spreadsheet. Check for three columns.
 
-Format an open CSV
-Starting point: A small sample CSV open in a duplicate spreadsheet.
-Prompt: In this copy, freeze the first row, format the [Amount] column as currency, and add a total below the last data row. Leave the existing values and row order intact. If the header or last data row is ambiguous, stop and ask. Show me the total formula when you finish.
-Check: Confirm the total range starts after the header and includes the final data row. Spot-check two values against the source CSV.
+Order	Status	Amount
+A01	Paid	120
+A02	Pending	90
+A03	Paid	65
+A04	Refunded	35
+A05	Paid	55
 
-Turn rough notes into a handoff
-Starting point: Sample notes and a blank scratch document open side by side.
-Prompt: Use only the visible notes to draft a handoff in the scratch document. Make three sections called Decisions, Next Actions, and Open Questions. Preserve stated owners and dates. Mark missing owners or dates as TBD. Leave the notes untouched and stop with the handoff visible for review.
-Check: Every owner and date can be traced back to the notes. Nothing has been sent.
+CALL NOTES   /   Paste into a blank local document. Open a second draft beside it.
 
-Export one test slide
-Starting point: A duplicate deck with the chosen slide selected and an empty local test folder.
-Prompt: Export the current slide as a PNG to [local test folder] and name it skydive-test.png. Show me the format, location, and filename before you confirm the export. If the app can only export the entire deck or the filename already exists, stop and tell me what you found.
-Check: Open the resulting PNG and compare it with the selected slide. The test folder should contain one new file.
+Pine Studio wants a pilot for 12 designers. Ana will send the sample deck by Friday. We agreed to use mock data. A Monday kickoff might work if IT signs off. Nobody has agreed to ask IT yet.
+
+OFFER   /   Paste into a blank local document. Treat it as a landing page draft.
+
+Headline: Start a 14-day trial. Button: Try for free. FAQ: We charge $29 on day 8 unless you cancel. Terms: Your first seven days are free.
+
+QUICK INDEX
+
+01 to 03   Spreadsheets
+
+04 to 06   Client calls
+
+07 to 09   Sales follow-up
+
+10 to 12   Product demos
+
+13 to 15   Slides & charts
+
+16 to 18   Photos & design
+
+19 to 21   Video & captions
+
+22 to 24   Website review
+
+25 to 27   Customer support
+
+28 to 30   Files & handoffs
+
+========     SPREADSHEETS     ========
+
+01   Find the paid total
+
+Paste the Orders sample into a blank sheet at A1.
+
+PROMPT
+Only use the sample sheet. In E2, calculate the sum of Amount for rows marked Paid. Use a formula that refers to the original cells. Leave A1 through C6 alone. Show me the formula and stop.
+
+CHECK
+You should see $240. If you see $330, check whether Pending slipped in.
+
+02   Flag repeat orders
+
+On a fresh copy, paste the A03 row again in row 7.
+
+PROMPT
+In this copy, add a Repeat column next to Amount. Flag every row whose order ID appears more than once. Keep both copies and the original row order. Show me which IDs need review.
+
+CHECK
+Both A03 rows should be flagged. A duplicate ID alone can’t tell you which row to remove.
+
+03   Make a CSV readable
+
+Open the sample in a new spreadsheet workbook.
+
+PROMPT
+On this sheet, freeze the header, fit the columns and format Amount as dollars. Keep every value and row in place. Add a formula in C7 for the total of all five amounts. Leave the workbook open.
+
+CHECK
+C7 should read $365. This includes every status. Save as a workbook if you want to keep the formatting.
+
+========     CLIENT CALLS     ========
+
+04   Write the handoff
+
+Open the sample call notes and a blank draft.
+
+PROMPT
+Work in the blank draft only. Pull out decisions, next steps and open questions from the visible notes. Give each next step an owner and due date when stated. Write TBD for gaps. Leave the draft open.
+
+CHECK
+Ana owns the deck by Friday. The IT request has no owner. Monday stays tentative.
+
+05   Build the next agenda
+
+Keep the call notes beside a fresh document.
+
+PROMPT
+Use the visible notes to draft a 15-minute agenda in the blank document. Put the biggest blocker first. Give each item a time budget and a decision we need by the end. Leave the calendar alone.
+
+CHECK
+The times add up to 15 minutes. Someone needs to take the IT question before kickoff can be confirmed.
+
+06   Check a recap for drift
+
+Beside the notes, type “IT approved a Monday launch.”
+
+PROMPT
+Compare this recap with the source notes on screen. Point out each claim the notes don’t support. Show me a corrected sentence in the overlay. Leave both documents alone.
+
+CHECK
+The correction should make Monday conditional and keep IT approval open. A pilot also differs from a launch.
+
+========     SALES FOLLOW-UP     ========
+
+07   Draft the follow-up
+
+Use the sample call notes beside an empty local draft.
+
+PROMPT
+Write a follow-up under 70 words in this blank draft. Name the agreed action and its owner. End with one question that would unblock the pilot. Stay in this document and leave sending to me.
+
+CHECK
+Look for Ana, the Friday deck and a question about IT. Cut any promise to start Monday.
+
+08   Scope a small pilot
+
+Open the same notes and a blank page.
+
+PROMPT
+In the blank page, make a two-column table. Put agreed pilot details on the left and decisions we still need on the right. Treat price, timing and success criteria as unknown unless the notes settle them.
+
+CHECK
+12 designers and mock data belong on the left. The price and a firm start date stay on the right.
+
+09   Choose a demo angle
+
+Open anonymized discovery notes beside a scratch file.
+
+PROMPT
+In the scratch file, pair each customer problem with a short quote from these notes. Suggest one screen I could show for the strongest problem. Label the screen as a suggestion. Stop if the notes give no problem.
+
+CHECK
+Find the exact quote in the notes. A requested feature alone may tell you very little about the problem.
+
+========     PRODUCT DEMOS     ========
+
+10   Teach me one control
+
+Select a chart in a duplicate presentation.
+
+PROMPT
+Point to the control that changes this chart’s type. Keep the chart as it is. Wait for me to open the menu, then show me how to get back to this slide without applying a change.
+
+CHECK
+Close the menu and try to find it again unaided. The chart should look exactly as it did.
+
+11   Plan a screen recording
+
+Show a product demo with fictional data and a draft.
+
+PROMPT
+In the draft, map a 20-second recording of the visible feature. Give me an opening screen, the single click to show and the result to hold on. Mark anything you can’t see as unverified. Leave the app alone.
+
+CHECK
+Run through the click yourself. Replace any proposed result the product doesn’t actually show.
+
+12   Clean up the demo frame
+
+Show the practice window at recording size.
+
+PROMPT
+Look only at this frame. Point out distractions around the main task, one at a time. Start with anything that could expose a name or account. Don’t repeat private text or change settings. Wait after each flag.
+
+CHECK
+Inspect the edges, tab names and menu bar yourself. Record a few seconds and replay before filming.
+
+========     SLIDES & CHARTS     ========
+
+13   Fix a chart on a slide
+
+Select an editable chart with a legend in a duplicate deck.
+
+PROMPT
+On the current slide only, switch this chart to horizontal bars and move the legend below it. Keep the source data, category labels and units. If the chart is a flat image, stop. Show me the result.
+
+CHECK
+Match the largest and smallest bars to the original values. Check that no category label got cut off.
+
+14   Give a slide one point
+
+Select a dense slide in a copy of your deck.
+
+PROMPT
+On a new duplicate of this slide, use a headline that states the main finding. Keep the source line and units visible. Move the supporting paragraph into speaker notes. Stop if notes aren’t available.
+
+CHECK
+Compare the headline with the chart. A rise in signups says nothing by itself about paid conversions.
+
+15   Line up comparison cards
+
+Select three feature cards on a copied slide.
+
+PROMPT
+On this slide, align only the three selected groups along their top edges. Space them evenly between the current left and right edges. Leave the text and the group sizes intact. Stop if fewer than three are selected.
+
+CHECK
+Compare both outer edges with the original. Zoom out and check the gaps between cards.
+
+========     PHOTOS & DESIGN     ========
+
+16   Learn a layer mask
+
+Choose a layer in a practice image with several layers.
+
+PROMPT
+Show me where to add a mask to the selected layer. Use an on-screen pointer and let me click. Then help me tell which thumbnail is the mask before I paint anything. Leave the pixels alone.
+
+CHECK
+The new thumbnail sits beside the correct layer. Click the mask thumbnail yourself before using a brush.
+
+17   Compare two crops
+
+Open two copies of a product photo in a photo editor.
+
+PROMPT
+Use the two copies only. Preview a square crop on one and a vertical four-by-five crop on the other. Keep the whole product and its shadow in view. Pause before applying either crop. If needed, show one at a time.
+
+CHECK
+Check the corners and the shadow at thumbnail size. A tight crop can make the product look clipped.
+
+18   Make room for a headline
+
+Open a duplicate banner with an editable text layer.
+
+PROMPT
+On this copy, move the headline into the empty area beside the subject. Keep the type size and wording. Break the line at a natural pause. Leave the image layer untouched and show the preview.
+
+CHECK
+Read it at phone width. The text should clear the subject and the outer edge without shrinking.
+
+========     VIDEO & CAPTIONS     ========
+
+19   Find a caption typo
+
+Open a short caption track beside the approved script.
+
+PROMPT
+Compare the visible captions with the script. Flag mismatched names, numbers and units in a scratch note with their visible timestamps. Leave the track unchanged. Write “time unknown” if the time is hidden.
+
+CHECK
+Play each flagged line. Use the recorded audio to settle any difference between the script and the take.
+
+20   Check a vertical crop
+
+Park a copy of the edit on a frame with a moving subject.
+
+PROMPT
+Preview a vertical nine-by-sixteen crop on this duplicate. Keep the speaker’s face and the control they point to visible. If they can’t both fit, show me where the frame cuts one off. Pause before applying.
+
+CHECK
+Scrub the beginning, middle and end yourself. A crop that works on one frame can lose the cursor later.
+
+21   Build an edit list
+
+Show a timecoded transcript beside an empty document.
+
+PROMPT
+In the document, list three candidate clips from the visible transcript. Give each the exact first and last words, available timecodes and a reason to keep it. Leave the timeline alone. Flag any missing context.
+
+CHECK
+Listen through each beginning and ending. Preserve word edges and any qualification that changes the claim.
+
+========     WEBSITE REVIEW     ========
+
+22   Catch a pricing conflict
+
+Open the Offer sample.
+
+PROMPT
+Read the offer on screen without editing. Quote each line that sets a trial length or first charge date. Point out conflicts. Give me one question for the owner before I publish. Don’t choose the policy.
+
+CHECK
+The headline says 14 days. The terms give seven free days and the FAQ charges on day eight.
+
+23   Check the mobile layout
+
+Open a local page preview at phone width.
+
+PROMPT
+Inspect this preview without clicking. Point to the first clipped line, overlapping button or sideways overflow you can see. Tell me what the visitor loses. If everything visible fits, say how much you checked.
+
+CHECK
+Scroll through the rest yourself. Check the narrowest screen you support and a larger text size.
+
+24   Trace a signup promise
+
+Open the signup page and a sample welcome message.
+
+PROMPT
+Read only these two windows. In the overlay, pair each benefit promised on the page with the welcome line that tells me how to get it. Flag missing steps. Leave the form empty and both windows unchanged.
+
+CHECK
+Try to locate the promised download yourself. A button labelled “Get started” might lead somewhere else.
+
+========     CUSTOMER SUPPORT     ========
+
+25   Turn a bug into steps
+
+Show a redacted bug report beside a blank document.
+
+PROMPT
+Write a bug report in the document. Separate the starting state, steps, expected result and observed result. Quote the error exactly. Mark anything the report doesn’t establish as unknown. Don’t run the steps.
+
+CHECK
+Check the order of events and the error text. A guess about the cause belongs outside the reproduction steps.
+
+26   Answer from policy
+
+Show a fictional support question and the approved policy.
+
+PROMPT
+Draft a reply in a blank local note using only the policy on screen. Quote the clause you relied on below the draft. If a needed detail is missing, ask for it. Leave all account actions and sending to me.
+
+CHECK
+Match the clause word for word. Check whether an exception or date changes the answer before using it.
+
+27   Group repeat issues
+
+Open five anonymized tickets numbered 1 to 5 and a note.
+
+PROMPT
+Group these tickets by the user’s blocked task in the blank note. Assign each ID to one primary group. Include the count and one short quote for each group. Keep one-offs separate. Leave the tickets untouched.
+
+CHECK
+Counts total five and each ID appears once. Check whether two similar complaints actually block different tasks.
+
+========     FILES & HANDOFFS     ========
+
+28   Export just one slide
+
+Select one slide in a copy. Open an empty local folder.
+
+PROMPT
+Prepare a PNG export of only this slide to the empty practice folder as demo-slide.png. Show me the format, destination and name before saving. Stop for my approval. If the app only exports the full deck, cancel.
+
+CHECK
+After you approve, open the file. Check that the folder has one new PNG and the slide is the one you chose.
+
+29   Rehearse a batch rename
+
+Show a folder with sample files and a blank note.
+
+PROMPT
+In the note, make a preview table of the visible filenames and proposed names using project, sequence number and original extension. Flag collisions and missing numbers. Leave every file where it is, with its current name.
+
+CHECK
+Match one proposed name back to its original. Check extensions and repeated names before any manual rename.
+
+30   Check a delivery folder
+
+Show a sample folder beside a brief listing deliverables.
+
+PROMPT
+Compare the visible files with the brief. In a blank note, list matches, missing items and possible old versions. Compare names and extensions only. Flag anything that needs opening. Leave sharing and uploads to me.
+
+CHECK
+Open the final files yourself. A file called final.pdf can still contain last week’s numbers.
