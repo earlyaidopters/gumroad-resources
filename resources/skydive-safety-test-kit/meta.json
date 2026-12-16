@@ -15,7 +15,7 @@
       "file": "Skydive-Safety-Test-Kit-Guide.pdf",
       "source_revision": "ae828b620afe97dcd9ddaa949e720f06a2177fc7e27fd82905e0a1754e231e84",
       "expected_bytes": 917846,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 917846,
       "source_sha256": "d9275b71b9fed417c34d37259e450780baed23ca6b781143a9f0a69dd8de0c42",
       "local_sha256": "d9275b71b9fed417c34d37259e450780baed23ca6b781143a9f0a69dd8de0c42"
@@ -24,7 +24,7 @@
       "file": "Skydive-Safety-Test-Kit.zip",
       "source_revision": "148200fe56a6f796fa472ea5fa199424ca8472f36bcd521ef336fdaff44e287c",
       "expected_bytes": 37461,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 37461,
       "source_sha256": "aa0d9959ecd69f3a1d9de2c9d63c78996e5fddd2b6a3cbac3c0c802b2d415dbc",
       "local_sha256": "aa0d9959ecd69f3a1d9de2c9d63c78996e5fddd2b6a3cbac3c0c802b2d415dbc",
