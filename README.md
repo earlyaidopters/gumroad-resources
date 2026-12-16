@@ -2,7 +2,7 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**218 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**220 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
 [**Last verified sync: December 15, 2026 at 09:28 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/49701452985) · 218/218 published resources accounted for; 400 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
@@ -15,7 +15,8 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-| <a href="https://markkashef.gumroad.com/l/sf-ig-skydive-first-session"><img src="https://public-files.gumroad.com/jjwdzjk3xx7u4dt6wmoze4xuj5oi" width="200"></a> | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
+|  | [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
+|  | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | <a href="https://youtu.be/wsxJLO6EjN4"><img src="https://i.ytimg.com/vi/wsxJLO6EjN4/maxresdefault.jpg" width="200"></a> | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
 | <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
@@ -24,7 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 | <a href="https://youtu.be/nOk4XbwZvwE"><img src="https://i.ytimg.com/vi/nOk4XbwZvwE/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit](resources/google-colab-offload-kit/) | [▶ Watch](https://youtu.be/nOk4XbwZvwE) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit) |
 |  | [Build One Website Preview Worth Showing](resources/build-one-website-preview-worth-showing/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-rebuild-website-preview) |
 |  | [Turn a Spare Android Into a Desk Panel](resources/turn-a-spare-android-into-a-desk-panel/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-phonebox-setup) |
-|  | [Wi-Fi Troubleshooting Prompt](resources/wi-fi-troubleshooting-prompt/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-wifi-troubleshooting) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (88)
+- [Other](#other) (90)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | Before handing OpenAI Skydive (or any desktop control AI agent) a live feed of your screen and a virtual mouse, run it through harmless local tests… | - | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
 | [Skydive First Session](resources/skydive-first-session/) | Try one job on your Mac and check the result before handing Skydive a bigger task. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | Try the same experiment I ran I gave three AIs the same small model and asked them to change how it writes. | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | Run one Claude Code task with Sonnet doing the work and Opus available for a second opinion. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
@@ -282,15 +283,7 @@ The newest resources with their videos. Updates automatically on every sync.
 | [Custom GPT Pinecone Power Pack](resources/custom-gpt-pinecone-power-pack/) | Revolutionize your AI document interactions with this comprehensive Pinecone Assistant toolkit. | - | [Gumroad](https://markkashef.gumroad.com/l/pineconeassistant) |
 | [OpenAI Zero-to-Hero Guides (Slides + 43 Sample Prompts)](resources/openai-zero-to-hero-guides-slides-43-sample-prompts/) | What's Included: 1. | - | [Gumroad](https://markkashef.gumroad.com/l/o1zerotohero) |
 | [Mermaid Cheat Sheet (with 43 sample flowcharts + prompts)](resources/mermaid-cheat-sheet-with-43-sample-flowcharts-prompts/) | What's Included? | - | [Gumroad](https://markkashef.gumroad.com/l/mermaidcheatsheet) |
-
-<details>
-<summary>Archived resources</summary>
-
-| Resource | What it is | Video | Get it |
-|---|---|---|---|
 | [Claude Connectors Setup Guide](resources/claude-connectors-setup-guide/) | Set up the five Claude connections from the video in one guided session. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-connectors-setup) |
-
-</details>
 
 ---
 _Grouped by topic (from the Skool YouTube Resources classroom), newest-first within each. Managed by `.github/workflows/sync.yml`._

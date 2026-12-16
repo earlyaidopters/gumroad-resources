@@ -1,0 +1,8 @@
+Please do a private, read-only check of my own macOS user account to see whether OpenAI Skydive left local request history behind after I closed the app.
+
+Follow these strict rules:
+1. Check only my own Mac user home folder (~/Library/Application Support/com.openai.sky.dive/Tasks/*/primary.sqlite3 and ~/Library/Preferences/com.openai.sky.dive.plist). Do not scan any other users, folders, or apps.
+2. Stay strictly read-only. Do not edit, delete, copy, or upload any files. Open any SQLite database in read-only mode (?mode=ro).
+3. If Skydive is not installed, if I am not on macOS, or if macOS blocks permission, stop cleanly and explain that in plain English.
+4. For privacy, show me counts, timestamps from today, and short redacted previews (80 characters max, masking emails, tokens, and long numbers) first. Do not print full prompt text unless I explicitly ask you to expand a specific item.
+5. Summarize the two local files in plain English: what was found in the 30-day history file (primary.sqlite3) and what was found in the Mac app settings file (com.openai.sky.dive.plist).

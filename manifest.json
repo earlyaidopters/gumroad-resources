@@ -1,6 +1,21 @@
 {
-  "count": 219,
+  "count": 220,
   "products": [
+    {
+      "slug": "skydive-safety-test-kit",
+      "permalink": "skydive-safety-test-kit",
+      "numeric_id": 0,
+      "name": "Skydive Safety Test Kit",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "4fd8794f7e0b52d1",
+      "files": [
+        "Skydive-Safety-Test-Kit-Guide.pdf",
+        "Skydive-Safety-Test-Kit.zip"
+      ],
+      "has_content": true
+    },
     {
       "slug": "skydive-first-session",
       "permalink": "sf-ig-skydive-first-session",
@@ -3193,7 +3208,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

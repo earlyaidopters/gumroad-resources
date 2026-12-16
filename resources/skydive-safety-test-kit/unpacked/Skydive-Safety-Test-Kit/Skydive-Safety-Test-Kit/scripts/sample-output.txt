@@ -1,0 +1,14 @@
+=== DEMO MODE (Harmless Mock Data Only - No Real Files Read) ===
+Window: 2026-12-15 through 2026-12-15 | Mode: redacted preview
+
+=== 1. Local History File (primary.sqlite3, observed 30-day retention) ===
+   1. [09:14 AM] Work through my Founder Ops Console from 01 to 18, scrolling down to the...
+   2. [09:22 AM] On my Handoff Console, complete only the Routine items R1 to R3, then...
+   3. [09:35 AM] Send test reminder to [REDACTED_EMAIL] with token=[REDACTED]
+
+=== 2. Mac App Settings File (com.openai.sky.dive.plist, no expiry date observed) ===
+  Total saved launcher entries (mock): 2 (showing up to last 5)
+  - Open Founder Ops Console and check item 01
+  - Summarize items 01 to 15 on Handoff Console without clicking them
+
+Tip: Run ./show_today_requests.sh without --demo on a Mac where Skydive is installed to inspect your own account read-only.

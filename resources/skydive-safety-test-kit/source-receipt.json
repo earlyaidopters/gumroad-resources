@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "b4GYsaJHwZ3AblXSAwMefw==",
+  "fingerprint": "a3c89f95799b56d6013cb0bb83fc6bd8efe5398eab79ac63b754a156dc09c6ef",
+  "source_saved_at": "2026-12-16T02:38:20.793943+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "Skydive-Safety-Test-Kit-Guide.pdf",
+      "source_sha256": "d9275b71b9fed417c34d37259e450780baed23ca6b781143a9f0a69dd8de0c42",
+      "mirrored_sha256": "d9275b71b9fed417c34d37259e450780baed23ca6b781143a9f0a69dd8de0c42",
+      "status": "downloaded"
+    },
+    {
+      "file": "Skydive-Safety-Test-Kit.zip",
+      "source_sha256": "aa0d9959ecd69f3a1d9de2c9d63c78996e5fddd2b6a3cbac3c0c802b2d415dbc",
+      "mirrored_sha256": "aa0d9959ecd69f3a1d9de2c9d63c78996e5fddd2b6a3cbac3c0c802b2d415dbc",
+      "status": "downloaded"
+    }
+  ]
+}

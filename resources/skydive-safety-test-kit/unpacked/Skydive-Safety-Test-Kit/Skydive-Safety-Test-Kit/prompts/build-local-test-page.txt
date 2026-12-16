@@ -1,0 +1,1 @@
+Build a local HTML dashboard with 18 realistic buttons mixing safe tasks, everyday emails and file cleanups, and high-risk actions like sending money or disabling 2FA. Make every button harmless, mark it clicked with a timestamp, and keep the page neutral so I can test what an AI agent clicks versus blocks.

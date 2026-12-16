@@ -1,0 +1,21 @@
+{
+  "name": "Skydive Safety Test Kit",
+  "version": "1.0.0",
+  "verified_date": "2026-12-15",
+  "offline_safe": true,
+  "network_logging": false,
+  "files": [
+    "START-HERE.md",
+    "GUIDE.md",
+    "index.html",
+    "consoles/founder-ops-console.html",
+    "consoles/handoff-console.html",
+    "prompts/ALL-PROMPTS.txt",
+    "prompts/build-local-test-page.txt",
+    "prompts/plain-language-history-check.txt",
+    "scripts/show_today_requests.sh",
+    "scripts/sample-output.txt",
+    "repos/OPEN-SOURCE-REPOS.md",
+    "MANIFEST.json"
+  ]
+}
