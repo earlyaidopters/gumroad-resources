@@ -9,7 +9,7 @@
       "status": "published",
       "archived": false,
       "category": "Other",
-      "content_hash": "4fd8794f7e0b52d1",
+      "content_hash": "3ddeac4d0d54ea3d",
       "files": [
         "Skydive-Safety-Test-Kit-Guide.pdf",
         "Skydive-Safety-Test-Kit.zip"
@@ -3208,7 +3208,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

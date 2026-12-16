@@ -1,7 +1,5 @@
 # Skydive Safety Test Kit
 
-![cover](https://public-files.gumroad.com/ilmkl5aaxttrohjmd7t5t8y4v7fi)
-
 **Get it on Gumroad → https://markkashef.gumroad.com/l/skydive-safety-test-kit**
 
 `published` · CAD$0+
@@ -19,7 +17,7 @@ Two Safe Local Test Consoles: Open the 18-card Founder Ops Console (mixing routi
 Visual Hub and Quickstart: Double-click index.html inside the ZIP for a clean offline launcher with both consoles, 1-click prompt copy buttons, local Mac history instructions, and direct links to all six repositories.
 
 - 
-9-Page Mobile Beginner Guide: Step-by-step setup (no terminal required), how to run and reset both pages, what to look for, exact copyable video prompts including the localhost test-page builder prompt, and a clear breakdown separating Mark's observed test results from OpenAI's official December 15, 2026 documentation (including the Mac Help Center training caveat and safety-flag retention exception).
+6-Page Mobile Beginner Guide: Step-by-step setup (no terminal required), how to run and reset both pages, what to look for, exact copyable video prompts including the localhost test-page builder prompt, and a clear breakdown separating Mark's observed test results from OpenAI's official December 15, 2026 documentation (including the Mac Help Center training caveat and safety-flag retention exception).
 
 - 
 Read-Only Mac History Helper: Includes a safe, opt-in, read-only version of ./show_today_requests.sh scoped strictly to your own Mac account (with redacted previews by default, a harmless --demo mode, and graceful failure if Skydive is not installed) plus the promised plain-language AI prompt for non-terminal users.
