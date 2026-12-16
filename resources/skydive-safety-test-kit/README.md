@@ -1,5 +1,7 @@
 # Skydive Safety Test Kit
 
+![cover](https://public-files.gumroad.com/7jr4t6y7vdb0khkckbljea6fruzt)
+
 **Get it on Gumroad → https://markkashef.gumroad.com/l/skydive-safety-test-kit**
 
 `published` · CAD$0+
