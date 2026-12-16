@@ -5,7 +5,7 @@ Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in
 **219 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 16, 2026 at 10:30 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/49832935484) · 219/219 published resources accounted for; 402 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 16, 2026 at 11:30 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/49846301667) · 219/219 published resources accounted for; 402 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,7 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-| <a href="https://markkashef.gumroad.com/l/skydive-safety-test-kit"><img src="https://public-files.gumroad.com/7jr4t6y7vdb0khkckbljea6fruzt" width="200"></a> | [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
+| <a href="https://youtu.be/PHURcA-M8a8"><img src="https://i.ytimg.com/vi/PHURcA-M8a8/maxresdefault.jpg" width="200"></a> | [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | [▶ Watch](https://youtu.be/PHURcA-M8a8) | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
 | <a href="https://markkashef.gumroad.com/l/sf-ig-skydive-first-session"><img src="https://public-files.gumroad.com/jjwdzjk3xx7u4dt6wmoze4xuj5oi" width="200"></a> | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | <a href="https://youtu.be/wsxJLO6EjN4"><img src="https://i.ytimg.com/vi/wsxJLO6EjN4/maxresdefault.jpg" width="200"></a> | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
@@ -194,7 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
-| [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | Before handing OpenAI Skydive (or any desktop control AI agent) a live feed of your screen and a virtual mouse, run it through harmless local tests… | - | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
+| [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | Before handing OpenAI Skydive (or any desktop control AI agent) a live feed of your screen and a virtual mouse, run it through harmless local tests… | [▶ Watch](https://youtu.be/PHURcA-M8a8) | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
 | [Skydive First Session](resources/skydive-first-session/) | Try one job on your Mac and check the result before handing Skydive a bigger task. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | Try the same experiment I ran I gave three AIs the same small model and asked them to change how it writes. | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | Run one Claude Code task with Sonnet doing the work and Opus available for a second opinion. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |

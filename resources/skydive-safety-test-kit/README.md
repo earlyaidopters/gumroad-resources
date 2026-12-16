@@ -1,6 +1,8 @@
 # Skydive Safety Test Kit
 
-![cover](https://public-files.gumroad.com/7jr4t6y7vdb0khkckbljea6fruzt)
+[![watch on YouTube](https://i.ytimg.com/vi/PHURcA-M8a8/maxresdefault.jpg)](https://youtu.be/PHURcA-M8a8)
+
+**▶ Watch the video → https://youtu.be/PHURcA-M8a8**
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/skydive-safety-test-kit**
 

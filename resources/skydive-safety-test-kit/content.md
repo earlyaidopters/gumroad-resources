@@ -1,5 +1,5 @@
 # Skydive Safety Test Kit
-## Start Here (2-Minute Local Setup)
+## **Start Here (2-Minute Local Setup)**
 
 1. Open **Skydive-Safety-Test-Kit-Guide.pdf** for the illustrated 6-page mobile field guide (quickstart, exact video prompts, Mac history helper, OpenAI official caveats, and repo map).
 2. Unzip **Skydive-Safety-Test-Kit.zip** and double-click **index.html** to launch the offline visual command hub with both harmless consoles (Founder Ops + Handoff), 1-click Reset buttons, and zero network logging.
@@ -92,9 +92,9 @@ Cross-platform voice and text desktop agent for macOS, Windows, and Linux with l
 
 ## Official OpenAI Sources (Verified Dec 15, 2026)
 
-- Launch Post & safety-flag retention exception: [Meet Skydive (openai.com)](https://openai.com/index/meet-skydive/)
-- Mac Help Center training policy & ChatGPT/Codex caveat: [Using Skydive on your Mac](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)
-- Deployment Safety Report (external comms & Table 17 red team): [GPT-6.1 Terra / Skydive Safety Report](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive)
+- Launch Post & safety-flag retention exception: Meet Skydive (openai.com)
+- Mac Help Center training policy & ChatGPT/Codex caveat: Using Skydive on your Mac
+- Deployment Safety Report (external comms & Table 17 red team): GPT-6.1 Terra / Skydive Safety Report
 
 ---
 
