@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**221 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**220 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 17, 2026 at 08:34 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/50201866268) · 219/219 published resources accounted for; 402 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 17, 2026 at 09:31 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/50209676698) · 220/220 published resources accounted for; 404 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,9 +15,9 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
-|  | [Freefall \| Your first voice command](resources/freefall-your-first-voice-command/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-freefall-setup) |
+| <a href="https://markkashef.gumroad.com/l/sf-ig-freefall-setup"><img src="https://public-files.gumroad.com/h71b2oy6a9wguiwfatebjcu0iwwg" width="200"></a> | [Freefall \| Your first voice command](resources/freefall-your-first-voice-command/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-freefall-setup) |
 | <a href="https://youtu.be/PHURcA-M8a8"><img src="https://i.ytimg.com/vi/PHURcA-M8a8/maxresdefault.jpg" width="200"></a> | [Skydive Safety Test Kit](resources/skydive-safety-test-kit/) | [▶ Watch](https://youtu.be/PHURcA-M8a8) | [Gumroad](https://markkashef.gumroad.com/l/skydive-safety-test-kit) |
-|  | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
+| <a href="https://markkashef.gumroad.com/l/sf-ig-skydive-first-session"><img src="https://public-files.gumroad.com/jjwdzjk3xx7u4dt6wmoze4xuj5oi" width="200"></a> | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | <a href="https://youtu.be/wsxJLO6EjN4"><img src="https://i.ytimg.com/vi/wsxJLO6EjN4/maxresdefault.jpg" width="200"></a> | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
 | <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (91)
+- [Other](#other) (90)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -284,7 +284,15 @@ The newest resources with their videos. Updates automatically on every sync.
 | [Custom GPT Pinecone Power Pack](resources/custom-gpt-pinecone-power-pack/) | Revolutionize your AI document interactions with this comprehensive Pinecone Assistant toolkit. | - | [Gumroad](https://markkashef.gumroad.com/l/pineconeassistant) |
 | [OpenAI Zero-to-Hero Guides (Slides + 43 Sample Prompts)](resources/openai-zero-to-hero-guides-slides-43-sample-prompts/) | What's Included: 1. | - | [Gumroad](https://markkashef.gumroad.com/l/o1zerotohero) |
 | [Mermaid Cheat Sheet (with 43 sample flowcharts + prompts)](resources/mermaid-cheat-sheet-with-43-sample-flowcharts-prompts/) | What's Included? | - | [Gumroad](https://markkashef.gumroad.com/l/mermaidcheatsheet) |
+
+<details>
+<summary>Archived resources</summary>
+
+| Resource | What it is | Video | Get it |
+|---|---|---|---|
 | [Claude Connectors Setup Guide](resources/claude-connectors-setup-guide/) | Set up the five Claude connections from the video in one guided session. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-connectors-setup) |
+
+</details>
 
 ---
 _Grouped by topic (from the Skool YouTube Resources classroom), newest-first within each. Managed by `.github/workflows/sync.yml`._

@@ -15,7 +15,7 @@
       "file": "Freefall-Quick-Start.pdf",
       "source_revision": "fdf719f2a2a94a7c077f9209644832f84035a325632346285175bf2cd197a0cb",
       "expected_bytes": 157952,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 157952,
       "source_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a",
       "local_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a"
@@ -24,7 +24,7 @@
       "file": "Freefall-Desk-Card.txt",
       "source_revision": "491cc0ab2e59f76740aa640a020ae34985c5b0be153a229b4fc008ed1951ebd4",
       "expected_bytes": 1924,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 1924,
       "source_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3",
       "local_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3"
