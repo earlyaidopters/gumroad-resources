@@ -1,6 +1,21 @@
 {
-  "count": 221,
+  "count": 222,
   "products": [
+    {
+      "slug": "your-first-google-cloud-gpu-the-300-credit-guide",
+      "permalink": "sf-ig-google-cloud-300",
+      "numeric_id": 0,
+      "name": "Your First Google Cloud GPU | The $300 Credit Guide",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "55607d2ca4a4c5b8",
+      "files": [
+        "Google-Cloud-300-GPU-Guide.pdf",
+        "GPU-Run-Card.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "freefall-your-first-voice-command",
       "permalink": "sf-ig-freefall-setup",
@@ -3223,7 +3238,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

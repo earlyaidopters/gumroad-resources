@@ -1,0 +1,33 @@
+YOUR FIRST GOOGLE CLOUD GPU   /   MARK KASHEF
+
+Fill this in before you click Create. Keep it local.
+
+[ ] My credit is visible and covers the services I plan to use.
+    Remaining __________   Expires __________   Currency ______
+[ ] I accept charges outside my credit. Otherwise I stop here.
+[ ] My budget covers this project. I receive the alerts.
+[ ] I checked global GPU quota and regional L4 quota.
+[ ] I checked the full VM estimate, including the GPU.
+    Hourly estimate ______ x hours ______ + disk, transfer and extras ______
+    Example only. At $2/hour, 15 minutes costs about $0.50 before extras.
+[ ] I set a one-hour stop and a separate reminder on my phone.
+[ ] I saved my output, stopped the VM and checked for leftover disks,
+    snapshots and reserved addresses. I'll review Billing again tomorrow.
+
+IF YOU GET STUCK
+
+Quota exceeded? Check the precise resource and region in the error.
+Out of capacity? Quota can't reserve hardware. Try another supported zone
+in that region or wait. Confirm the first VM didn't start before retrying.
+nvidia-smi missing? Check the image and driver guide on page 3.
+Stop the VM while you troubleshoot if you don't need it running.
+
+PASTE INTO GEMINI OR CLAUDE FOR A SECOND OPINION
+
+Help me check one Google Cloud GPU test. Explain one step at a time.
+Don't run commands, create anything or change my account. Ask me for
+the region, GPU, time limit, estimated VM cost and credit expiry. Use
+rounded numbers. Never ask for keys, IDs, billing details or screenshots.
+Point out missing costs, quota issues and anything the estimate leaves out.
+Show how to confirm the VM stopped and find leftover billable resources.
+If coverage is uncertain, tell me what to check in Billing before I start.

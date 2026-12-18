@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "Dnh1g79X8948C7smLg_RuQ==",
+  "fingerprint": "78686927e8e030fc77d15a70b76691652715f13af7d6514d90d7eb8bcef18af9",
+  "source_saved_at": "2026-12-18T21:22:04.828457+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "Google-Cloud-300-GPU-Guide.pdf",
+      "source_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0",
+      "mirrored_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0",
+      "status": "downloaded"
+    },
+    {
+      "file": "GPU-Run-Card.txt",
+      "source_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3",
+      "mirrored_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3",
+      "status": "downloaded"
+    }
+  ]
+}

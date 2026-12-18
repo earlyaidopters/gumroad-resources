@@ -1,0 +1,34 @@
+{
+  "name": "Your First Google Cloud GPU | The $300 Credit Guide",
+  "external_id": "Dnh1g79X8948C7smLg_RuQ==",
+  "permalink": "sf-ig-google-cloud-300",
+  "unique_permalink": "sf-ig-google-cloud-300",
+  "custom_permalink": "sf-ig-google-cloud-300",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-google-cloud-300",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Check your Google Cloud credit and set a stop timer before you rent your first NVIDIA GPU.\n\nThe three-page guide walks you through the $300 trial offer, billing alerts, GPU quota and a one-hour L4 test. Use the run card to estimate costs and check what’s still billing afterward.\n\nFree PDF and text checklist. GPU access requires paid billing. Uncovered usage can cost you money.",
+  "files": [
+    {
+      "file": "Google-Cloud-300-GPU-Guide.pdf",
+      "source_revision": "a299af419093eb16cefac4fa77640985cd401e5633aeaae67f1dc608d4acae88",
+      "expected_bytes": 75741,
+      "status": "downloaded",
+      "bytes": 75741,
+      "source_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0",
+      "local_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0"
+    },
+    {
+      "file": "GPU-Run-Card.txt",
+      "source_revision": "1845b5355d0f820196e7fe2be1673c425c2a75b664f384f52a46ff33a9693f7f",
+      "expected_bytes": 1738,
+      "status": "downloaded",
+      "bytes": 1738,
+      "source_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3",
+      "local_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3"
+    }
+  ],
+  "has_rich_content": true
+}
