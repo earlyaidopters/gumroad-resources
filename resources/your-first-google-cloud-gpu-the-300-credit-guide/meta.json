@@ -15,7 +15,7 @@
       "file": "Google-Cloud-300-GPU-Guide.pdf",
       "source_revision": "a299af419093eb16cefac4fa77640985cd401e5633aeaae67f1dc608d4acae88",
       "expected_bytes": 75741,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 75741,
       "source_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0",
       "local_sha256": "5c29dde9f6a7335052641ee2dd280aae5a2b6616a16feda45a3e84882b9d8df0"
@@ -24,7 +24,7 @@
       "file": "GPU-Run-Card.txt",
       "source_revision": "1845b5355d0f820196e7fe2be1673c425c2a75b664f384f52a46ff33a9693f7f",
       "expected_bytes": 1738,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 1738,
       "source_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3",
       "local_sha256": "053c9958ed2335fa394daccdcaebbf3b5d548bfc25b5a0cd80a1a74a938400a3"
