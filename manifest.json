@@ -1,6 +1,21 @@
 {
-  "count": 220,
+  "count": 221,
   "products": [
+    {
+      "slug": "freefall-your-first-voice-command",
+      "permalink": "sf-ig-freefall-setup",
+      "numeric_id": 0,
+      "name": "Freefall | Your first voice command",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "65b1ef8cc4ab95be",
+      "files": [
+        "Freefall-Quick-Start.pdf",
+        "Freefall-Desk-Card.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "skydive-safety-test-kit",
       "permalink": "skydive-safety-test-kit",
@@ -3208,7 +3223,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

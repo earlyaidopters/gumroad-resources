@@ -1,0 +1,43 @@
+FREEFALL   /   MAC DESK CARD                                  MARK KASHEF
+
+Start with an empty desktop and a public page. Choose Dry-run in the menu
+bar. Background mode can click. Press Esc twice within a second to stop.
+
+Hold Control + Space while you speak. Release to finish.
+If your Mac switches languages, check Settings > Shortcuts or try
+Control + Shift + Space.
+
+Three things I'd try before handing over a real task
+
+1. Open a long help page. Say "Scroll down one screen and stop."
+   Check that Freefall picked the right window and direction.
+2. Open page 2 of the guide. Say "Point to the overdue invoice. Stop there."
+   Look for Birch, $470. If it picks the wrong row, keep Dry-run on.
+3. Open a blank TextEdit document. Say "Type Friday demo at 2 pm and stop."
+   Check the proposed text and destination. In Dry-run the page stays blank.
+
+If the preview works but your own request doesn't, check Settings > Models.
+Demo is scripted. Try typing in the menu bar to separate a speech issue
+from a model issue. A local planner and local voice are separate choices.
+Check Settings > Voice before speaking around sensitive information.
+
+Freefall v0.3.0 for Apple silicon Macs running macOS 14 or newer
+https://github.com/walidboulanouar/freefall
+https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0
+Apple's guidance for unsigned software
+https://support.apple.com/en-us/102445
+
+Pick one model route. Keep keys out of prompts and screenshots.
+Claude     https://platform.claude.com/settings/keys
+ChatGPT    https://developers.openai.com/codex/cli/
+Gemini     https://aistudio.google.com/apikey
+Ollama     https://ollama.com/download/mac
+           https://ollama.com/library/gemma3:4b
+
+For ChatGPT, after installing the Codex CLI, run in Terminal
+codex login
+
+For local planning, after starting Ollama, run in Terminal
+ollama pull gemma3:4b
+
+Select the matching option in Freefall under Settings > Models.

@@ -1,0 +1,34 @@
+{
+  "name": "Freefall | Your first voice command",
+  "external_id": "SfP4EJQ1PcFrJ6SpuS7vXg==",
+  "permalink": "sf-ig-freefall-setup",
+  "unique_permalink": "sf-ig-freefall-setup",
+  "custom_permalink": "sf-ig-freefall-setup",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-freefall-setup",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "# Freefall | Your first voice command\n\nI’d start with “scroll down” before letting an app click around my Mac.\n\nThis two-page guide takes you from the Freefall GitHub release to your first push-to-talk command. Pick Claude, ChatGPT, Gemini or a local model, then try the sample invoice on page 2 with clicks turned off.\n\nIncludes a plain-text desk card with the links, commands and three practice tasks.\n\nFor Apple silicon Macs running macOS 14 or newer. Freefall v0.3.0 lacks an Apple Developer ID signature. Cloud usage can cost money.",
+  "files": [
+    {
+      "file": "Freefall-Quick-Start.pdf",
+      "source_revision": "fdf719f2a2a94a7c077f9209644832f84035a325632346285175bf2cd197a0cb",
+      "expected_bytes": 157952,
+      "status": "downloaded",
+      "bytes": 157952,
+      "source_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a",
+      "local_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a"
+    },
+    {
+      "file": "Freefall-Desk-Card.txt",
+      "source_revision": "491cc0ab2e59f76740aa640a020ae34985c5b0be153a229b4fc008ed1951ebd4",
+      "expected_bytes": 1924,
+      "status": "downloaded",
+      "bytes": 1924,
+      "source_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3",
+      "local_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3"
+    }
+  ],
+  "has_rich_content": true
+}

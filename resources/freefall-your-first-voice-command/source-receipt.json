@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "SfP4EJQ1PcFrJ6SpuS7vXg==",
+  "fingerprint": "5cf10528b81fa10a5684c68fb093b872ea26a7dbcf6659e2da6a8b2c2da79531",
+  "source_saved_at": "2026-12-18T02:28:30.868523+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "Freefall-Quick-Start.pdf",
+      "source_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a",
+      "mirrored_sha256": "883fce7df19ffce99a5c0cd107fc8e42bb450956c08463c0bc9cb9588ceb2d1a",
+      "status": "downloaded"
+    },
+    {
+      "file": "Freefall-Desk-Card.txt",
+      "source_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3",
+      "mirrored_sha256": "411b7d31834970bcbdc9dda6a07ede9bee400e1759713fc3e5519699648bb4b3",
+      "status": "downloaded"
+    }
+  ]
+}
