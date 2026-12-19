@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "product_id": "5mu20TJecLSDv_ftc31jiA==",
+  "fingerprint": "f764bdd452d13f1620a911a20f5a1476c5fbf7fa36477887ff5443ee92af9512",
+  "source_saved_at": "2026-12-19T20:48:59.841164+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "The-Reverse-Engineering-Mindset-Playbook.pdf",
+      "source_sha256": "27a34b4b3cf0699bf3cbea57e922b7cd56f89c885ee69f9a484e4f4914be94a9",
+      "mirrored_sha256": "27a34b4b3cf0699bf3cbea57e922b7cd56f89c885ee69f9a484e4f4914be94a9",
+      "status": "downloaded"
+    },
+    {
+      "file": "Hover-Setup-and-Voice-Quickstart.pdf",
+      "source_sha256": "c8c24881b90113cb5595d8e8336acc9939057437cc983ec92c4902145c72cfb0",
+      "mirrored_sha256": "c8c24881b90113cb5595d8e8336acc9939057437cc983ec92c4902145c72cfb0",
+      "status": "downloaded"
+    },
+    {
+      "file": "Hover-Source-v0.8.10.zip",
+      "source_sha256": "00fa2ec9c7acdfea13b8bdbbb67a12dbbf530a9d07a75d1e4f7df85034563752",
+      "mirrored_sha256": "00fa2ec9c7acdfea13b8bdbbb67a12dbbf530a9d07a75d1e4f7df85034563752",
+      "status": "downloaded"
+    },
+    {
+      "file": "Hover-Reverse-Engineering-Prompts.txt",
+      "source_sha256": "542a37ff6ae113655360d7f1e92bff8d4965dc945210096fdcc878359f915388",
+      "mirrored_sha256": "542a37ff6ae113655360d7f1e92bff8d4965dc945210096fdcc878359f915388",
+      "status": "downloaded"
+    }
+  ]
+}
