@@ -1,0 +1,29 @@
+# Build and runtime artifacts
+/node_modules/
+/dist/
+/release/
+/artifacts/
+/dependency-sources/
+**/target/
+**/gen/
+
+# Secrets and local state (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.log
+*.jsonl
+*.pem
+
+# Local caches and OS junk
+/.ruff_cache/
+.DS_Store
+*.app/
+*.zip
+*.dmg
+
+# Internal / private directories (never commit)
+/handoff/
+/production/
+/evidence/

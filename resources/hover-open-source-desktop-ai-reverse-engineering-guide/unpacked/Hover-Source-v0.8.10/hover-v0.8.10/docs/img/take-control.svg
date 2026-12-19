@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 302" width="1080" height="302" role="img" aria-labelledby="t d">
+  <title id="t">Take over on macOS</title>
+  <desc id="d">Move the mouse or type to pause. Press Escape twice in quick succession to stop Hover, including a live call.</desc>
+  <defs>
+    <path id="halo" d="M512 172C579 172 639 210 664 257C728 258 796 325 790 407C864 474 852 595 776 649C768 742 682 786 609 778C539 843 428 828 375 760C279 759 225 667 235 597C167 524 184 418 252 373C269 291 323 244 389 246C419 195 466 172 512 172Z" />
+    <filter id="shadow" x="-35%" y="-50%" width="170%" height="220%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#061855" flood-opacity=".28" />
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#102f75" flood-opacity=".12" />
+    </filter>
+    <linearGradient id="bg" x2="1" y2=".6">
+      <stop stop-color="#0a1838" />
+      <stop offset="1" stop-color="#173a73" />
+    </linearGradient>
+    <linearGradient id="key" x2=".3" y2="1">
+      <stop stop-color="white" />
+      <stop offset="1" stop-color="#c8dbfb" />
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#77a2dc" opacity=".32" />
+    </pattern>
+  </defs>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="1080" height="302" rx="26" fill="url(#bg)" stroke="none" />
+    <rect x="0" y="0" width="1080" height="302" rx="26" fill="url(#dots)" stroke="none" />
+    <g transform="translate(269 97)">
+      <rect x="-43" y="-53" width="86" height="115" rx="43" fill="#789bd4" stroke="none" filter="url(#shadow)" />
+      <rect x="-43" y="-55" width="86" height="111" rx="43" fill="url(#key)" stroke="white" stroke-width="2" />
+      <rect x="-5" y="-39" width="10" height="29" rx="5" fill="#588bdf" stroke="none" />
+      <path d="M-65 -26q-28 28 0 56m-15-69q-41 41 0 82M65-26q28 28 0 56M80-39q41 41 0 82" fill="none" stroke="#66cfff" stroke-linejoin="round" stroke-linecap="round" stroke-width="5" />
+    </g>
+    <path d="M540 47V255" fill="none" stroke="#476392" stroke-linejoin="round" stroke-linecap="round" stroke-width="1" />
+    <g transform="translate(732 97)">
+      <rect x="-48" y="-42" width="96" height="95" rx="19" fill="#829dcc" stroke="#a1beff" filter="url(#shadow)" />
+      <rect x="-48" y="-42" width="96" height="84" rx="19" fill="url(#key)" stroke="white" stroke-width="2" />
+      <text x="0" y="10" text-anchor="middle" fill="#10274e" font-size="28" font-weight="650" letter-spacing="-0.4">esc</text>
+    </g>
+    <g transform="translate(883 97)">
+      <rect x="-48" y="-42" width="96" height="95" rx="19" fill="#829dcc" stroke="#a1beff" filter="url(#shadow)" />
+      <rect x="-48" y="-42" width="96" height="84" rx="19" fill="url(#key)" stroke="white" stroke-width="2" />
+      <text x="0" y="10" text-anchor="middle" fill="#10274e" font-size="28" font-weight="650" letter-spacing="-0.4">esc</text>
+    </g>
+    <path d="M797 98h22m-8-8 8 8-8 8" fill="none" stroke="#8dcef9" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+    <text x="269" y="217" text-anchor="middle" fill="white" font-size="35" font-weight="700" letter-spacing="-1.2">Pause</text>
+    <text x="269" y="258" text-anchor="middle" fill="#c7dfff" font-size="25" font-weight="500" letter-spacing="-0.4">Move the mouse or type.</text>
+    <text x="810" y="217" text-anchor="middle" fill="white" font-size="35" font-weight="700" letter-spacing="-1.2">Stop everything</text>
+    <text x="810" y="258" text-anchor="middle" fill="#c7dfff" font-size="25" font-weight="500" letter-spacing="-0.4">Press Escape twice quickly.</text>
+  </g>
+</svg>

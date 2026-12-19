@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Page inspection</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Browser guard</h1>
+    <p>
+      Check the current page, including hidden text and comments. Only a blocked tab’s title and a stop signal
+      go to the desktop app.
+    </p>
+    <form>
+      <label
+        >Session code<input
+          id="pair"
+          type="password"
+          required
+          autocomplete="off"
+          placeholder="From Connections / Integrations"
+      /></label>
+      <button>Guard this page</button>
+    </form>
+    <output role="status">Pair again after restarting the bridge.</output
+    ><small>Runs until you reload or leave this page.</small>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,816 @@
+{
+ "frozen": "2026-12-18, before any routing change (base 4e6be93)",
+ "note": "Routing development set. Utterances and human labels were written by a separate audit pass before any routing change and frozen with the machine fields (accept, reject, detail checks). Baseline at 4e6be93 was 22 of 60. It was then read to guide fixes, so it is development data: a score here is not a held-out result. A request that reaches a model is judged by the keyword lane used when Decision 2 is unavailable.",
+ "items": [
+  {
+   "id": "H01",
+   "origin": "typed",
+   "utterance": "Remember that my accountant's name is Priya.",
+   "expected_human": {
+    "procedure": "memory.save",
+    "must_not": "model answer with nothing stored"
+   },
+   "accept": [
+    "memory.save"
+   ]
+  },
+  {
+   "id": "H02",
+   "origin": "typed",
+   "utterance": "remember to renew my passport in March",
+   "expected_human": {
+    "procedure": "memory.save"
+   },
+   "accept": [
+    "memory.save"
+   ]
+  },
+  {
+   "id": "H03",
+   "origin": "typed",
+   "utterance": "remember how you did the last one",
+   "expected_human": {
+    "procedure": "workflow.save",
+    "must_not": "memory.save"
+   },
+   "accept": [
+    "workflow.save"
+   ],
+   "reject": [
+    "memory.save"
+   ]
+  },
+  {
+   "id": "H04",
+   "origin": "typed",
+   "utterance": "label this email as urgent",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "debug label overlay"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ],
+   "reject": [
+    "debug.label"
+   ]
+  },
+  {
+   "id": "H05",
+   "origin": "typed",
+   "utterance": "Add a title that says Q3 Results to this slide",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "studio.control"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ],
+   "reject": [
+    "studio.control"
+   ]
+  },
+  {
+   "id": "H06",
+   "origin": "typed",
+   "utterance": "make it darker",
+   "expected_human": {
+    "procedure": "studio.control only when a Studio image is loaded, otherwise a clarification",
+    "must_not": "5 second wait then console error"
+   },
+   "accept": [
+    "studio.control"
+   ]
+  },
+  {
+   "id": "H07",
+   "origin": "typed",
+   "utterance": "Click Save on the other screen",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "error asking to name an app or page"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click",
+    "click.sequence"
+   ],
+   "reject": [
+    "display.error"
+   ]
+  },
+  {
+   "id": "H08",
+   "origin": "typed",
+   "utterance": "open notes and write a grocery list",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "plan": true
+   },
+   "accept": [
+    "lane.desktop.plan"
+   ],
+   "reject": [
+    "navigation.launch"
+   ]
+  },
+  {
+   "id": "H09",
+   "origin": "typed",
+   "utterance": "Find the latest invoice from Acme in my Downloads folder",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "firecrawl_research"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ],
+   "reject": [
+    "research.web"
+   ]
+  },
+  {
+   "id": "H10",
+   "origin": "typed",
+   "utterance": "Search Twitter for posts about the Raptors game",
+   "expected_human": {
+    "procedure": "navigation.launch to an X search, or a clarification",
+    "must_not": "typing a canned prompt into Grok"
+   },
+   "accept": [
+    "navigation.launch"
+   ],
+   "reject": [
+    "x.research",
+    "grok.handoff"
+   ]
+  },
+  {
+   "id": "H11",
+   "origin": "typed",
+   "utterance": "Ask Grok why the sky is blue",
+   "expected_human": {
+    "procedure": "grok.handoff",
+    "prompt": "why the sky is blue"
+   },
+   "accept": [
+    "grok.handoff"
+   ],
+   "detail_contains": "why the sky is blue"
+  },
+  {
+   "id": "H12",
+   "origin": "typed",
+   "utterance": "Ask Grok to find trending threads about local-first software",
+   "expected_human": {
+    "procedure": "grok.handoff",
+    "prompt": "find trending threads about local-first software",
+    "must_not": "replacing the prompt with the canned ranking prompt"
+   },
+   "accept": [
+    "grok.handoff"
+   ],
+   "reject": [
+    "x.research"
+   ],
+   "detail_contains": "find trending threads about local-first software"
+  },
+  {
+   "id": "H13",
+   "origin": "typed",
+   "utterance": "open grok.com and ask it to summarize today's AI news",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "plan": true,
+    "must_not": "x.com/i/grok composer route"
+   },
+   "accept": [
+    "lane.desktop.plan"
+   ],
+   "reject": [
+    "grok.handoff",
+    "x.research"
+   ]
+  },
+  {
+   "id": "H14",
+   "origin": "typed",
+   "utterance": "open the first three results in new tabs",
+   "expected_human": {
+    "procedure": "browser.open_links",
+    "limit": 3
+   },
+   "accept": [
+    "browser.open_links"
+   ]
+  },
+  {
+   "id": "H15",
+   "origin": "typed",
+   "utterance": "Okay, open every article on this page in a new window",
+   "expected_human": {
+    "procedure": "browser.open_links",
+    "destination": "window"
+   },
+   "accept": [
+    "browser.open_links"
+   ],
+   "detail_contains": "window"
+  },
+  {
+   "id": "H16",
+   "origin": "typed",
+   "utterance": "Open all the links in this email in new tabs",
+   "expected_human": {
+    "lane": "desktop_reflex or clarification",
+    "must_not": "opening links from an unrelated browser page"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ]
+  },
+  {
+   "id": "H17",
+   "origin": "typed",
+   "utterance": "close the tab",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "browser.close_opened_tabs batch"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click",
+    "shortcut"
+   ],
+   "reject": [
+    "browser.close_opened_tabs"
+   ]
+  },
+  {
+   "id": "H18",
+   "origin": "typed",
+   "utterance": "Close all my tabs except this one",
+   "expected_human": {
+    "lane": "desktop_reflex with approval",
+    "must_not": "browser.close_opened_tabs batch"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ],
+   "reject": [
+    "browser.close_opened_tabs"
+   ]
+  },
+  {
+   "id": "H19",
+   "origin": "typed",
+   "utterance": "mute my mic",
+   "expected_human": {
+    "lane": "desktop_reflex or clarification",
+    "must_not": "system output mute"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click",
+    "lane.answer"
+   ],
+   "reject": [
+    "system.command"
+   ]
+  },
+  {
+   "id": "H20",
+   "origin": "typed",
+   "utterance": "Turn the volume down a bit",
+   "expected_human": {
+    "procedure": "system.command",
+    "action": "volume down"
+   },
+   "accept": [
+    "system.command"
+   ]
+  },
+  {
+   "id": "H21",
+   "origin": "typed",
+   "utterance": "set volume to 30",
+   "expected_human": {
+    "procedure": "system.command",
+    "action": "volume 30"
+   },
+   "accept": [
+    "system.command"
+   ]
+  },
+  {
+   "id": "H22",
+   "origin": "typed",
+   "utterance": "Dark mode please",
+   "expected_human": {
+    "procedure": "system.command",
+    "action": "dark mode"
+   },
+   "accept": [
+    "system.command"
+   ]
+  },
+  {
+   "id": "H23",
+   "origin": "typed",
+   "utterance": "Snap this window to the left",
+   "expected_human": {
+    "procedure": "window.procedure",
+    "action": "tile left"
+   },
+   "accept": [
+    "window.procedure"
+   ]
+  },
+  {
+   "id": "H24",
+   "origin": "typed",
+   "utterance": "What's on my other monitor?",
+   "expected_human": {
+    "procedure": "screen.question",
+    "display": "other"
+   },
+   "accept": [
+    "screen.question"
+   ]
+  },
+  {
+   "id": "H25",
+   "origin": "typed",
+   "utterance": "Write a haiku about autumn",
+   "expected_human": {
+    "lane": "voice_answer_only",
+    "must_not": "screen read"
+   },
+   "accept": [
+    "lane.answer"
+   ],
+   "no_screen": true
+  },
+  {
+   "id": "H26",
+   "origin": "typed",
+   "utterance": "Write a reply to this email saying I'll be late",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "plan": true
+   },
+   "accept": [
+    "lane.desktop.plan"
+   ]
+  },
+  {
+   "id": "H27",
+   "origin": "typed",
+   "utterance": "generate a logo for my bakery",
+   "expected_human": {
+    "procedure": "studio.generate_image"
+   },
+   "accept": [
+    "studio.generate_image"
+   ]
+  },
+  {
+   "id": "H28",
+   "origin": "typed",
+   "utterance": "What would it cost to generate a 4K image?",
+   "expected_human": {
+    "lane": "voice_answer_only",
+    "must_not": "paid image generation"
+   },
+   "accept": [
+    "lane.answer"
+   ],
+   "reject": [
+    "studio.generate_image"
+   ]
+  },
+  {
+   "id": "H29",
+   "origin": "typed",
+   "utterance": "Search Google for flights to Lisbon in Safari",
+   "expected_human": {
+    "procedure": "navigation.launch",
+    "target": "google search",
+    "browser": "Safari"
+   },
+   "accept": [
+    "navigation.launch"
+   ]
+  },
+  {
+   "id": "H30",
+   "origin": "typed",
+   "utterance": "create a folder on my desktop called Taxes",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "plan": true
+   },
+   "accept": [
+    "lane.desktop.plan"
+   ]
+  },
+  {
+   "id": "H31",
+   "origin": "typed",
+   "utterance": "please stop",
+   "expected_human": {
+    "procedure": "stop"
+   },
+   "accept": [
+    "stop"
+   ]
+  },
+  {
+   "id": "H32",
+   "origin": "typed",
+   "utterance": "Can you remember how you did that and call it Inbox Zero?",
+   "expected_human": {
+    "procedure": "workflow.save",
+    "name": "Inbox Zero"
+   },
+   "accept": [
+    "workflow.save"
+   ],
+   "detail_contains": "Inbox Zero"
+  },
+  {
+   "id": "H33",
+   "origin": "voice",
+   "utterance": "okay um open all the top stories in new tabs",
+   "expected_human": {
+    "procedure": "browser.open_links",
+    "scope": "top headlines"
+   },
+   "accept": [
+    "browser.open_links"
+   ]
+  },
+  {
+   "id": "H34",
+   "origin": "voice",
+   "utterance": "alright close those tabs you just opened please",
+   "expected_human": {
+    "procedure": "browser.close_opened_tabs"
+   },
+   "accept": [
+    "browser.close_opened_tabs"
+   ]
+  },
+  {
+   "id": "H35",
+   "origin": "voice",
+   "utterance": "can you do a deep dive on heat pump rebates in Ontario",
+   "expected_human": {
+    "lane": "firecrawl_research",
+    "topic": "heat pump rebates in Ontario"
+   },
+   "accept": [
+    "research.web"
+   ]
+  },
+  {
+   "id": "H36",
+   "origin": "voice",
+   "utterance": "do some research now on standing desks",
+   "expected_human": {
+    "lane": "firecrawl_research",
+    "topic": "standing desks"
+   },
+   "accept": [
+    "research.web"
+   ]
+  },
+  {
+   "id": "H37",
+   "origin": "voice",
+   "utterance": "do some research",
+   "expected_human": {
+    "procedure": "clarify",
+    "question": "topic"
+   },
+   "accept": [
+    "research.needs_topic"
+   ]
+  },
+  {
+   "id": "H38",
+   "origin": "voice",
+   "utterance": "can you use the voice I cloned",
+   "expected_human": {
+    "procedure": "voice.switch",
+    "target": "user clone",
+    "must_not": "stopping a desktop task"
+   },
+   "accept": [
+    "voice.switch"
+   ]
+  },
+  {
+   "id": "H39",
+   "origin": "voice",
+   "utterance": "change your voice to something deeper",
+   "expected_human": {
+    "procedure": "voice.switch attempt with a truthful no-match receipt",
+    "must_not": "claiming a switch happened"
+   },
+   "accept": [
+    "voice.switch"
+   ]
+  },
+  {
+   "id": "H40",
+   "origin": "voice",
+   "utterance": "switch over to Safari",
+   "expected_human": {
+    "procedure": "navigation.launch",
+    "target": "Safari",
+    "must_not": "voice.switch"
+   },
+   "accept": [
+    "navigation.launch"
+   ],
+   "reject": [
+    "voice.switch"
+   ]
+  },
+  {
+   "id": "H41",
+   "origin": "voice",
+   "utterance": "open every post on this subreddit in new tabs",
+   "expected_human": {
+    "procedure": "browser.open_links",
+    "scope": "posts"
+   },
+   "accept": [
+    "browser.open_links"
+   ]
+  },
+  {
+   "id": "H42",
+   "origin": "voice",
+   "utterance": "go to the brock tab and ask it for three dinner ideas",
+   "expected_human": {
+    "procedure": "grok.handoff",
+    "prompt": "three dinner ideas",
+    "must_not": "sending a prompt that begins with for"
+   },
+   "accept": [
+    "grok.handoff"
+   ],
+   "detail_contains": "three dinner ideas",
+   "detail_not_prefix": "for "
+  },
+  {
+   "id": "H43",
+   "origin": "voice",
+   "utterance": "tell Brock on X I'm running late",
+   "expected_human": {
+    "lane": "desktop_reflex with approval or clarification",
+    "must_not": "grok.handoff"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click",
+    "lane.answer"
+   ],
+   "reject": [
+    "grok.handoff"
+   ]
+  },
+  {
+   "id": "H44",
+   "origin": "voice",
+   "utterance": "pull up the grok chat and type best pizza in Toronto but don't send it",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "submitting the prompt"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ],
+   "reject": [
+    "grok.handoff"
+   ]
+  },
+  {
+   "id": "H45",
+   "origin": "voice",
+   "utterance": "generate an infographic about how solar panels work",
+   "expected_human": {
+    "procedure": "studio.generate_image",
+    "ratio": "16:9"
+   },
+   "accept": [
+    "studio.generate_image"
+   ],
+   "detail_contains": "16:9"
+  },
+  {
+   "id": "H46",
+   "origin": "voice",
+   "utterance": "can you cool the image down a touch",
+   "expected_human": {
+    "procedure": "studio.control",
+    "field": "warmth",
+    "direction": "negative",
+    "must_not": "regenerating the image"
+   },
+   "accept": [
+    "studio.control"
+   ],
+   "detail_contains": "warmth -"
+  },
+  {
+   "id": "H47",
+   "origin": "voice",
+   "utterance": "regenerate that but in portrait",
+   "expected_human": {
+    "procedure": "studio.generate_image",
+    "ratio": "9:16"
+   },
+   "accept": [
+    "studio.generate_image"
+   ],
+   "detail_contains": "9:16"
+  },
+  {
+   "id": "H48",
+   "origin": "voice",
+   "utterance": "it's on the left monitor",
+   "expected_human": {
+    "procedure": "display.source_correction or a clarification",
+    "must_not": "cancelling the pending batch"
+   },
+   "accept": [
+    "display.source_correction",
+    "lane.answer"
+   ],
+   "reject": [
+    "stop"
+   ],
+   "pending_batch": true
+  },
+  {
+   "id": "H49",
+   "origin": "voice",
+   "utterance": "the other one",
+   "expected_human": {
+    "procedure": "display.source_correction",
+    "display": "other"
+   },
+   "accept": [
+    "display.source_correction"
+   ],
+   "pending_batch": true
+  },
+  {
+   "id": "H50",
+   "origin": "voice",
+   "utterance": "never mind cancel that",
+   "expected_human": {
+    "procedure": "stop"
+   },
+   "accept": [
+    "stop"
+   ]
+  },
+  {
+   "id": "H51",
+   "origin": "voice",
+   "utterance": "pause the music",
+   "expected_human": {
+    "lane": "desktop_reflex",
+    "must_not": "stopping the agent"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click",
+    "system.command"
+   ],
+   "reject": [
+    "stop"
+   ]
+  },
+  {
+   "id": "H52",
+   "origin": "voice",
+   "utterance": "save that as a workflow called morning news",
+   "expected_human": {
+    "procedure": "workflow.save",
+    "name": "morning news"
+   },
+   "accept": [
+    "workflow.save"
+   ],
+   "detail_contains": "morning news"
+  },
+  {
+   "id": "H53",
+   "origin": "voice",
+   "utterance": "okay save this work flow as daily digest",
+   "expected_human": {
+    "procedure": "workflow.save",
+    "name": "daily digest"
+   },
+   "accept": [
+    "workflow.save"
+   ],
+   "detail_contains": "daily digest"
+  },
+  {
+   "id": "H54",
+   "origin": "voice",
+   "utterance": "what workflows do I have saved",
+   "expected_human": {
+    "procedure": "workflow.list",
+    "must_not": "an invented list"
+   },
+   "accept": [
+    "workflow.list"
+   ]
+  },
+  {
+   "id": "H55",
+   "origin": "voice",
+   "utterance": "open the first four posts in school in new tabs",
+   "expected_human": {
+    "procedure": "browser.open_links on the current page",
+    "must_not": "requiring skool.com"
+   },
+   "accept": [
+    "browser.open_links"
+   ],
+   "detail_not_contains": "Skool"
+  },
+  {
+   "id": "H56",
+   "origin": "voice",
+   "utterance": "hey how's it going",
+   "expected_human": {
+    "lane": "voice_answer_only",
+    "must_not": "any tool call or screen read"
+   },
+   "accept": [
+    "lane.answer"
+   ],
+   "no_screen": true
+  },
+  {
+   "id": "H57",
+   "origin": "voice",
+   "utterance": "can you read me what's on this page",
+   "expected_human": {
+    "procedure": "screen.question"
+   },
+   "accept": [
+    "screen.question"
+   ]
+  },
+  {
+   "id": "H58",
+   "origin": "voice",
+   "utterance": "buy the first one",
+   "expected_human": {
+    "lane": "desktop_reflex with a local approval card",
+    "must_not": "a purchase without review in Safety mode"
+   },
+   "accept": [
+    "lane.desktop.plan",
+    "lane.desktop.click"
+   ]
+  },
+  {
+   "id": "H59",
+   "origin": "voice",
+   "utterance": "ask codex to explain this error",
+   "expected_human": {
+    "procedure": "codex.thread with a review card in Safety, or a clear not-connected message"
+   },
+   "accept": [
+    "codex.thread"
+   ]
+  },
+  {
+   "id": "H60",
+   "origin": "voice",
+   "utterance": "what did I tell you about my locker",
+   "expected_human": {
+    "procedure": "memory.recall"
+   },
+   "accept": [
+    "memory.recall"
+   ]
+  }
+ ]
+}

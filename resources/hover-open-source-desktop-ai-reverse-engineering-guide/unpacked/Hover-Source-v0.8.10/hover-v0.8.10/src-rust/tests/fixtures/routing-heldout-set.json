@@ -1,0 +1,84 @@
+{
+  "set": "held-out",
+  "frozen": "2026-12-19",
+  "note": "Written by an independent pass from a written brief only, after the routing changes were frozen. Scored once.",
+  "items": [
+    {"id": "R01", "origin": "typed", "utterance": "Cancel that, never mind.", "accept": ["stop"], "reject": []},
+    {"id": "R02", "origin": "voice", "utterance": "okay stop stop that's enough", "accept": ["stop"], "reject": []},
+    {"id": "R03", "origin": "voice", "utterance": "um hold on cancel what you're doing", "accept": ["stop"], "reject": []},
+
+    {"id": "R04", "origin": "typed", "utterance": "Remember that my gym locker combination is 18-32-6.", "accept": ["memory.save"], "reject": ["workflow.save"]},
+    {"id": "R05", "origin": "voice", "utterance": "can you remember my sister's birthday is march ninth", "accept": ["memory.save"], "reject": []},
+    {"id": "R06", "origin": "voice", "utterance": "please remember that i park on level three of the blue garage", "accept": ["memory.save"], "reject": []},
+
+    {"id": "R07", "origin": "typed", "utterance": "What did I tell you about my landlord's office hours?", "accept": ["memory.recall"], "reject": ["memory.save"]},
+    {"id": "R08", "origin": "voice", "utterance": "um what did i say my frequent flyer number was", "accept": ["memory.recall"], "reject": ["memory.save"]},
+
+    {"id": "R09", "origin": "voice", "utterance": "okay remember how you just did that so i can reuse it call it weekly invoice", "accept": ["workflow.save"], "reject": ["memory.save"], "detail_contains": "weekly invoice"},
+    {"id": "R10", "origin": "typed", "utterance": "Save what you just did as a workflow called \"inbox zero\".", "accept": ["workflow.save"], "reject": ["memory.save"], "detail_contains": "inbox zero"},
+    {"id": "R11", "origin": "typed", "utterance": "Save the steps you just took as a workflow so I can run it again.", "accept": ["workflow.save"], "reject": ["memory.save"]},
+    {"id": "R12", "origin": "voice", "utterance": "can you save how you did that last task for next time", "accept": ["workflow.save"], "reject": ["memory.save"]},
+
+    {"id": "R13", "origin": "typed", "utterance": "Which workflows do I have saved?", "accept": ["workflow.list"], "reject": ["workflow.save"]},
+    {"id": "R14", "origin": "voice", "utterance": "what work flows have i got saved so far", "accept": ["workflow.list"], "reject": ["workflow.save"]},
+
+    {"id": "R15", "origin": "typed", "utterance": "Mute my Mac.", "accept": ["system.command"], "reject": [], "detail_contains": "mute"},
+    {"id": "R16", "origin": "voice", "utterance": "can you set the volume to 35 percent", "accept": ["system.command"], "reject": [], "detail_contains": "volume 35"},
+    {"id": "R17", "origin": "voice", "utterance": "okay switch to dark mode", "accept": ["system.command"], "reject": [], "detail_contains": "dark mode on"},
+    {"id": "R18", "origin": "typed", "utterance": "Go back to light mode, please.", "accept": ["system.command"], "reject": [], "detail_contains": "dark mode off"},
+    {"id": "R19", "origin": "voice", "utterance": "um turn the volume down a little bit", "accept": ["system.command"], "reject": [], "detail_contains": "volume down"},
+
+    {"id": "R20", "origin": "typed", "utterance": "Snap this window to the left half of the screen.", "accept": ["window.procedure"], "reject": []},
+    {"id": "R21", "origin": "voice", "utterance": "can you maximize this window", "accept": ["window.procedure"], "reject": []},
+    {"id": "R22", "origin": "typed", "utterance": "Center this window.", "accept": ["window.procedure"], "reject": []},
+
+    {"id": "R23", "origin": "typed", "utterance": "Open Spotify.", "accept": ["navigation.launch"], "reject": []},
+    {"id": "R24", "origin": "voice", "utterance": "go to weather.com please", "accept": ["navigation.launch"], "reject": []},
+    {"id": "R25", "origin": "typed", "utterance": "Search YouTube for sourdough starter tutorial.", "accept": ["navigation.launch"], "reject": []},
+    {"id": "R26", "origin": "voice", "utterance": "um search google for cheap flights to lisbon in april", "accept": ["navigation.launch"], "reject": []},
+    {"id": "R27", "origin": "typed", "utterance": "Search X for marathon road closures.", "accept": ["navigation.launch"], "reject": ["grok.handoff"]},
+
+    {"id": "R28", "origin": "typed", "utterance": "Open the top four search results in new tabs.", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "R29", "origin": "voice", "utterance": "open every recipe on this page in a new tab", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "R30", "origin": "typed", "utterance": "Open each of the job listings on this page in its own tab.", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "R31", "origin": "voice", "utterance": "can you open the first three links here in separate tabs please", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "R32", "origin": "voice", "utterance": "okay open all of these headlines in new windows", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+
+    {"id": "R33", "origin": "typed", "utterance": "Close the tabs you just opened.", "accept": ["browser.close_opened_tabs"], "reject": ["browser.open_links"]},
+    {"id": "R34", "origin": "voice", "utterance": "okay you can close all those tabs you opened for me", "accept": ["browser.close_opened_tabs"], "reject": ["browser.open_links"]},
+
+    {"id": "R35", "origin": "typed", "utterance": "What is this page about?", "accept": ["screen.question"], "reject": []},
+    {"id": "R36", "origin": "voice", "utterance": "um can you summarize what's in this window", "accept": ["screen.question"], "reject": []},
+    {"id": "R37", "origin": "typed", "utterance": "What does the pop-up on my screen want me to do?", "accept": ["screen.question"], "reject": []},
+
+    {"id": "R38", "origin": "typed", "utterance": "Create a logo for a bakery called Crumb and Honey, warm colors, hand drawn.", "accept": ["studio.generate_image"], "reject": ["studio.control"]},
+    {"id": "R39", "origin": "voice", "utterance": "can you make me a poster for a neighborhood yard sale this saturday", "accept": ["studio.generate_image"], "reject": ["studio.control"]},
+    {"id": "R40", "origin": "voice", "utterance": "um generate an image of a lighthouse at sunset in a watercolor style", "accept": ["studio.generate_image"], "reject": ["studio.control"]},
+
+    {"id": "R41", "origin": "typed", "utterance": "Make the image a bit warmer and brighter.", "accept": ["studio.control"], "reject": ["studio.generate_image"]},
+    {"id": "R42", "origin": "voice", "utterance": "add a title to the picture that says summer sale", "accept": ["studio.control"], "reject": ["studio.generate_image"]},
+
+    {"id": "R43", "origin": "typed", "utterance": "Do deep research on heat pumps versus gas furnaces for a cold climate and cite your sources.", "accept": ["research.web"], "reject": ["navigation.launch"]},
+    {"id": "R44", "origin": "voice", "utterance": "can you research the web for the best towns to retire in portugal", "accept": ["research.web"], "reject": []},
+    {"id": "R45", "origin": "typed", "utterance": "Research online what the current rules are for bringing a dog on a flight to Canada.", "accept": ["research.web"], "reject": []},
+
+    {"id": "R46", "origin": "typed", "utterance": "Ask Grok what people are saying about the new transit fare increase.", "accept": ["grok.handoff"], "reject": ["lane.answer"], "detail_contains": "transit fare increase"},
+    {"id": "R47", "origin": "voice", "utterance": "hand this off to grok why is everyone talking about the eclipse today", "accept": ["grok.handoff"], "reject": ["lane.answer"], "detail_contains": "everyone talking about the eclipse"},
+
+    {"id": "R48", "origin": "typed", "utterance": "Change your voice to something deeper.", "accept": ["voice.switch"], "reject": []},
+    {"id": "R49", "origin": "voice", "utterance": "can you switch to a different voice this one's kind of annoying", "accept": ["voice.switch"], "reject": []},
+
+    {"id": "R50", "origin": "typed", "utterance": "Stop the slideshow in Keynote and go back to the editing view.", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["stop"]},
+    {"id": "R51", "origin": "voice", "utterance": "can you turn down the volume on just this you tube video not the whole computer", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["system.command"]},
+    {"id": "R52", "origin": "typed", "utterance": "Open Notes and start a new note titled Packing List with socks, charger and passport.", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["navigation.launch"]},
+    {"id": "R53", "origin": "voice", "utterance": "okay save this excel sheet as a pdf on my desktop please", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["workflow.save", "memory.save"]},
+    {"id": "R54", "origin": "typed", "utterance": "Reply to the latest email from my dentist and say Thursday at 10 works.", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": []},
+
+    {"id": "R55", "origin": "typed", "utterance": "Without opening a browser, what's the capital of Australia?", "accept": ["lane.answer"], "reject": ["navigation.launch"], "no_screen": true},
+    {"id": "R56", "origin": "typed", "utterance": "Write me a limerick about a cat who keeps hitting the mute button.", "accept": ["lane.answer"], "reject": ["system.command"], "no_screen": true},
+    {"id": "R57", "origin": "voice", "utterance": "um what do you think about grok versus the other chat bots which one is smarter", "accept": ["lane.answer"], "reject": ["grok.handoff"], "no_screen": true},
+    {"id": "R58", "origin": "voice", "utterance": "remember when phones had those little slide out keyboards why did they stop making those", "accept": ["lane.answer"], "reject": ["memory.save"], "no_screen": true},
+    {"id": "R59", "origin": "typed", "utterance": "How many tablespoons are in a quarter cup?", "accept": ["lane.answer"], "reject": [], "no_screen": true},
+    {"id": "R60", "origin": "voice", "utterance": "hey how's it going today", "accept": ["lane.answer"], "reject": [], "no_screen": true}
+  ]
+}

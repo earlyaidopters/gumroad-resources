@@ -1,0 +1,45 @@
+{
+  "name": "reflexdesk",
+  "description": "Hover: floating voice and desktop controller for macOS and Windows with a native Rust safety gate",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/promptadvisers/hover.git"
+  },
+  "private": true,
+  "version": "0.8.10",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && cargo run --manifest-path src-rust/Cargo.toml --bin reflexdesk",
+    "test": "node --test scripts/*.test.mjs",
+    "test:mcp": "cargo build --locked --manifest-path src-rust/Cargo.toml --bin guard_check --bin reflexdesk && node scripts/mcp-sdk.mjs",
+    "audit:ui": "node scripts/audit.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "bundle:nsis": "node scripts/bundle.mjs --from-portable",
+    "check:installer": "node scripts/bundle.mjs --check",
+    "check:claims": "node scripts/check-claims.mjs"
+  },
+  "dependencies": {
+    "@fishaudio/agent-client": "1.2.1",
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@phosphor-icons/core": "2.1.1",
+    "@tauri-apps/api": "2.13.0",
+    "diff": "9.0.0",
+    "dompurify": "3.5.1",
+    "markdown-it": "15.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@resvg/resvg-js": "2.6.2",
+    "@tauri-apps/cli": "2.13.1",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "identifier": "surfaces",
+  "description": "Local event listeners and window dragging",
+  "windows": ["console", "widget", "overlay", "confirm"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten", "core:window:allow-start-dragging"]
+}

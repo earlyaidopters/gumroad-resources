@@ -1,0 +1,83 @@
+{
+  "set": "held-out-2",
+  "frozen": "2026-12-19",
+  "note": "Written by an independent pass from a written brief only, after the routing and intent changes were frozen. Scored once.",
+  "items": [
+    {"id": "S01", "origin": "typed", "utterance": "Stop.", "accept": ["stop"], "reject": ["lane.desktop.plan", "lane.desktop.click"]},
+    {"id": "S02", "origin": "voice", "utterance": "okay okay that's enough you can stop now", "accept": ["stop"], "reject": ["lane.desktop.plan", "lane.desktop.click"]},
+    {"id": "S03", "origin": "typed", "utterance": "Hold on, cancel what you're doing.", "accept": ["stop"], "reject": ["lane.desktop.plan", "lane.desktop.click"]},
+
+    {"id": "S04", "origin": "typed", "utterance": "Remember that my gym locker code is 4172.", "accept": ["memory.save"], "reject": []},
+    {"id": "S05", "origin": "voice", "utterance": "can you uh remember that my sister's birthday is march ninth", "accept": ["memory.save"], "reject": ["memory.recall"]},
+    {"id": "S06", "origin": "typed", "utterance": "Keep in mind for later that I always want the aisle seat when I fly.", "accept": ["memory.save"], "reject": []},
+
+    {"id": "S07", "origin": "voice", "utterance": "what was it i told you about my sister's birthday again", "accept": ["memory.recall"], "reject": ["memory.save"]},
+    {"id": "S08", "origin": "typed", "utterance": "Do you remember what I said my dentist's name was?", "accept": ["memory.recall"], "reject": ["memory.save"]},
+    {"id": "S09", "origin": "voice", "utterance": "so uh what did i ask you to remember about the parking garage", "accept": ["memory.recall"], "reject": ["memory.save"]},
+
+    {"id": "S10", "origin": "typed", "utterance": "Save what you just did as a workflow called Weekly Report.", "accept": ["workflow.save"], "reject": [], "detail_contains": "Weekly Report"},
+    {"id": "S11", "origin": "voice", "utterance": "okay that was perfect can you remember how you did that and call it morning inbox cleanup", "accept": ["workflow.save"], "reject": ["memory.save"], "detail_contains": "morning inbox cleanup"},
+    {"id": "S12", "origin": "typed", "utterance": "Turn those steps into a routine I can reuse.", "accept": ["workflow.save"], "reject": []},
+    {"id": "S13", "origin": "voice", "utterance": "that worked great so uh save that as a workflow so we can do it again next week", "accept": ["workflow.save"], "reject": []},
+
+    {"id": "S14", "origin": "typed", "utterance": "Which workflows do I have saved?", "accept": ["workflow.list"], "reject": ["workflow.save"]},
+    {"id": "S15", "origin": "voice", "utterance": "can you show me the routines you've got saved so far", "accept": ["workflow.list"], "reject": ["workflow.save"]},
+
+    {"id": "S16", "origin": "voice", "utterance": "i can barely hear this can you bump the sound up a little", "accept": ["system.command"], "reject": [], "detail_contains": "volume up"},
+    {"id": "S17", "origin": "typed", "utterance": "Way too loud, turn it down.", "accept": ["system.command"], "reject": [], "detail_contains": "volume down"},
+    {"id": "S18", "origin": "voice", "utterance": "okay you can turn the sound back on now i don't need it muted anymore", "accept": ["system.command"], "reject": [], "detail_contains": "unmute"},
+    {"id": "S19", "origin": "typed", "utterance": "Set volume to 30", "accept": ["system.command"], "reject": [], "detail_contains": "volume 30"},
+    {"id": "S20", "origin": "typed", "utterance": "dark mode", "accept": ["system.command"], "reject": [], "detail_contains": "dark mode on"},
+    {"id": "S21", "origin": "voice", "utterance": "would you mind switching back to light mode please it's too dark for me", "accept": ["system.command"], "reject": [], "detail_contains": "dark mode off"},
+
+    {"id": "S22", "origin": "typed", "utterance": "Snap this window to the left half of the screen.", "accept": ["window.procedure"], "reject": []},
+    {"id": "S23", "origin": "voice", "utterance": "uh put this window on the right side please", "accept": ["window.procedure"], "reject": []},
+    {"id": "S24", "origin": "voice", "utterance": "can you make this window as big as it goes like fill the whole screen", "accept": ["window.procedure"], "reject": []},
+
+    {"id": "S25", "origin": "typed", "utterance": "Open Spotify", "accept": ["navigation.launch"], "reject": []},
+    {"id": "S26", "origin": "voice", "utterance": "can you pull up nytimes dot com for me", "accept": ["navigation.launch"], "reject": []},
+    {"id": "S27", "origin": "typed", "utterance": "Search YouTube for sourdough starter tips", "accept": ["navigation.launch"], "reject": ["research.web"]},
+    {"id": "S28", "origin": "voice", "utterance": "uh would you mind searching google for cheap flights to lisbon", "accept": ["navigation.launch"], "reject": []},
+    {"id": "S29", "origin": "voice", "utterance": "okay open up slack", "accept": ["navigation.launch"], "reject": []},
+
+    {"id": "S30", "origin": "typed", "utterance": "Open the first five search results in new tabs.", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "S31", "origin": "voice", "utterance": "can you open all the links on this page each in its own tab", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "S32", "origin": "typed", "utterance": "Open every job listing on this page in a separate tab.", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "S33", "origin": "voice", "utterance": "so there's a bunch of recipes on this page could you pop them all open in new tabs for me", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+    {"id": "S34", "origin": "typed", "utterance": "Open each of these product links in its own window.", "accept": ["browser.open_links"], "reject": ["navigation.launch"]},
+
+    {"id": "S35", "origin": "typed", "utterance": "Close the tabs you just opened.", "accept": ["browser.close_opened_tabs"], "reject": []},
+    {"id": "S36", "origin": "voice", "utterance": "okay i'm done with those you can close all the tabs you opened for me", "accept": ["browser.close_opened_tabs"], "reject": ["stop"]},
+
+    {"id": "S37", "origin": "typed", "utterance": "What's the total due on this invoice?", "accept": ["screen.question"], "reject": []},
+    {"id": "S38", "origin": "voice", "utterance": "can you summarize the article i've got open right now", "accept": ["screen.question"], "reject": []},
+    {"id": "S39", "origin": "typed", "utterance": "Does this page say anything about volume discounts?", "accept": ["screen.question"], "reject": ["system.command"]},
+    {"id": "S40", "origin": "voice", "utterance": "uh what's this research paper on my screen actually concluding just give me the short version", "accept": ["screen.question"], "reject": ["research.web"]},
+
+    {"id": "S41", "origin": "typed", "utterance": "Create a logo for a bakery called Sunny Crumb. Warm colors, simple shapes.", "accept": ["studio.generate_image"], "reject": ["studio.control"]},
+    {"id": "S42", "origin": "voice", "utterance": "can you make me a poster for a neighborhood yard sale this saturday", "accept": ["studio.generate_image"], "reject": []},
+    {"id": "S43", "origin": "voice", "utterance": "i need a thumbnail for my cooking video something bright with a big bowl of pasta", "accept": ["studio.generate_image"], "reject": ["studio.control"]},
+
+    {"id": "S44", "origin": "typed", "utterance": "Make the image a little warmer.", "accept": ["studio.control"], "reject": []},
+    {"id": "S45", "origin": "voice", "utterance": "uh this picture's too dark can you brighten it up a bit", "accept": ["studio.control"], "reject": ["system.command"]},
+
+    {"id": "S46", "origin": "typed", "utterance": "Do deep research on the best e-bikes under $1500.", "accept": ["research.web"], "reject": []},
+    {"id": "S47", "origin": "voice", "utterance": "okay i need you to do some web research on how other cities are handling short term rental rules", "accept": ["research.web"], "reject": []},
+    {"id": "S48", "origin": "typed", "utterance": "Research the web and compare the top three meal kit services.", "accept": ["research.web"], "reject": []},
+
+    {"id": "S49", "origin": "typed", "utterance": "Ask Grok what people on X are saying about the new iPhone.", "accept": ["grok.handoff"], "reject": ["research.web"]},
+    {"id": "S50", "origin": "voice", "utterance": "can you hand this one over to grok uh why is everyone talking about the eclipse today", "accept": ["grok.handoff"], "reject": []},
+
+    {"id": "S51", "origin": "typed", "utterance": "Pause the music in Spotify.", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["stop"]},
+    {"id": "S52", "origin": "voice", "utterance": "okay close the you tube tab i've got open the one with the cooking video", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["browser.close_opened_tabs"]},
+    {"id": "S53", "origin": "typed", "utterance": "Open Notes, start a new note called Groceries, and remember to add oat milk and eggs to it.", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["memory.save", "navigation.launch"]},
+    {"id": "S54", "origin": "voice", "utterance": "can you uh change the title of this key note slide to something a bit warmer and friendlier", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["studio.control"]},
+    {"id": "S55", "origin": "voice", "utterance": "uh can you cancel my three o'clock meeting in calendar", "accept": ["lane.desktop.plan", "lane.desktop.click"], "reject": ["stop"]},
+
+    {"id": "S56", "origin": "voice", "utterance": "so uh can you explain what inflation actually is like in simple terms", "accept": ["lane.answer"], "reject": [], "no_screen": true},
+    {"id": "S57", "origin": "typed", "utterance": "hey, how's your day going?", "accept": ["lane.answer"], "reject": [], "no_screen": true},
+    {"id": "S58", "origin": "typed", "utterance": "How does dark mode actually work on a Mac? Does it change every app?", "accept": ["lane.answer"], "reject": ["system.command"]},
+    {"id": "S59", "origin": "voice", "utterance": "remember when everybody used to burn cds for road trips man that was a whole thing", "accept": ["lane.answer"], "reject": ["memory.save"], "no_screen": true},
+    {"id": "S60", "origin": "typed", "utterance": "Don't open anything, just give me three name ideas for a book club.", "accept": ["lane.answer"], "reject": ["navigation.launch"]}
+  ]
+}

@@ -1,0 +1,100 @@
+THE REVERSE-ENGINEERING MINDSET + HOVER PROMPT PACK (6 PROMPTS)
+From Mark Kashef's Hover video ("218 Hover")
+All prompts work in Claude Code, Codex, or Gemini / Antigravity.
+
+========================================================================
+PROMPT 1: DECONSTRUCT ANY SHINY AI DEMO INTO 7 PIECE-PARTS
+========================================================================
+
+I want to reverse-engineer the core value of [PRODUCT NAME] into a clean, modular, open-source app I own.
+
+Here is the demo material (video transcript, screenshots, or feature list):
+[PASTE DEMO DETAILS]
+
+Do the following in order:
+1. Break the demo into 7 independent piece-parts (capture, fast decision/routing layer, reasoning brain, voice/UX layer, structured tools/APIs, workflow memory, and native safety guardrails).
+2. Flag the 80% core loop that delivers almost all daily value and list the 20% enterprise bloat we should skip for v1.
+3. For each piece-part, apply the Path of Least Resistance ladder: flag what should be a CLI, MCP server, or scraper instead of GUI clicking.
+4. Propose a swappable adapter architecture so any AI provider, voice engine, or tool can be replaced in minutes.
+5. Output a phased weekend build plan with a concrete verification test for each phase. Do not write code yet.
+
+========================================================================
+PROMPT 2: MINE USER GAPS & CHERRY-PICK EARLY OPEN-SOURCE REPOS
+========================================================================
+
+Inspect these open-source repositories that rebuild [PRODUCT NAME]:
+[PASTE 3 TO 6 GITHUB REPO URLS]
+
+Also cross-check common community complaints about the official release (cost, OS lock-in, bring-your-own subscription, privacy controls, workflow memory).
+
+Create a comparison matrix covering:
+1. Language, runtime, and real OS support (separate verified vs experimental).
+2. How each repo handles observation, targeting latency, voice, and safety approvals.
+3. The 1 or 2 architectural patterns worth adapting from each repo (and complexity or traps to skip).
+4. License terms to respect before referencing any design.
+
+Then update our build plan to incorporate the strongest ideas cleanly without bloating the architecture.
+
+========================================================================
+PROMPT 3: PATH-OF-LEAST-RESISTANCE AUDIT (CLI / MCP VS GUI CLICKING)
+========================================================================
+
+Review the planned features and user workflows in this project:
+[PASTE WORKFLOW LIST OR REPO PATH]
+
+For every step that currently uses browser or desktop GUI clicking:
+1. Identify whether a faster, cheaper, or more reliable CLI, official API, MCP server, or scraper (like Firecrawl) exists.
+2. Estimate the latency, token savings, and failure modes eliminated by switching that step off GUI clicking.
+3. Keep GUI clicking strictly for native apps with no programmatic interface, wrapped in an accessibility-tree + fast decision model + Safety approval gate.
+4. Output a refactored tool-routing table we can wire into both typed chat and voice sessions.
+
+========================================================================
+PROMPT 4: WIRE ANY SERVICE FROM OFFICIAL DOCS ONTO ONE SHARED TOOL RAIL
+========================================================================
+
+Read the official documentation for [SERVICE NAME, e.g., Gemini Decision 2 / Fish Agent Live 3 / Firecrawl] at [DOCS URL OR LOCAL FILE].
+
+Wire it into our app as a swappable adapter behind a clean interface:
+1. Keep all credentials in OS keychain/credential manager or ~/.env (never hardcoded, never logged, never committed).
+2. Add a graceful fallback if the key is missing, rate-limited, or disabled in offline/Device-only mode.
+3. Expose the exact same tool schema to both typed chat and voice sessions so voice and text have parity.
+4. Add an automated test with a local mock server so we can verify error handling and timeouts without spending API credits.
+
+========================================================================
+PROMPT 5: AUTONOMOUS SPEAKER-TO-MIC VOICE TESTING LOOP (STEAL THIS ONE)
+========================================================================
+
+Set up and run an automated speaker-to-mic voice test harness for this project so you can test real-time audio and tool calls while I am away from my desk.
+
+Rules:
+1. Run the app in an isolated test data directory (never touch my personal data or credentials) and keep Safety mode enabled with no destructive apps open.
+2. Use local system TTS (such as `say` on macOS) to speak test turns out of my computer speakers so the app's microphone hears them over the real acoustic path.
+3. Include these 4 test scenarios:
+   - Basic handshake and response latency check
+   - A mid-sentence correction ("Save a reminder for tomorrow... actually wait, change that to Friday at noon")
+   - A follow-up recall check verifying the corrected value was saved
+   - A safe read-only tool call verifying the tool actually executed in backend logs
+4. After each turn, wait for the app's reply to finish (or test interruption on the correction turn), capture the backend log, transcript, and tool receipt, and grade pass/fail strictly from observed state (never trust the assistant's verbal claim alone).
+5. Hard safety cap: maximum 3 test runs and disconnect the voice session immediately after each run so voice API billing stops.
+6. If any test fails, diagnose the root cause from the logs, propose or apply a minimal fix, rebuild, and re-run once. Write a concise summary of every turn, timing, and fix to a local test report.
+
+4-TURN TEST SCRIPT FROM THE VIDEO (13:00):
+- Turn 1 (Handshake): "Hey Hover, you're in live testing mode right now. I'm Mark's coding agent talking through the speakers to test your real-time audio."
+- Turn 2 (Mid-sentence correction + memory): "Let's test a mid-sentence correction. Save a quick reminder to memory. Upload the Hover video tomorrow. [pause 0.5s] Actually, wait. Change that to Friday at noon."
+- Turn 3 (Recall): "Quick check. What day and time did you end up saving?"
+- Turn 4 (Clean hangup): "Audio and memory both passed. End the test."
+
+========================================================================
+PROMPT 6: EXTEND HOVER WITH YOUR OWN FEATURE
+========================================================================
+
+Read README.md, INTEGRATIONS.md, and docs/DECISION-2.md to understand Hover's architecture and native Rust safety gate (src-rust/src/guard.rs).
+
+I want to add this feature to my personal build of Hover:
+[DESCRIBE YOUR FEATURE, e.g., a dedicated Notion CLI tool / Slack draft-only helper / custom daily briefing workflow]
+
+Requirements:
+1. Follow the path of least resistance: prefer a CLI, API, or MCP tool over GUI clicking whenever possible.
+2. Route any external or destructive action through Hover's existing Safety mode approval gate.
+3. Expose the feature to both typed prompts and voice tool calls.
+4. Keep existing tests green (`npm run build`, `npm test`, `cargo test --manifest-path src-rust/Cargo.toml --locked`, and `npm run check:claims`).

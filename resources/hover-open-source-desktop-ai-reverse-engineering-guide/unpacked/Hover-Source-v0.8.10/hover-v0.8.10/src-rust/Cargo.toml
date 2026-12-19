@@ -1,0 +1,85 @@
+[package]
+name = "reflexdesk"
+version = "0.8.10"
+edition = "2021"
+rust-version = "1.95"
+description = "Voice and desktop controls with local action review"
+license = "MIT"
+default-run = "reflexdesk"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:tauri","dep:tauri-plugin-global-shortcut","dep:tauri-build","dep:tauri-plugin-single-instance"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = {version="2",optional=true}
+cc = "1"
+
+[dependencies]
+aho-corasick = "1"
+anyhow = "1"
+base64 = "0.22"
+time = { version="0.3.55", features=["formatting","macros","local-offset"] }
+csv = "1"
+dirs = "6"
+dom_query = "0.30"
+dotenvy = "0.15"
+futures-util = "0.3"
+image = { version="0.25", default-features=false, features=["jpeg"] }
+regex = "1"
+flate2 = "1"
+reqwest = { version="0.12", default-features=false, features=["json","rustls-tls","http2","stream"] }
+rusqlite = {version="0.44",features=["bundled"]}
+serde = {version="1",features=["derive"]}
+serde_json = "1"
+sha2 = "0.10"
+tauri = {version="2",optional=true,features=["macos-private-api","image-png","tray-icon"]}
+tauri-plugin-global-shortcut = {version="2",optional=true}
+tauri-plugin-single-instance = {version="2",optional=true}
+tokio = {version="1",features=["rt-multi-thread","macros","time","sync","net","io-util","io-std","process"]}
+tokio-util = {version="0.7",features=["codec","rt"]}
+tokio-tungstenite = {version="0.26",features=["rustls-tls-webpki-roots"]}
+uuid = { version="1",features=["v4","serde"] }
+axum = {version="0.8"}
+unicode-normalization = "0.1"
+tempfile = "3"
+async-trait = "0.1"
+subtle = "2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "3"
+
+[target.'cfg(windows)'.dependencies]
+windows = {version="0.62",features=[
+ "Win32_Foundation","Win32_Graphics_Gdi","Win32_Graphics_Direct3D","Win32_Graphics_Direct3D11",
+ "Win32_Graphics_Dxgi","Win32_Graphics_Dxgi_Common","Win32_System_Com","Win32_System_Ole",
+ "Win32_System_Threading","Win32_System_Console","Win32_Graphics_Dwm","Win32_System_LibraryLoader","Win32_Security_Credentials",
+ "Win32_UI_Accessibility","Win32_UI_Shell","Win32_UI_WindowsAndMessaging","Win32_UI_Input_KeyboardAndMouse",
+ "Win32_UI_HiDpi","Win32_System_Variant","Foundation","Graphics_Imaging","Media_Ocr","Storage_Streams","Globalization"
+]}
+
+[[bin]]
+name = "reflexdesk"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[profile.release]
+strip = true
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+debug = 0
+
+[[example]]
+name = "audio_check"
+path = "examples/audio_check.rs"
+required-features = ["desktop", "custom-protocol"]
+
+[[example]]
+name = "shop_check"
+path = "examples/shop_check.rs"
+required-features = ["desktop","custom-protocol"]

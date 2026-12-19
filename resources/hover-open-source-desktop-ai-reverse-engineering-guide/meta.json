@@ -1,0 +1,53 @@
+{
+  "name": "Hover: Open-Source Desktop AI + Reverse-Engineering Guide",
+  "external_id": "5mu20TJecLSDv_ftc31jiA==",
+  "permalink": "hover-open-source-ai",
+  "unique_permalink": "hover-open-source-ai",
+  "custom_permalink": "hover-open-source-ai",
+  "url": "https://markkashef.gumroad.com/l/hover-open-source-ai",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "# What You Get\n\nHover is the open-source, voice-first desktop assistant from my video that pairs fast screen control with a Jarvis-style assistant you actually own. Bring your existing AI subscriptions, API keys, or local models instead of getting locked into one vendor's plan, and use the included 8-page Reverse-Engineering Mindset Playbook to break apart almost any shiny AI product release and rebuild 80% of its value on your own stack.\n\n- \nReverse-Engineering Mindset PDF (8 Pages): Mark's full 2027 builder field manual covering the 48-hour rule, the 7-layer piece-part decomposition matrix, community gap mining, an audit of all 6 open-source Skydive repos studied, the 5-tier CLI/MCP vs GUI decision ladder, bring-your-own-subscription patterns (T3 Code / Orca), docs-driven specialized layers onto one shared tool rail, autonomous speaker-to-mic voice testing, and a weekend rebuild scorecard.\n\n- \nComplete Hover Source Code (MIT): Full Rust, Tauri, and frontend repository packaged directly from the canonical release build, including START-HERE.md, INTEGRATIONS.md, .env.example, the optional Browser Guard prompt-injection extension, and full verification docs.\n\n- \nHover Setup & Voice Quickstart (3-Page PDF): Step-by-step path to your first working command in 5 to 10 minutes, macOS permissions checklist, bring-your-own-subscription and local Ollama setup, two-way voice wiring (Fish Audio Live 3 via Fish Agent, Gemini Live Duplex, or text-only), Decision 2 safety breakdown, and clean uninstall/reset steps.\n\n- \nCopy-Ready Prompt Pack (6 Prompts, TXT): Standalone plain-text prompts for Claude Code, Codex, and Gemini/Antigravity covering 7-layer demo deconstruction, repo cherry-picking, CLI/MCP path-of-least-resistance audits, docs-driven service wiring, extending Hover, and the autonomous speaker-to-mic voice testing loop (with the exact 4-turn video script).\n\n- \nBuilt-In Safety & GitHub Access Inside: Hover pauses the instant you move your mouse or type, stops everything on double Escape, defaults to Safety mode with a 45-second approval card, ships with Incognito shield on by default, and includes a one-click link after checkout straight to the live public GitHub repository.\n\nHover's code and this kit are 100% free and MIT licensed. macOS 14+ is the primary tested platform for desktop control and voice; Windows builds in CI and is experimental (not yet verified on a real Windows desktop); Linux is preview only for chat, tools, and the MCP bridge. Third-party APIs and voice services (Google AI Studio, Fish Audio, Firecrawl, OpenAI, Anthropic) carry their own provider rates unless you run local models in Device-only mode with Ollama or LM Studio.\n\nEnter 0 at checkout to download the complete kit for free.",
+  "files": [
+    {
+      "file": "The-Reverse-Engineering-Mindset-Playbook.pdf",
+      "source_revision": "6bd985685ea2e990e708b215b9b2e30e8152f59437384450e0aa1e056b546e4b",
+      "expected_bytes": 1524033,
+      "status": "downloaded",
+      "bytes": 1524033,
+      "source_sha256": "27a34b4b3cf0699bf3cbea57e922b7cd56f89c885ee69f9a484e4f4914be94a9",
+      "local_sha256": "27a34b4b3cf0699bf3cbea57e922b7cd56f89c885ee69f9a484e4f4914be94a9"
+    },
+    {
+      "file": "Hover-Setup-and-Voice-Quickstart.pdf",
+      "source_revision": "a81ead70aa1ecc9ef75e782120b061609e0748094ae16ca3e33b71ac611e87d2",
+      "expected_bytes": 1066902,
+      "status": "downloaded",
+      "bytes": 1066902,
+      "source_sha256": "c8c24881b90113cb5595d8e8336acc9939057437cc983ec92c4902145c72cfb0",
+      "local_sha256": "c8c24881b90113cb5595d8e8336acc9939057437cc983ec92c4902145c72cfb0"
+    },
+    {
+      "file": "Hover-Source-v0.8.10.zip",
+      "source_revision": "a63bc725c9bb241a7db91bf3eb35edc066dc7f162008e2ec300bd94b4077230c",
+      "expected_bytes": 3779306,
+      "status": "downloaded",
+      "bytes": 3779306,
+      "source_sha256": "00fa2ec9c7acdfea13b8bdbbb67a12dbbf530a9d07a75d1e4f7df85034563752",
+      "local_sha256": "00fa2ec9c7acdfea13b8bdbbb67a12dbbf530a9d07a75d1e4f7df85034563752",
+      "unpacked_sha256": "00fa2ec9c7acdfea13b8bdbbb67a12dbbf530a9d07a75d1e4f7df85034563752"
+    },
+    {
+      "file": "Hover-Reverse-Engineering-Prompts.txt",
+      "source_revision": "113eb22bf77fba1757894924918748c0a0dfafbedbce55a85f769675c0aa4b86",
+      "expected_bytes": 7119,
+      "status": "downloaded",
+      "bytes": 7119,
+      "source_sha256": "542a37ff6ae113655360d7f1e92bff8d4965dc945210096fdcc878359f915388",
+      "local_sha256": "542a37ff6ae113655360d7f1e92bff8d4965dc945210096fdcc878359f915388"
+    }
+  ],
+  "has_rich_content": true
+}

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 370" width="1080" height="370" role="img" aria-labelledby="t d">
+  <title id="t">A saved Morning news workflow</title>
+  <desc id="d">Hover can reuse a sequence of tools and checks. It finds current stories and links on each run.</desc>
+  <defs>
+    <path id="halo" d="M512 172C579 172 639 210 664 257C728 258 796 325 790 407C864 474 852 595 776 649C768 742 682 786 609 778C539 843 428 828 375 760C279 759 225 667 235 597C167 524 184 418 252 373C269 291 323 244 389 246C419 195 466 172 512 172Z" />
+    <filter id="shadow" x="-35%" y="-50%" width="170%" height="220%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#061855" flood-opacity=".28" />
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#102f75" flood-opacity=".12" />
+    </filter>
+    <linearGradient id="bg" x2="1" y2=".6">
+      <stop stop-color="#e7f1ff" />
+      <stop offset=".5" stop-color="#f3f9ff" />
+      <stop offset="1" stop-color="#d7e8ff" />
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#77a2dc" opacity=".32" />
+    </pattern>
+  </defs>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="1080" height="370" rx="26" fill="url(#bg)" stroke="none" />
+    <rect x="0" y="0" width="1080" height="370" rx="26" fill="url(#dots)" stroke="none" />
+    <g transform="translate(278 140)">
+      <rect x="-144" y="-91" width="288" height="182" rx="20" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+      <g transform="translate(-106 -51)">
+        <rect x="-12" y="-12" width="25" height="25" rx="7" fill="#cfe6ff" stroke="none" />
+        <path d="M-6 0l5 5 8-10" fill="none" stroke="#1462c1" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+        <text x="29" y="8" text-anchor="start" fill="#10274e" font-size="23" font-weight="550" letter-spacing="-0.4">Find stories</text>
+      </g>
+      <g transform="translate(-106 0)">
+        <rect x="-12" y="-12" width="25" height="25" rx="7" fill="#cfe6ff" stroke="none" />
+        <path d="M-6 0l5 5 8-10" fill="none" stroke="#1462c1" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+        <text x="29" y="8" text-anchor="start" fill="#10274e" font-size="23" font-weight="550" letter-spacing="-0.4">Check sources</text>
+      </g>
+      <g transform="translate(-106 51)">
+        <rect x="-12" y="-12" width="25" height="25" rx="7" fill="#cfe6ff" stroke="none" />
+        <path d="M-6 0l5 5 8-10" fill="none" stroke="#1462c1" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+        <text x="29" y="8" text-anchor="start" fill="#10274e" font-size="23" font-weight="550" letter-spacing="-0.4">Summarize</text>
+      </g>
+    </g>
+    <path d="M540 44V330" fill="none" stroke="#b6cbeb" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+    <g transform="translate(750 122)">
+      <g transform="rotate(-11)">
+        <g transform="translate(0 0)">
+          <rect x="-93" y="-59" width="186" height="118" rx="12" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+          <rect x="-78" y="-45" width="156" height="53" rx="6" fill="#89ccff" stroke="none" />
+          <circle cx="36" cy="-22" r="15" fill="#fff4ca" />
+          <path d="M-78-7l38-23 47 23 24-6L78 0v8H-78Z" fill="#427dc7" />
+          <text x="-78" y="40" text-anchor="start" fill="#10274e" font-size="23" font-weight="650" letter-spacing="-0.4">Monday</text>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(872 158)">
+      <g transform="rotate(9)">
+        <g transform="translate(0 0)">
+          <rect x="-93" y="-59" width="186" height="118" rx="12" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+          <rect x="-78" y="-45" width="156" height="53" rx="6" fill="#ffd4ae" stroke="none" />
+          <circle cx="36" cy="-22" r="15" fill="#fff4ca" />
+          <path d="M-78-7l38-23 47 23 24-6L78 0v8H-78Z" fill="#d77859" />
+          <text x="-78" y="40" text-anchor="start" fill="#10274e" font-size="23" font-weight="650" letter-spacing="-0.4">Tuesday</text>
+        </g>
+      </g>
+    </g>
+    <text x="277" y="290" text-anchor="middle" fill="#10274e" font-size="34" font-weight="700" letter-spacing="-1.2">Keep the steps</text>
+    <text x="807" y="290" text-anchor="middle" fill="#10274e" font-size="34" font-weight="700" letter-spacing="-1.2">Refresh the stories</text>
+    <text x="277" y="331" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Reuse the tool order and checks.</text>
+    <text x="807" y="331" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Find today’s headlines and links.</text>
+  </g>
+</svg>

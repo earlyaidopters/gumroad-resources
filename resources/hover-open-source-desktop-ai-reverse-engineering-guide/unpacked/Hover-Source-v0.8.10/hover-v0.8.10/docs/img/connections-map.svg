@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 408" width="1080" height="408" role="img" aria-labelledby="t d">
+  <title id="t">Choose one model connection</title>
+  <desc id="d">Sign in through Codex or Claude Code, connect a hosted API, or run a model locally with Ollama or LM Studio.</desc>
+  <defs>
+    <radialGradient id="lens" cx=".34" cy=".1" r=".9">
+      <stop stop-color="#bcfcff" />
+      <stop offset=".39" stop-color="#4cd2fd" />
+      <stop offset=".75" stop-color="#3199ef" />
+      <stop offset="1" stop-color="#285fe0" />
+    </radialGradient>
+    <linearGradient id="tip" x1=".1" y1=".1" x2=".9" y2=".9">
+      <stop stop-color="#102047" />
+      <stop offset="1" stop-color="#184485" />
+    </linearGradient>
+    <path id="halo" d="M512 172C579 172 639 210 664 257C728 258 796 325 790 407C864 474 852 595 776 649C768 742 682 786 609 778C539 843 428 828 375 760C279 759 225 667 235 597C167 524 184 418 252 373C269 291 323 244 389 246C419 195 466 172 512 172Z" />
+    <g id="mark">
+      <use href="#halo" fill="url(#lens)" stroke="#a8eaff" stroke-width="10" />
+      <path id="cursor" d="M350 397C339 364 366 338 399 352L684 467C721 481 720 519 683 535L578 578L535 683C519 720 481 721 467 684Z" fill="url(#tip)" stroke="#98e2ff" stroke-width="7" stroke-linejoin="round" />
+    </g>
+    <filter id="shadow" x="-35%" y="-50%" width="170%" height="220%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#061855" flood-opacity=".28" />
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#102f75" flood-opacity=".12" />
+    </filter>
+    <linearGradient id="bg" x2="1" y2=".6">
+      <stop stop-color="#e7f1ff" />
+      <stop offset=".5" stop-color="#f3f9ff" />
+      <stop offset="1" stop-color="#d7e8ff" />
+    </linearGradient>
+    <linearGradient id="blue" x2=".4" y2="1">
+      <stop stop-color="#63c8ff" />
+      <stop offset="1" stop-color="#1751cb" />
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#77a2dc" opacity=".32" />
+    </pattern>
+  </defs>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="1080" height="408" rx="26" fill="url(#bg)" stroke="none" />
+    <rect x="0" y="0" width="1080" height="408" rx="26" fill="url(#dots)" stroke="none" />
+    <path d="M185 130V99Q185 79 205 79H875Q895 79 895 99V129M540 79V151" fill="none" stroke="#74a4ee" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" />
+    <g transform="translate(540 79)">
+      <rect x="-114" y="-40" width="228" height="80" rx="40" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+      <use href="#mark" transform="translate(-62 0) scale(0.08153) translate(-516 -498)" />
+      <text x="28" y="11" text-anchor="middle" fill="#10274e" font-size="35" font-weight="700" letter-spacing="-1.2">Hover</text>
+    </g>
+    <g transform="translate(185 187)">
+      <rect x="-98" y="-52" width="196" height="104" rx="28" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+      <g transform="translate(-45 0)">
+        <g transform="rotate(0)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(45)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(90)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(135)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(180)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(225)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(270)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+        <g transform="rotate(315)">
+          <ellipse cy="-13" rx="12" ry="24" fill="none" stroke="#0c9076" stroke-width="3" />
+        </g>
+      </g>
+      <g transform="translate(45 0)">
+        <g transform="rotate(0)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(22.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(45)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(67.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(90)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(112.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(135)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(157.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(180)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(202.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(225)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(247.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(270)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(292.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(315)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+        <g transform="rotate(337.5)">
+          <rect x="-3" y="-37" width="6" height="29" rx="3" fill="#e2653c" stroke="none" />
+        </g>
+      </g>
+    </g>
+    <g transform="translate(185 300)">
+      <text x="0" y="0" text-anchor="middle" fill="#10274e" font-size="31" font-weight="700" letter-spacing="-1.2">Sign in</text>
+      <text x="0" y="39" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Codex CLI or</text>
+      <text x="0" y="69" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Claude Code</text>
+    </g>
+    <g transform="translate(540 187)">
+      <g transform="translate(0 9)">
+        <path d="M-53 36A34 34 0 0 1-48-32A50 50 0 0 1 45-37A37 37 0 1 1 50 36Z" fill="url(#blue)" stroke="#bdfaff" stroke-width="2" filter="url(#shadow)" />
+        <path d="M-18-23l-20 17 20 17m35-34 20 17-20 17M6-29-6 17" fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="6" />
+      </g>
+    </g>
+    <g transform="translate(540 300)">
+      <text x="0" y="0" text-anchor="middle" fill="#10274e" font-size="31" font-weight="700" letter-spacing="-1.2">Use an API key</text>
+      <text x="0" y="39" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Gemini, OpenAI, Claude,</text>
+      <text x="0" y="69" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">OpenRouter and more</text>
+    </g>
+    <g transform="translate(895 187)">
+      <rect x="-85" y="-55" width="170" height="99" rx="13" fill="white" stroke="#f6fbff" filter="url(#shadow)" />
+      <rect x="-78" y="-48" width="156" height="85" rx="9" fill="#102958" stroke="none" />
+      <use href="#mark" transform="translate(0 -6) scale(0.09076) translate(-516 -498)" />
+      <rect x="-100" y="43" width="200" height="10" rx="5" fill="#819bc6" stroke="none" />
+      <rect x="-30" y="43" width="60" height="5" rx="2" fill="#4566a6" stroke="none" />
+    </g>
+    <g transform="translate(895 300)">
+      <text x="0" y="0" text-anchor="middle" fill="#10274e" font-size="31" font-weight="700" letter-spacing="-1.2">Run locally</text>
+      <text x="0" y="39" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">Ollama or</text>
+      <text x="0" y="69" text-anchor="middle" fill="#3a5277" font-size="24" font-weight="500" letter-spacing="-0.4">LM Studio</text>
+    </g>
+  </g>
+</svg>

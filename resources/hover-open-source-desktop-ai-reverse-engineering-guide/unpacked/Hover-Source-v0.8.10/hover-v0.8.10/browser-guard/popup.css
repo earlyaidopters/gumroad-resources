@@ -1,0 +1,49 @@
+:root {
+  font: 13px/1.5 system-ui;
+  color-scheme: dark;
+  background: #12151b;
+  color: #e7e9ee;
+}
+body {
+  width: 285px;
+  padding: 18px;
+  margin: 0;
+}
+h1 {
+  font-size: 17px;
+  margin: 0;
+  color: #f5d59c;
+  letter-spacing: -0.4px;
+}
+p,
+small {
+  color: #abb1bf;
+}
+input,
+button {
+  display: block;
+  appearance: none;
+  font: inherit;
+  border: 1px solid #353942;
+  border-radius: 9px;
+  padding: 10px 12px;
+  background: #0c0e12;
+  color: #f2f2f2;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 6px 0 11px;
+}
+button {
+  background: #f3d69e;
+  color: #221f1b;
+  font-weight: 600;
+  cursor: pointer;
+}
+output,
+small {
+  display: block;
+  margin-top: 12px;
+}
+output[data-stop='true'] {
+  color: #ffb3a1;
+}

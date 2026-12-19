@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 122" width="410" height="122" role="img" aria-labelledby="t d">
+  <title id="t">Hover</title>
+  <desc id="d">A blue cursor surrounded by a scalloped halo.</desc>
+  <defs>
+    <radialGradient id="lens" cx=".34" cy=".1" r=".9">
+      <stop stop-color="#bcfcff" />
+      <stop offset=".39" stop-color="#4cd2fd" />
+      <stop offset=".75" stop-color="#3199ef" />
+      <stop offset="1" stop-color="#285fe0" />
+    </radialGradient>
+    <linearGradient id="tip" x1=".1" y1=".1" x2=".9" y2=".9">
+      <stop stop-color="#102047" />
+      <stop offset="1" stop-color="#184485" />
+    </linearGradient>
+    <path id="halo" d="M512 172C579 172 639 210 664 257C728 258 796 325 790 407C864 474 852 595 776 649C768 742 682 786 609 778C539 843 428 828 375 760C279 759 225 667 235 597C167 524 184 418 252 373C269 291 323 244 389 246C419 195 466 172 512 172Z" />
+    <g id="mark">
+      <use href="#halo" fill="url(#lens)" stroke="#a8eaff" stroke-width="10" />
+      <path id="cursor" d="M350 397C339 364 366 338 399 352L684 467C721 481 720 519 683 535L578 578L535 683C519 720 481 721 467 684Z" fill="url(#tip)" stroke="#98e2ff" stroke-width="7" stroke-linejoin="round" />
+    </g>
+  </defs>
+  <use href="#mark" transform="translate(62 61) scale(0.17538) translate(-516 -498)" />
+  <g transform="translate(135 21) scale(.94 1)" fill="#102347" fill-rule="evenodd">
+    <path d="M0 0h17v31h32V0h17v80H49V46H17v34H0Z" />
+    <path d="M103 19a30 31 0 1 0 0 62 30 31 0 1 0 0-62m0 13a14 18 0 1 0 0 36 14 18 0 1 0 0-36" />
+    <path d="M130 20h17l14 43 14-43h17l-22 60h-18Z" />
+    <path d="M247 54h-42q1 15 15 15 9 0 12-7h15q-5 19-28 19-30 0-30-31 0-31 30-31 31 0 28 35ZM205 43h27q-1-12-13-12-11 0-14 12" />
+    <path d="M254 20h15v11q5-13 19-12v16q-18-2-18 17v28h-16Z" />
+  </g>
+</svg>

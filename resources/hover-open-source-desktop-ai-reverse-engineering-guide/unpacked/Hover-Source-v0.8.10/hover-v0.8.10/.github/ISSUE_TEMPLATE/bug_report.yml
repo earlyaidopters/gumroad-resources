@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Hover
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows (x64)
+        - Windows (ARM64)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Hover Version / Commit SHA
+      placeholder: "0.8.10 or git commit hash"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Hover in Safety / YOLO mode
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: providers
+    attributes:
+      label: Execution Model / Voice Service (no API keys!)
+      placeholder: "e.g., Codex CLI + Fish Audio Realtime + Decision 2 on"

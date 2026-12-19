@@ -1,6 +1,23 @@
 {
-  "count": 222,
+  "count": 223,
   "products": [
+    {
+      "slug": "hover-open-source-desktop-ai-reverse-engineering-guide",
+      "permalink": "hover-open-source-ai",
+      "numeric_id": 0,
+      "name": "Hover: Open-Source Desktop AI + Reverse-Engineering Guide",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "14d5d4d7167bec4c",
+      "files": [
+        "The-Reverse-Engineering-Mindset-Playbook.pdf",
+        "Hover-Setup-and-Voice-Quickstart.pdf",
+        "Hover-Source-v0.8.10.zip",
+        "Hover-Reverse-Engineering-Prompts.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "your-first-google-cloud-gpu-the-300-credit-guide",
       "permalink": "sf-ig-google-cloud-300",

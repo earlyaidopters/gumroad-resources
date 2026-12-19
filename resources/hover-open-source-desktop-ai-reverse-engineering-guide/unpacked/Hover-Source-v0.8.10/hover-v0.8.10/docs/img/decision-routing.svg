@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 584" width="1280" height="584" role="img" aria-labelledby="t d">
+<title id="t">How Hover decides a click</title>
+<desc id="d">A request goes through local rules, then the Decision 2 intent check, then a read of the active window, then five Decision 2 checks, then the Rust guard, then one input and a verification. The main model is asked only when a plan or written text is needed.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#0b1f3a"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6fa8e0"/></marker>
+</defs>
+<rect width="1280" height="584" rx="24" fill="url(#bg)"/>
+<g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="48" y="58" font-size="26" font-weight="700" fill="#f2f7fd">How a click is decided</text>
+<text x="48" y="86" font-size="15" fill="#8fb3da">Every step is recorded in the trace attached to each reply.</text>
+<rect x="48" y="136" width="208" height="98" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="66" y="168" font-size="17" font-weight="700" fill="#f2f7fd">1. You ask</text><text x="66" y="192" font-size="14" fill="#a9c6e6">Typed in the bar</text><text x="66" y="212" font-size="14" fill="#a9c6e6">or spoken in a call</text>
+<rect x="304" y="136" width="242" height="98" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="322" y="168" font-size="17" font-weight="700" fill="#f2f7fd">2. Local rules</text><text x="322" y="192" font-size="14" fill="#a9c6e6">Known commands run at once.</text><text x="322" y="212" font-size="14" fill="#a9c6e6">No model is asked.</text><rect x="412" y="123" width="122" height="26" rx="13" fill="#0a1a30" stroke="#2d5a92"/><text x="473" y="141" font-size="12.5" font-weight="600" fill="#cfe6fb" text-anchor="middle">0 ms model time</text>
+<rect x="644" y="136" width="266" height="98" rx="14" fill="#16345c" stroke="#8fc4f5" stroke-width="2"/><text x="662" y="168" font-size="17" font-weight="700" fill="#f2f7fd">3. What is this?</text><text x="662" y="192" font-size="14" fill="#a9c6e6">Decision 2 names the intent</text><text x="662" y="212" font-size="14" fill="#a9c6e6">from a fixed list.</text><rect x="788" y="123" width="110" height="26" rx="13" fill="#0a1a30" stroke="#8fc4f5"/><text x="843" y="141" font-size="12.5" font-weight="600" fill="#cfe6fb" text-anchor="middle">about 190 ms</text>
+<rect x="954" y="136" width="278" height="98" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="972" y="168" font-size="17" font-weight="700" fill="#f2f7fd">4. Read the window</text><text x="972" y="192" font-size="14" fill="#a9c6e6">Buttons, links and text from</text><text x="972" y="212" font-size="14" fill="#a9c6e6">the accessibility tree. Local.</text>
+<rect x="48" y="332" width="298" height="112" rx="14" fill="#16345c" stroke="#8fc4f5" stroke-width="2"/><text x="66" y="364" font-size="17" font-weight="700" fill="#f2f7fd">5. Five checks, one call</text><text x="66" y="388" font-size="14" fill="#a9c6e6">Which control? Risky? Injected?</text><text x="66" y="408" font-size="14" fill="#a9c6e6">Did the last step work? Clear?</text><rect x="176" y="319" width="158" height="26" rx="13" fill="#0a1a30" stroke="#8fc4f5"/><text x="255" y="337" font-size="12.5" font-weight="600" fill="#cfe6fb" text-anchor="middle">about 150 to 200 ms</text>
+<rect x="394" y="332" width="264" height="112" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="412" y="364" font-size="17" font-weight="700" fill="#f2f7fd">6. Guard</text><text x="412" y="388" font-size="14" fill="#a9c6e6">Local Rust policy decides:</text><text x="412" y="408" font-size="14" fill="#a9c6e6">block, ask you, or allow.</text>
+<rect x="706" y="332" width="238" height="112" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="724" y="364" font-size="17" font-weight="700" fill="#f2f7fd">7. One input</text><text x="724" y="388" font-size="14" fill="#a9c6e6">A single click or keystroke.</text><text x="724" y="408" font-size="14" fill="#a9c6e6">Never repeated blindly.</text>
+<rect x="992" y="332" width="240" height="112" rx="14" fill="#0f2746" stroke="#2d5a92" stroke-width="1.4"/><text x="1010" y="364" font-size="17" font-weight="700" fill="#f2f7fd">8. Verify</text><text x="1010" y="388" font-size="14" fill="#a9c6e6">The screen is read again</text><text x="1010" y="408" font-size="14" fill="#a9c6e6">before anything else happens.</text>
+<path d="M256 185 L300 185" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M546 185 L640 185" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="593" y="160" font-size="12" fill="#8fb3da" text-anchor="middle">no rule</text>
+<text x="593" y="175" font-size="12" fill="#8fb3da" text-anchor="middle">matched</text>
+<path d="M910 185 L950 185" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M1093 234 V280 H108 V328" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M346 388 L390 388" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M658 388 L702 388" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M944 388 L988 388" stroke="#6fa8e0" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="394" y="478" width="838" height="74" rx="14" fill="#0c2038" stroke="#3a5f8f" stroke-dasharray="6 6"/>
+<text x="414" y="502" font-size="15.5" font-weight="700" fill="#e6f1fb">Your main model</text>
+<text x="414" y="523" font-size="13.5" fill="#a9c6e6">Asked only for a multi-step plan, written text, or a second opinion on an ambiguous screen.</text><text x="414" y="541" font-size="13.5" fill="#a9c6e6">With no Google key it stands in for steps 3 and 5.</text>
+<path d="M526 444 V474" stroke="#6fa8e0" stroke-width="2" stroke-dasharray="5 6" fill="none" marker-end="url(#a)"/>
+<text x="48" y="504" font-size="13.5" fill="#8fb3da">Move the mouse or type: Hover pauses.</text>
+<text x="48" y="524" font-size="13.5" fill="#8fb3da">Press Escape twice: everything stops.</text>
+</g>
+</svg>

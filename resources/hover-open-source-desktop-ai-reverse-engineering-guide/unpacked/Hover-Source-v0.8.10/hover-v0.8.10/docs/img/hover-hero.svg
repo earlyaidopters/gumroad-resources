@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 570" width="1080" height="570" role="img" aria-labelledby="t d">
+  <title id="t">Show only unread emails</title>
+  <desc id="d">Illustrated example. Hover follows a spoken request to the Unread filter. The inbox changes from four messages to two.</desc>
+  <defs>
+    <radialGradient id="lens" cx=".34" cy=".1" r=".9">
+      <stop stop-color="#bcfcff" />
+      <stop offset=".39" stop-color="#4cd2fd" />
+      <stop offset=".75" stop-color="#3199ef" />
+      <stop offset="1" stop-color="#285fe0" />
+    </radialGradient>
+    <linearGradient id="tip" x1=".1" y1=".1" x2=".9" y2=".9">
+      <stop stop-color="#102047" />
+      <stop offset="1" stop-color="#184485" />
+    </linearGradient>
+    <path id="halo" d="M512 172C579 172 639 210 664 257C728 258 796 325 790 407C864 474 852 595 776 649C768 742 682 786 609 778C539 843 428 828 375 760C279 759 225 667 235 597C167 524 184 418 252 373C269 291 323 244 389 246C419 195 466 172 512 172Z" />
+    <g id="mark">
+      <use href="#halo" fill="url(#lens)" stroke="#a8eaff" stroke-width="10" />
+      <path id="cursor" d="M350 397C339 364 366 338 399 352L684 467C721 481 720 519 683 535L578 578L535 683C519 720 481 721 467 684Z" fill="url(#tip)" stroke="#98e2ff" stroke-width="7" stroke-linejoin="round" />
+    </g>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#568bfd" />
+      <stop offset=".36" stop-color="#a2d8ff" />
+      <stop offset=".65" stop-color="#fff1db" />
+      <stop offset="1" stop-color="#ea9380" />
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#94ddfa" />
+      <stop offset="1" stop-color="#3469cb" />
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#4562c0" />
+      <stop offset="1" stop-color="#98bffa" />
+    </linearGradient>
+    <linearGradient id="pines" x2=".5" y2="1">
+      <stop stop-color="#2852af" />
+      <stop offset="1" stop-color="#081f54" />
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fffadc" />
+      <stop offset=".45" stop-color="#ffecd4" stop-opacity=".55" />
+      <stop offset="1" stop-color="#ffd1bc" stop-opacity="0" />
+    </radialGradient>
+    <g id="pine" fill="currentColor">
+      <path d="M0 0l-4 14 2-1-5 11 3-1-6 12 4-1-7 13h-1v60h28v-60h-1L6 34l4 1-6-12 3 1-5-11 2 1Z" />
+    </g>
+    <filter id="shadow" x="-35%" y="-50%" width="170%" height="220%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#061855" flood-opacity=".28" />
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#102f75" flood-opacity=".12" />
+    </filter>
+    <clipPath id="frame">
+      <rect width="1080" height="570" rx="28" />
+    </clipPath>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="white" />
+      <stop offset="1" stop-color="#f1f7ff" />
+    </linearGradient>
+  </defs>
+  <style>
+ .done,.active,.pulse {opacity:0}
+ @media (prefers-reduced-motion:no-preference) {
+  .pointer,.fade,.rise,.pulse,.done,.active,.trail,.paper {animation:7s ease-in-out infinite both}
+  .pointer {animation-name:fly}
+  .trail {animation-name:trace}
+  .fade {animation-name:hide}
+  .rise {animation-name:move}
+  .active {animation-name:select}
+  .done {animation-name:confirm}
+  .paper {animation-name:shrink;transform-origin:540px 45px}
+  .pulse {animation-name:ripple;transform-origin:807px 98px}
+  .bar {animation:talk .54s ease-in-out alternate infinite;transform-origin:0 493px}
+ }
+ @keyframes fly {
+  0%,14%,100% {transform:translate(-58px,311px) rotate(-12deg)}
+  26% {transform:translate(96px,223px) rotate(12deg)}
+  39%,44%,77% {transform:translate(0,0)}
+  42% {transform:scale(.77)}
+  87% {transform:translate(90px,240px) rotate(-8deg)}
+ }
+ @keyframes trace {0%,14%,100% {stroke-dashoffset:540} 39%,76% {stroke-dashoffset:0}}
+ @keyframes ripple {0%,41%,56%,100% {opacity:0;transform:scale(.2)} 43% {opacity:.8} 55% {opacity:0;transform:scale(2.8)}}
+ @keyframes select {0%,41%,92%,100% {opacity:0} 44%,87% {opacity:1}}
+ @keyframes hide {0%,43%,95%,100% {opacity:1} 48%,88% {opacity:0}}
+ @keyframes move {0%,48%,93%,100% {transform:none} 55%,83% {transform:translateY(-69px)}}
+ @keyframes shrink {0%,48%,93%,100% {transform:none} 55%,83% {transform:scaleY(.62)}}
+ @keyframes confirm {0%,54%,86%,100% {opacity:0} 59%,81% {opacity:1}}
+ @keyframes talk {from {transform:scaleY(.45)} to {transform:scaleY(1)}}
+</style>
+  <g clip-path="url(#frame)" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" fill="#112649">
+    <rect width="1080" height="570" fill="url(#sky)" />
+    <circle cx="920" cy="240" r="290" fill="url(#sun)" />
+    <circle cx="920" cy="240" r="51" fill="#fffbe3" />
+    <g fill="white" opacity=".57">
+      <path d="M-10 94q50-13 85-11 22-18 53 0l73 4 89 13H-10ZM740 148q77-12 119-9 65-25 106-13 13-25 66-21l49-17v40Z" />
+      <path d="M0 168l63-9q30-34 65-13l72 5 127 29H0ZM831 275l131-8q43-14 74-5l44-7v22Z" />
+    </g>
+    <path d="M0 278l120-57 90 50 130-31 381 82 68-41 58-18 40 39 53 15 64-39 76 11v137H0" fill="#b6c2f1" />
+    <path d="M0 205l65 50 72-54 44 42 40 26 160 92 369-40 53 7 72-25 50 18 32-32 68-68 55 38v151H0" fill="url(#ridge)" />
+    <path d="M70 251l67-50 44 42-39-16-19 14 6-18ZM944 302l81-81 55 38v22l-38-28-21-8-18 28 4-19Z" fill="#e5f5ff" />
+    <path d="M0 263q95 32 128 60l185 79H0ZM1080 276l-67 32-74 54-146 41h287Z" fill="#416eca" />
+    <path d="M0 302l94 46 126 31 55 22H0ZM1080 327l-83 28-42 20-186 27h311" fill="#1949a3" />
+    <rect y="400" width="1080" height="170" fill="url(#lake)" />
+    <path d="M0 400h263l-131 41L0 506ZM1080 400H803l154 59 123 8" fill="#2a5db6" opacity=".55" />
+    <path d="M0 404h12" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M373 445h41" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M746 486h70" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M59 527h17" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M432 413h46" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M805 454h75" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M118 495h22" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M491 536h51" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M864 422h80" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M177 463h27" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M550 504h56" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M923 545h85" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M236 431h32" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M609 472h61" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M982 513h90" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M295 554h37" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M668 440h66" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M1041 481h13" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M354 522h42" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M727 408h71" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M40 449h18" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M413 490h47" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M786 531h76" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M99 417h23" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M472 458h52" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M845 499h81" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M158 540h28" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M531 426h57" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M904 467h86" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M217 508h33" stroke="#defbff" opacity=".43" stroke-linecap="round" stroke-width="2" />
+    <path d="M0 390q60 33 100 75l167 52 116 53H0ZM1080 390l-51 35-26 39-148 66-134 40h359" fill="url(#pines)" />
+    <g color="#254ea6">
+      <use href="#pine" transform="translate(0 343) scale(0.70)" />
+      <use href="#pine" transform="translate(6 343) scale(1.02)" />
+      <use href="#pine" transform="translate(12 345) scale(0.77)" />
+      <use href="#pine" transform="translate(18 347) scale(0.40)" />
+      <use href="#pine" transform="translate(24 352) scale(0.57)" />
+      <use href="#pine" transform="translate(30 359) scale(0.98)" />
+      <use href="#pine" transform="translate(36 367) scale(0.89)" />
+      <use href="#pine" transform="translate(42 377) scale(0.46)" />
+      <use href="#pine" transform="translate(48 387) scale(0.46)" />
+      <use href="#pine" transform="translate(54 396) scale(0.89)" />
+      <use href="#pine" transform="translate(60 403) scale(0.98)" />
+      <use href="#pine" transform="translate(66 409) scale(0.57)" />
+      <use href="#pine" transform="translate(72 413) scale(0.40)" />
+      <use href="#pine" transform="translate(78 414) scale(0.77)" />
+      <use href="#pine" transform="translate(84 415) scale(1.02)" />
+      <use href="#pine" transform="translate(90 415) scale(0.69)" />
+      <use href="#pine" transform="translate(96 416) scale(0.38)" />
+      <use href="#pine" transform="translate(102 418) scale(0.64)" />
+      <use href="#pine" transform="translate(108 422) scale(1.01)" />
+      <use href="#pine" transform="translate(114 428) scale(0.82)" />
+      <use href="#pine" transform="translate(120 436) scale(0.42)" />
+      <use href="#pine" transform="translate(126 445) scale(0.52)" />
+      <use href="#pine" transform="translate(132 455) scale(0.94)" />
+    </g>
+    <g color="#244da4">
+      <use href="#pine" transform="translate(952 455) scale(0.70)" />
+      <use href="#pine" transform="translate(958 445) scale(1.02)" />
+      <use href="#pine" transform="translate(964 437) scale(0.77)" />
+      <use href="#pine" transform="translate(970 429) scale(0.40)" />
+      <use href="#pine" transform="translate(976 424) scale(0.57)" />
+      <use href="#pine" transform="translate(982 421) scale(0.98)" />
+      <use href="#pine" transform="translate(988 419) scale(0.89)" />
+      <use href="#pine" transform="translate(994 419) scale(0.46)" />
+      <use href="#pine" transform="translate(1000 419) scale(0.46)" />
+      <use href="#pine" transform="translate(1006 418) scale(0.89)" />
+      <use href="#pine" transform="translate(1012 415) scale(0.98)" />
+      <use href="#pine" transform="translate(1018 411) scale(0.57)" />
+      <use href="#pine" transform="translate(1024 405) scale(0.40)" />
+      <use href="#pine" transform="translate(1030 396) scale(0.77)" />
+      <use href="#pine" transform="translate(1036 387) scale(1.02)" />
+      <use href="#pine" transform="translate(1042 377) scale(0.69)" />
+      <use href="#pine" transform="translate(1048 368) scale(0.38)" />
+      <use href="#pine" transform="translate(1054 360) scale(0.64)" />
+      <use href="#pine" transform="translate(1060 354) scale(1.01)" />
+      <use href="#pine" transform="translate(1066 350) scale(0.82)" />
+      <use href="#pine" transform="translate(1072 348) scale(0.42)" />
+      <use href="#pine" transform="translate(1078 347) scale(0.52)" />
+    </g>
+    <path d="M0 434l114 73 170 63H0ZM1080 435l-67 54-148 81h215" fill="#102c70" />
+    <g color="#102c70">
+      <use href="#pine" transform="translate(0 393) scale(0.70)" />
+      <use href="#pine" transform="translate(6 393) scale(1.02)" />
+      <use href="#pine" transform="translate(12 395) scale(0.77)" />
+      <use href="#pine" transform="translate(18 397) scale(0.40)" />
+      <use href="#pine" transform="translate(24 402) scale(0.57)" />
+      <use href="#pine" transform="translate(30 409) scale(0.98)" />
+      <use href="#pine" transform="translate(36 417) scale(0.89)" />
+      <use href="#pine" transform="translate(42 427) scale(0.46)" />
+      <use href="#pine" transform="translate(48 437) scale(0.46)" />
+      <use href="#pine" transform="translate(54 446) scale(0.89)" />
+      <use href="#pine" transform="translate(60 453) scale(0.98)" />
+      <use href="#pine" transform="translate(66 459) scale(0.57)" />
+      <use href="#pine" transform="translate(72 463) scale(0.40)" />
+      <use href="#pine" transform="translate(78 464) scale(0.77)" />
+      <use href="#pine" transform="translate(84 465) scale(1.02)" />
+      <use href="#pine" transform="translate(90 465) scale(0.69)" />
+      <use href="#pine" transform="translate(96 466) scale(0.38)" />
+      <use href="#pine" transform="translate(102 468) scale(0.64)" />
+      <use href="#pine" transform="translate(108 472) scale(1.01)" />
+      <use href="#pine" transform="translate(114 478) scale(0.82)" />
+      <use href="#pine" transform="translate(120 486) scale(0.42)" />
+      <use href="#pine" transform="translate(126 495) scale(0.52)" />
+      <use href="#pine" transform="translate(132 505) scale(0.94)" />
+      <use href="#pine" transform="translate(138 514) scale(0.93)" />
+      <use href="#pine" transform="translate(144 523) scale(0.50)" />
+      <use href="#pine" transform="translate(150 529) scale(0.43)" />
+      <use href="#pine" transform="translate(156 533) scale(0.84)" />
+    </g>
+    <g color="#102c70">
+      <use href="#pine" transform="translate(943 512) scale(0.70)" />
+      <use href="#pine" transform="translate(949 502) scale(1.02)" />
+      <use href="#pine" transform="translate(955 494) scale(0.77)" />
+      <use href="#pine" transform="translate(961 486) scale(0.40)" />
+      <use href="#pine" transform="translate(967 481) scale(0.57)" />
+      <use href="#pine" transform="translate(973 478) scale(0.98)" />
+      <use href="#pine" transform="translate(979 476) scale(0.89)" />
+      <use href="#pine" transform="translate(985 476) scale(0.46)" />
+      <use href="#pine" transform="translate(991 476) scale(0.46)" />
+      <use href="#pine" transform="translate(997 475) scale(0.89)" />
+      <use href="#pine" transform="translate(1003 472) scale(0.98)" />
+      <use href="#pine" transform="translate(1009 468) scale(0.57)" />
+      <use href="#pine" transform="translate(1015 462) scale(0.40)" />
+      <use href="#pine" transform="translate(1021 453) scale(0.77)" />
+      <use href="#pine" transform="translate(1027 444) scale(1.02)" />
+      <use href="#pine" transform="translate(1033 434) scale(0.69)" />
+      <use href="#pine" transform="translate(1039 425) scale(0.38)" />
+      <use href="#pine" transform="translate(1045 417) scale(0.64)" />
+      <use href="#pine" transform="translate(1051 411) scale(1.01)" />
+      <use href="#pine" transform="translate(1057 407) scale(0.82)" />
+      <use href="#pine" transform="translate(1063 405) scale(0.42)" />
+      <use href="#pine" transform="translate(1069 404) scale(0.52)" />
+      <use href="#pine" transform="translate(1075 404) scale(0.94)" />
+      <use href="#pine" transform="translate(1081 403) scale(0.93)" />
+    </g>
+    <g fill="none" stroke="#25447c" stroke-width="3" stroke-linecap="round">
+      <path d="M92 115q10 1 14 8 5-11 18-13M135 87q6 1 10 6 6-9 14-9M62 80q9 0 13 7 4-7 14-9" />
+    </g>
+    <rect class="paper" x="223" y="45" width="634" height="371" rx="26" fill="url(#paper)" stroke="white" stroke-width="2" filter="url(#shadow)" />
+    <path d="M223 123H857" stroke="#d3def0" />
+    <g transform="translate(259 85)">
+      <circle r="7" fill="#ff6b61" />
+      <circle cx="23" r="7" fill="#ffbf42" />
+      <circle cx="46" r="7" fill="#39c787" />
+    </g>
+    <text x="338" y="96" font-size="32" font-weight="700" letter-spacing="-1">Inbox</text>
+    <rect x="618" y="61" width="210" height="47" rx="15" fill="#e6eef9" />
+    <rect class="fade" x="622" y="65" width="77" height="39" rx="12" fill="white" />
+    <text x="660" y="92" font-size="20" font-weight="600" text-anchor="middle">All</text>
+    <text x="762" y="92" font-size="20" text-anchor="middle">Unread</text>
+    <g class="active">
+      <rect x="701" y="65" width="123" height="39" rx="12" fill="#1664e9" />
+      <text x="762" y="92" font-size="20" fill="white" text-anchor="middle" font-weight="600">Unread</text>
+    </g>
+    <g transform="translate(0 158)">
+      <g class="stay">
+        <circle cx="259" r="6" fill="#1877ef" />
+        <circle cx="299" r="22" fill="#cde8ff" />
+        <text x="299" y="7" font-size="19" text-anchor="middle" font-weight="700" fill="#15449b">M</text>
+        <text x="337" y="8" font-size="22" font-weight="700">Maya Chen</text>
+        <text x="503" y="8" font-size="21" fill="#405275">Photos from the hike</text>
+        <text x="797" y="7" text-anchor="end" font-size="18" fill="#526788">9:42</text>
+        <path d="M337 34H817" stroke="#e0e6f0" />
+      </g>
+    </g>
+    <g transform="translate(0 227)">
+      <g class="fade">
+        <circle cx="299" r="22" fill="#ffe1c9" />
+        <text x="299" y="7" font-size="19" text-anchor="middle" font-weight="700" fill="#a63f16">J</text>
+        <text x="337" y="8" font-size="22" font-weight="400">Jon Bell</text>
+        <text x="503" y="8" font-size="21" fill="#405275">Updated itinerary</text>
+        <text x="797" y="7" text-anchor="end" font-size="18" fill="#526788">9:15</text>
+        <path d="M337 34H817" stroke="#e0e6f0" />
+      </g>
+    </g>
+    <g transform="translate(0 296)">
+      <g class="rise">
+        <circle cx="259" r="6" fill="#1877ef" />
+        <circle cx="299" r="22" fill="#dfd8ff" />
+        <text x="299" y="7" font-size="19" text-anchor="middle" font-weight="700" fill="#5936ae">N</text>
+        <text x="337" y="8" font-size="22" font-weight="700">Nora Lee</text>
+        <text x="503" y="8" font-size="21" fill="#405275">Cabin reservation</text>
+        <text x="797" y="7" text-anchor="end" font-size="18" fill="#526788">8:50</text>
+        <path class="fade" d="M337 34H817" stroke="#e0e6f0" />
+      </g>
+    </g>
+    <g transform="translate(0 365)">
+      <g class="fade">
+        <circle cx="299" r="22" fill="#bbf3e9" />
+        <text x="299" y="7" font-size="19" text-anchor="middle" font-weight="700" fill="#0a625a">A</text>
+        <text x="337" y="8" font-size="22" font-weight="400">Alex Kim</text>
+        <text x="503" y="8" font-size="21" fill="#405275">Weekend plans</text>
+        <text x="797" y="7" text-anchor="end" font-size="18" fill="#526788">8:24</text>
+      </g>
+    </g>
+    <g class="done">
+      <rect x="405" y="322" width="270" height="52" rx="26" fill="#e6fff5" filter="url(#shadow)" />
+      <path d="M431 348l6 6 12-13" stroke="#068464" stroke-width="4" fill="none" stroke-linecap="round" />
+      <text x="464" y="356" font-size="22" font-weight="600" fill="#075843">2 unread emails</text>
+    </g>
+    <path class="trail" d="M727 465C958 395 999 200 828 120" fill="none" stroke="white" stroke-width="4" pathLength="540" stroke-dasharray="540 540" opacity=".83" />
+    <rect x="302" y="450" width="476" height="86" rx="43" fill="#0b1a3f" stroke="#97cdff" stroke-width="2" filter="url(#shadow)" />
+    <g>
+      <rect class="bar" x="339" y="487" width="4" height="12" rx="2" fill="#64dbff" style="animation-delay:-0s" />
+      <rect class="bar" x="346" y="479.5" width="4" height="27" rx="2" fill="#64dbff" style="animation-delay:-0.15s" />
+      <rect class="bar" x="353" y="471.5" width="4" height="43" rx="2" fill="#64dbff" style="animation-delay:-0.3s" />
+      <rect class="bar" x="360" y="481.5" width="4" height="23" rx="2" fill="#64dbff" style="animation-delay:-0.44999s" />
+      <rect class="bar" x="367" y="476" width="4" height="34" rx="2" fill="#64dbff" style="animation-delay:-0.6s" />
+      <rect class="bar" x="374" y="485" width="4" height="16" rx="2" fill="#64dbff" style="animation-delay:-0.75s" />
+      <rect class="bar" x="381" y="488.5" width="4" height="9" rx="2" fill="#64dbff" style="animation-delay:-0.89999s" />
+      <text x="407" y="503" fill="white" font-size="28" font-weight="500" letter-spacing="-.6">Show only unread emails</text>
+    </g>
+    <circle class="pulse" cx="807" cy="98" r="20" stroke="#139ffe" fill="none" stroke-width="3" />
+    <g transform="translate(824 117)">
+      <g class="pointer">
+        <circle r="43" fill="#0085e9" opacity=".17" />
+        <use href="#mark" transform="translate(0 0) scale(0.11692) translate(-516 -498)" />
+      </g>
+    </g>
+  </g>
+</svg>
