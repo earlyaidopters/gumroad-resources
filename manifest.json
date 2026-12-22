@@ -1,6 +1,21 @@
 {
-  "count": 223,
+  "count": 224,
   "products": [
+    {
+      "slug": "opus-56-safety-guide-findings-guardrail-kit",
+      "permalink": "opus-5-6-weird-findings-kit",
+      "numeric_id": 0,
+      "name": "Opus 5.6 Safety Guide Findings & Guardrail Kit",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "a6377e2168f334d8",
+      "files": [
+        "OPUS-5.6-WEIRD-FINDINGS-GUIDE.pdf",
+        "opus-5-6-weird-findings-kit.zip"
+      ],
+      "has_content": true
+    },
     {
       "slug": "hover-open-source-desktop-ai-reverse-engineering-guide",
       "permalink": "hover-open-source-ai",

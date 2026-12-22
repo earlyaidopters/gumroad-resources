@@ -1,0 +1,35 @@
+{
+  "name": "Opus 5.6 Safety Guide Findings & Guardrail Kit",
+  "external_id": "WAGbvem2fHvyPD892Ex8JA==",
+  "permalink": "opus-5-6-weird-findings-kit",
+  "unique_permalink": "opus-5-6-weird-findings-kit",
+  "custom_permalink": "opus-5-6-weird-findings-kit",
+  "url": "https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "# What You Get\n\nAnthropic's Claude Opus 5.6 launch comes with a 276-page System Card, an updated Constitution, new privacy fine print, and a downgrade ladder that most users never read until a normal prompt gets flagged. This free companion kit from Mark Kashef's video \"Claude Opus 5.6 Has a Censorship Problem\" gives you the complete, page-cited list of the strangest findings plus the exact copy-paste files from the second half of the video.\n\n- \n9-Page Visual Dossier (PDF): All 21 verified findings with exact PDF page numbers, direct quotes, plain-English explanations, context, and clickable primary-source and video-receipt links. Covers the 19-agent authority conflict and undisclosed draft revert PR (pp. 117-118), silent message edits (pp. 118-119), 6-hour substitute search (p. 119), 600 simulated reviews (p. 116), slower GPU kernels (pp. 102-103), scrubbed criticism (p. 149), the 11.4-point STEM Professor Bench drop (pp. 229-230), baked-in training caps (pp. 13-14), internal bio monitoring differences (pp. 34-35), Claude's Constitution, Privacy Policy exceptions, and the full fallback ladder.\n\n- \nCurated Video Tweet Receipts: One clean, clickable list of the 23 launch-day X posts, screenshots, and viewer reports referenced in the video (family tree, Collatz, Christmas movie diorama, biology web search, tokenizer + Anthropic employee reply, travel-ban reports, and prompt extraction), clearly separated from official Anthropic docs.\n\n- \nStrict Source Separation: Official Anthropic documents (System Card, Constitution, Privacy Policy, Consumer Terms, Help Center, and co-founder post) are kept completely separate from attributed user posts and the clearly labeled Unofficial / Community-Extracted Web App System Prompt highlights.\n\n- \n3-Line Overcaution Guardrail: Mark's exact three copy-paste lines for CLAUDE.md, AGENTS.md, or Claude Project instructions, paired with an honest explanation of what it targets (model-level Overcaution, not server-side classifiers).\n\n- \nPolicy-Compliance Prompt: The exact prompt template Mark used at 10:47 in the video to clarify legitimate, permitted tasks against Anthropic's official policies, plus the fresh-chat Sonnet 5.6 switch checklist.\n\n- \nFull Offline Markdown Kit: Every guide, receipt link list, prompt, and guardrail file bundled inside one clean ZIP archive with START-HERE.md alongside the instant-read standalone PDF.\n\nEducational kit for legitimate, in-policy workflows only. Nothing in this kit attempts to evade or bypass Anthropic's Usage Policy or safety filters. All page citations, quotes, fallback routes, and policy references reflect Anthropic's December 21 to 22, 2026 launch documentation, and provider terms or safeguards can change over time.\n\nOpen the standalone PDF first for a fast 5-minute scan, or unzip the kit and open START-HERE.md to grab the copy-paste guardrail and prompt files immediately.",
+  "files": [
+    {
+      "file": "OPUS-5.6-WEIRD-FINDINGS-GUIDE.pdf",
+      "source_revision": "6d796ef50498b8cbc16235e897a9a305fd9af5e141f1461189a7b8e78dd2d72c",
+      "expected_bytes": 1149411,
+      "status": "downloaded",
+      "bytes": 1149411,
+      "source_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f",
+      "local_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f"
+    },
+    {
+      "file": "opus-5-6-weird-findings-kit.zip",
+      "source_revision": "7b1676012ace3beef9d6a9256520e7ffa3494a1f731bd6b71cb0c33688273945",
+      "expected_bytes": 764276,
+      "status": "downloaded",
+      "bytes": 764276,
+      "source_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
+      "local_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
+      "unpacked_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e"
+    }
+  ],
+  "has_rich_content": true
+}

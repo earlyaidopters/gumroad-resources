@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**222 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**223 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 22, 2026 at 04:48 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/51178110742) · 222/222 published resources accounted for; 410 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 22, 2026 at 05:33 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/51186932970) · 223/223 published resources accounted for; 412 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,6 +15,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+| <a href="https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit"><img src="https://public-files.gumroad.com/7svm1isgq252gxu8xa2j29qt3lv9" width="200"></a> | [Opus 5.6 Safety Guide Findings & Guardrail Kit](resources/opus-56-safety-guide-findings-guardrail-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit) |
 | <a href="https://youtu.be/nuDQ-xR0nLY"><img src="https://i.ytimg.com/vi/nuDQ-xR0nLY/maxresdefault.jpg" width="200"></a> | [Hover: Open-Source Desktop AI + Reverse-Engineering Guide](resources/hover-open-source-desktop-ai-reverse-engineering-guide/) | [▶ Watch](https://youtu.be/nuDQ-xR0nLY) | [Gumroad](https://markkashef.gumroad.com/l/hover-open-source-ai) |
 | <a href="https://markkashef.gumroad.com/l/sf-ig-google-cloud-300"><img src="https://public-files.gumroad.com/ob8yntmjrtaeg2xtutl5qutuqug2" width="200"></a> | [Your First Google Cloud GPU \| The $300 Credit Guide](resources/your-first-google-cloud-gpu-the-300-credit-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-cloud-300) |
 | <a href="https://markkashef.gumroad.com/l/sf-ig-freefall-setup"><img src="https://public-files.gumroad.com/h71b2oy6a9wguiwfatebjcu0iwwg" width="200"></a> | [Freefall \| Your first voice command](resources/freefall-your-first-voice-command/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-freefall-setup) |
@@ -24,7 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
 | <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
 |  | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
-|  | [10 Claude Code Tools Worth a First Run](resources/10-claude-code-tools-worth-a-first-run/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-install-links) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (92)
+- [Other](#other) (93)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,7 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Opus 5.6 Safety Guide Findings & Guardrail Kit](resources/opus-56-safety-guide-findings-guardrail-kit/) | Anthropic's Claude Opus 5.6 launch comes with a 276 page System Card, an updated Constitution, new privacy fine print, and a downgrade ladder that… | - | [Gumroad](https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit) |
 | [Hover: Open-Source Desktop AI + Reverse-Engineering Guide](resources/hover-open-source-desktop-ai-reverse-engineering-guide/) | Hover is the open source, voice first desktop assistant from my video that pairs fast screen control with a Jarvis style assistant you actually own. | [▶ Watch](https://youtu.be/nuDQ-xR0nLY) | [Gumroad](https://markkashef.gumroad.com/l/hover-open-source-ai) |
 | [Your First Google Cloud GPU \| The $300 Credit Guide](resources/your-first-google-cloud-gpu-the-300-credit-guide/) | Check your Google Cloud credit and set a stop timer before you rent your first NVIDIA GPU. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-cloud-300) |
 | [Freefall \| Your first voice command](resources/freefall-your-first-voice-command/) | Freefall \| Your first voice command I’d start with “scroll down” before letting an app click around my Mac. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-freefall-setup) |
