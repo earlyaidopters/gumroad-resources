@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-22T08:46:19.557743+00:00",
-  "source_index_observed_at": "2026-12-22T08:44:21Z",
-  "run_url": "https://github.com/earlyaidopters/gumroad-resources/actions/runs/51013703582",
+  "verified_at": "2026-12-22T09:46:20.173275+00:00",
+  "source_index_observed_at": "2026-12-22T09:44:23Z",
+  "run_url": "https://github.com/earlyaidopters/gumroad-resources/actions/runs/51025360458",
   "published_products": 222,
   "mirrored_products": 222,
   "attachments_verified": 410,
