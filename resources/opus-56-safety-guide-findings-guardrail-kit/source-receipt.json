@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "WAGbvem2fHvyPD892Ex8JA==",
+  "fingerprint": "f5a0933fd8ccdf37eb684929fd2c7676e38b7dc6adecdbed12aa2c5aa9de33e6",
+  "source_saved_at": "2026-12-23T06:10:23.816311+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "OPUS-5.6-WEIRD-FINDINGS-GUIDE.pdf",
+      "source_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f",
+      "mirrored_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f",
+      "status": "downloaded"
+    },
+    {
+      "file": "opus-5-6-weird-findings-kit.zip",
+      "source_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
+      "mirrored_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
+      "status": "downloaded"
+    }
+  ]
+}

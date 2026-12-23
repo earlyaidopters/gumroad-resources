@@ -15,7 +15,7 @@
       "file": "OPUS-5.6-WEIRD-FINDINGS-GUIDE.pdf",
       "source_revision": "6d796ef50498b8cbc16235e897a9a305fd9af5e141f1461189a7b8e78dd2d72c",
       "expected_bytes": 1149411,
-      "status": "cached",
+      "status": "downloaded",
       "bytes": 1149411,
       "source_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f",
       "local_sha256": "9313d2f6d2c187fca6ae0a135fc0a9658ae8b197fdf9fcdb573595076899095f"
@@ -24,7 +24,7 @@
       "file": "opus-5-6-weird-findings-kit.zip",
       "source_revision": "7b1676012ace3beef9d6a9256520e7ffa3494a1f731bd6b71cb0c33688273945",
       "expected_bytes": 764276,
-      "status": "cached",
+      "status": "downloaded",
       "bytes": 764276,
       "source_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
       "local_sha256": "dd11a302ff614b2b7b247c9c45d55883349484f931d70275aa102b9b0ecfc40e",
