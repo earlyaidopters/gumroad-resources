@@ -1,6 +1,8 @@
 # Opus 5.6 Safety Guide Findings & Guardrail Kit
 
-![cover](https://public-files.gumroad.com/7svm1isgq252gxu8xa2j29qt3lv9)
+[![watch on YouTube](https://i.ytimg.com/vi/oJZ8NUy_c24/maxresdefault.jpg)](https://youtu.be/oJZ8NUy_c24)
+
+**▶ Watch the video → https://youtu.be/oJZ8NUy_c24**
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit**
 
