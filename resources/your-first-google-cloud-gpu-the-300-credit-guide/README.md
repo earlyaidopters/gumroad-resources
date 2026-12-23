@@ -1,5 +1,7 @@
 # Your First Google Cloud GPU | The $300 Credit Guide
 
+![cover](https://public-files.gumroad.com/ob8yntmjrtaeg2xtutl5qutuqug2)
+
 **Get it on Gumroad → https://markkashef.gumroad.com/l/sf-ig-google-cloud-300**
 
 `published` · CAD$0+
