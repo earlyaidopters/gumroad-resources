@@ -2,10 +2,10 @@
 
 Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in sync. Each folder holds the actual files (zips unpacked so you can browse them on GitHub), the resource content page, and a README. Where a resource came from a YouTube video, the video is paired to it. Watch or star this repo to catch every new drop.
 
-**223 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
+**225 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: December 29, 2026 at 03:57 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/52611762895) · 223/223 published resources accounted for; 412 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: December 29, 2026 at 04:39 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/52618925047) · 225/225 published resources accounted for; 416 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
@@ -15,6 +15,8 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | | Resource | Watch | Get it |
 |---|---|---|---|
+|  | [Google Flow Product Ad Prompt Kit](resources/google-flow-product-ad-prompt-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-flow-product-ads) |
+|  | [Claude iPhone Widget Prompt Kit](resources/claude-iphone-widget-prompt-kit/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-iphone-widgets) |
 | <a href="https://youtu.be/oJZ8NUy_c24"><img src="https://i.ytimg.com/vi/oJZ8NUy_c24/maxresdefault.jpg" width="200"></a> | [Opus 5.6 Safety Guide Findings & Guardrail Kit](resources/opus-56-safety-guide-findings-guardrail-kit/) | [▶ Watch](https://youtu.be/oJZ8NUy_c24) | [Gumroad](https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit) |
 | <a href="https://youtu.be/nuDQ-xR0nLY"><img src="https://i.ytimg.com/vi/nuDQ-xR0nLY/maxresdefault.jpg" width="200"></a> | [Hover: Open-Source Desktop AI + Reverse-Engineering Guide](resources/hover-open-source-desktop-ai-reverse-engineering-guide/) | [▶ Watch](https://youtu.be/nuDQ-xR0nLY) | [Gumroad](https://markkashef.gumroad.com/l/hover-open-source-ai) |
 | <a href="https://markkashef.gumroad.com/l/sf-ig-google-cloud-300"><img src="https://public-files.gumroad.com/ob8yntmjrtaeg2xtutl5qutuqug2" width="200"></a> | [Your First Google Cloud GPU \| The $300 Credit Guide](resources/your-first-google-cloud-gpu-the-300-credit-guide/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-cloud-300) |
@@ -23,8 +25,6 @@ The newest resources with their videos. Updates automatically on every sync.
 | <a href="https://markkashef.gumroad.com/l/sf-ig-skydive-first-session"><img src="https://public-files.gumroad.com/jjwdzjk3xx7u4dt6wmoze4xuj5oi" width="200"></a> | [Skydive First Session](resources/skydive-first-session/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-skydive-first-session) |
 | <a href="https://youtu.be/wsxJLO6EjN4"><img src="https://i.ytimg.com/vi/wsxJLO6EjN4/maxresdefault.jpg" width="200"></a> | [Weight-Space Programming Arena \| Prompts, Edited Weights, Tests & Live Demo](resources/weight-space-programming-arena-prompts-edited-weights-tests-live-demo/) | [▶ Watch](https://youtu.be/wsxJLO6EjN4) | [Gumroad](https://markkashef.gumroad.com/l/weight-space-programming-arena) |
 |  | [Set Up the Claude Code Advisor](resources/set-up-the-claude-code-advisor/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-code-advisor-setup) |
-| <a href="https://youtu.be/p8z7mUx4uck"><img src="https://i.ytimg.com/vi/p8z7mUx4uck/maxresdefault.jpg" width="200"></a> | [Google Colab Offload Kit v2 (6 Cloud GPU Workflows)](resources/google-colab-offload-kit-v2-6-cloud-gpu-workflows/) | [▶ Watch](https://youtu.be/p8z7mUx4uck) | [Gumroad](https://markkashef.gumroad.com/l/google-colab-offload-kit-v2) |
-|  | [7 Claude Code Skills to Try on One Project](resources/7-claude-code-skills-to-try-on-one-project/) | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-seven-claude-code-skills) |
 
 ## Categories
 
@@ -33,7 +33,7 @@ The newest resources with their videos. Updates automatically on every sync.
 - [🧠 Custom GPTs & AI Agents](#custom-gpts-ai-agents) (26)
 - [🗂️ Frameworks, Meta Techniques & Experiments](#frameworks-meta-techniques-experiments) (23)
 - [📊 Tools, Cheat Sheets & Evaluations](#tools-cheat-sheets-evaluations) (15)
-- [Other](#other) (93)
+- [Other](#other) (95)
 
 ## 🎯 Prompting & Engineering Skills
 
@@ -194,6 +194,8 @@ The newest resources with their videos. Updates automatically on every sync.
 
 | Resource | What it is | Video | Get it |
 |---|---|---|---|
+| [Google Flow Product Ad Prompt Kit](resources/google-flow-product-ad-prompt-kit/) | Make a first product ad in Google Flow with Veo 3.1 Lite. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-flow-product-ads) |
+| [Claude iPhone Widget Prompt Kit](resources/claude-iphone-widget-prompt-kit/) | Build five useful Claude widgets for your iPhone. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-claude-iphone-widgets) |
 | [Opus 5.6 Safety Guide Findings & Guardrail Kit](resources/opus-56-safety-guide-findings-guardrail-kit/) | Anthropic's Claude Opus 5.6 launch comes with a 276 page System Card, an updated Constitution, new privacy fine print, and a downgrade ladder that… | [▶ Watch](https://youtu.be/oJZ8NUy_c24) | [Gumroad](https://markkashef.gumroad.com/l/opus-5-6-weird-findings-kit) |
 | [Hover: Open-Source Desktop AI + Reverse-Engineering Guide](resources/hover-open-source-desktop-ai-reverse-engineering-guide/) | Hover is the open source, voice first desktop assistant from my video that pairs fast screen control with a Jarvis style assistant you actually own. | [▶ Watch](https://youtu.be/nuDQ-xR0nLY) | [Gumroad](https://markkashef.gumroad.com/l/hover-open-source-ai) |
 | [Your First Google Cloud GPU \| The $300 Credit Guide](resources/your-first-google-cloud-gpu-the-300-credit-guide/) | Check your Google Cloud credit and set a stop timer before you rent your first NVIDIA GPU. | - | [Gumroad](https://markkashef.gumroad.com/l/sf-ig-google-cloud-300) |

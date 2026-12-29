@@ -1,6 +1,36 @@
 {
-  "count": 224,
+  "count": 226,
   "products": [
+    {
+      "slug": "google-flow-product-ad-prompt-kit",
+      "permalink": "sf-ig-google-flow-product-ads",
+      "numeric_id": 0,
+      "name": "Google Flow Product Ad Prompt Kit",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "ed9d39474e24eaf5",
+      "files": [
+        "Google-Flow-Product-Ad-Prompt-Kit.pdf",
+        "Google-Flow-Product-Ad-Prompts.txt"
+      ],
+      "has_content": true
+    },
+    {
+      "slug": "claude-iphone-widget-prompt-kit",
+      "permalink": "sf-ig-claude-iphone-widgets",
+      "numeric_id": 0,
+      "name": "Claude iPhone Widget Prompt Kit",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "0300d82979e89e5d",
+      "files": [
+        "Claude-iPhone-Widget-Prompt-Kit.pdf",
+        "Claude-iPhone-Widget-Prompts.txt"
+      ],
+      "has_content": true
+    },
     {
       "slug": "opus-56-safety-guide-findings-guardrail-kit",
       "permalink": "opus-5-6-weird-findings-kit",

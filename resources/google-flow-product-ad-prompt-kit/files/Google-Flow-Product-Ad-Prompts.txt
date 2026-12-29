@@ -1,0 +1,67 @@
+GOOGLE FLOW PRODUCT AD PROMPT KIT
+Three copy-paste prompts for Veo 3.1 Lite
+By Mark Kashef
+
+START HERE
+Open Google Flow on a computer and start a project. Use the standard prompt box. Choose Video and Veo 3.1 Lite, then set 9:16, 720p and one output. Choose the mode and duration shown on the prompt card.
+Use your own product photos. Crop to 9:16 before uploading. Keep the product sharp, well lit and easy to distinguish from the background. For two frames, keep the product the same size and in the same spot.
+Paste one prompt, generate one clip and watch it at full size. Verify the product shape, label, contact shadows and movement. Add your own offer and CTA in the editor. Use a real product photo if precise label text is essential.
+
+CREDITS
+Google lists 50 daily credits for eligible users and 10 credits per Veo 3.1 Lite generation for users outside Ultra. One run of each prompt would use 30 credits at that rate. Confirm your cost before you generate. Model access and free video generation can vary by region and demand.
+
+The settings were checked against Google’s documentation. The prompts are ready to paste. Review generated results before publishing an ad.
+
+01 / THE LIGHT-SWEEP REVEAL
+A six-second hero ad for a launch, restock or new color.
+Veo 3.1 Lite | Frames / Start frame | 6 seconds | 9:16 | 720p | 1 output
+
+QUICK SETUP
+Upload a vertical photo of your full product on a plain surface as the start frame. Leave enough room around the edges for a small push-in. Paste the prompt and generate one clip.
+
+PASTE INTO FLOW
+Start exactly on the uploaded frame. Keep the product still on the surface. Over the first two seconds, a narrow band of soft side light moves across the product to reveal its texture. The camera slowly pushes in a little, keeping the entire product in frame. Hold the final composition for one second. Preserve the exact shape, color, scale, packaging and marks from the image. Natural contact shadow, clean studio background, smooth motion. Keep the upper third clear for a headline. Ambient room tone only. No new text or graphic overlays.
+
+MAKE IT YOURS
+Swap the uploaded photo. Change “soft side light” to “warm window light” for wood or fabric, or “a broad white reflection” for glass or metal.
+
+CHECK THE OUTPUT
+If the product shifts or the light washes out the label, simplify to a locked camera and one soft light sweep. Add a short headline and CTA over the final hold.
+
+02 / THE ONE-MOVE DEMO
+An eight-second lifestyle ad that puts the product in a real setting.
+Veo 3.1 Lite | Ingredients / Product photo | 8 seconds | 9:16 | 720p | 1 output
+
+QUICK SETUP
+Choose Ingredients. Add one clean product photo and select it in the prompt box so Flow can use it as a reference. Paste the prompt and generate one clip.
+
+PASTE INTO FLOW
+Create one continuous vertical product-ad shot with the uploaded ingredient as the exact product. At a sunlit home workspace, an adult hand gently places the product on a bare wooden desk, then leaves the frame. Film at desk height from a three-quarter angle and keep the camera steady. Give the viewer two seconds to see the product clearly once it is set down. Preserve its silhouette, color, material, label and real-world scale. Keep the fingers clear of the branding and match the product's contact shadow to the window light. Soft room tone and a quiet set-down sound. No dialogue, captions or invented features.
+
+MAKE IT YOURS
+Change “home workspace” to a kitchen counter, bathroom shelf or shop workbench. Replace “gently places the product” with one action it actually supports, such as opening a verified cap.
+
+CHECK THE OUTPUT
+Check hands, grip and contact with the surface. If contact looks wrong, leave the product on the desk and have the hand slide an unrelated prop out of frame. Add one factual benefit as an overlay.
+
+03 / THE TWO-SCENE SWITCH
+A four-second ad that changes the setting while the product stays recognizable.
+Veo 3.1 Lite | Frames / Start and end | 4 seconds | 9:16 | 720p | 1 output
+
+QUICK SETUP
+Upload a studio product photo as the start frame and a photo of the same product in use as the end frame. Align the product's position, size and angle across both images. Paste the prompt.
+
+PASTE INTO FLOW
+Start exactly on the first frame and finish exactly on the second frame. Keep the product in the same position and at the same scale throughout. Hold the opening composition briefly. A soft dark foreground object passes close to the lens from left to right, briefly covering the entire frame. Reveal the second setting as the object clears. The product stays the same shape, material, color and design on both sides of the wipe. Keep the camera locked and hold the final frame for the offer. Use a soft cloth swish only. No new text, graphics or extra products.
+
+MAKE IT YOURS
+Change the frame pair for a studio-to-desk, shelf-to-packing-table or kitchen-to-picnic switch. Change the foreground object to a cloth or cardboard panel that fits the setting.
+
+CHECK THE OUTPUT
+If the product appears to morph, align the two photos more tightly or use a wider wipe. If the transition still drifts, cut between the original images in your editor and add the CTA.
+
+OFFICIAL REFERENCES
+Open Google Flow  https://labs.google/fx/tools/flow
+Create videos in Flow  https://support.google.com/flow/answer/16353334
+Veo 3.1 Lite modes and durations  https://support.google.com/flow/answer/16352836
+Flow credit costs and availability  https://support.google.com/flow/answer/16526234

@@ -1,0 +1,40 @@
+CLAUDE IPHONE WIDGETS
+Four practical prompts + one bonus
+Mark Kashef | AI for Founders
+
+Start here
+Use the latest Claude iPhone app, iOS 26.4 or newer, and an eligible Pro, Max or Ultra plan. Custom widgets are in beta. Replace the bracketed details, paste one prompt into a regular Claude chat, and review the preview. On your Home Screen, touch and hold, then tap Edit > Add Widget > Claude. Swipe to Widgets in the size you want, tap Add Widget, then Choose and select your widget.
+
+01 | Morning dashboard
+Setup: Connect Google Calendar and Gmail in Claude. Set your time zone and briefing time. After previewing with sample data, confirm the daily task under Scheduled and check the widget after its first run.
+
+Create a medium iPhone Home Screen widget that shows my day in [TIME ZONE]. Set up a daily scheduled task at [TIME] that reads my connected Google Calendar and Gmail. Show the next three events with their start times and up to three emails that need a response today, with a short reason for each. Exclude newsletters and automated notifications. Do not display email bodies, private meeting details or sensitive sender information. Label today's date and the last successful update. If either connector is unavailable, show 'Needs reconnect' for that section. Read only. Do not send, archive or edit anything. Preview using sample data and ask before enabling the schedule.
+
+02 | Spending tracker
+Setup: Put a few sample transactions in a Google Sheet with Date, Category and Amount columns. Connect Google Drive in Claude, specify the sheet and tab, and compare the widget total with your own sum before using real data.
+
+Create a medium widget using my connected Google Sheets file [SHEET NAME] and tab [TAB NAME]. Assume columns Date, Category and Amount. Ask me to confirm the currency, which date range to use, and my monthly budget before calculating. Show month-to-date spending, remaining budget and the top three categories by spend. Use only transactions from the current month, exclude transfers and refunds unless I specify otherwise, flag missing or malformed rows, and round consistently. Show the last successful refresh and a simple progress bar. Use aggregate figures only. Do not change the spreadsheet or connect directly to my bank. Preview with fictional data first.
+
+03 | Habit streak
+Setup: Name one habit and confirm your local time zone. After adding the widget, log today, tap again to check for double-counting, then undo the test entry.
+
+Create a small widget for one daily habit, [HABIT NAME]. Show a seven-day row of checkmarks, the current streak and a single button to log today. Store entries on this device. Ask for my local time zone and start date. Allow undoing today's checkmark, prevent double-counting, and reset the streak only after a missed local day. Use local state for taps and skip connectors and location. Show me how to export entries if export is available. Otherwise explain where they're stored.
+
+04 | Vacation countdown
+Setup: Enter the trip date in YYYY-MM-DD format and choose the time zone where the trip starts. Test with tomorrow's date first, then enter the real date in the original Claude chat.
+
+Create a small widget counting down to [TRIP NAME] starting on [DATE] in [TIME ZONE]. Show whole days remaining, today's date and a short label. At zero days, show 'Trip starts today'; after the start date, show elapsed days. Let me change the date without rebuilding the layout. Use device date arithmetic, not a scheduled AI task or booking connector. Do not expose addresses, flight numbers or reservation details. Ask me to confirm the start date before finalizing.
+
+05 | Bonus focus window
+Setup: Connect Google Calendar. Choose the calendars and work hours to check, then test on a day where you already know your longest gap. Check the last refresh time before relying on it.
+
+Create a medium iPhone widget that finds my longest available focus block today. Read [CALENDAR NAMES] from Google Calendar during [WORK HOURS] in [TIME ZONE]. Start from the current time if the workday has started. Merge overlapping busy events, honor busy all-day events, ignore declined events and anything marked Free, and leave [BUFFER MINUTES] around meetings. Show the longest remaining gap that is at least [MINIMUM MINUTES], with its start, end and duration. If two gaps tie, show the earlier one. If no gap qualifies, say 'No focus block left today.' Show the last successful refresh. If the calendar can't be read, say 'Calendar unavailable.' Keep calendar access read-only and show times without event titles. Preview with sample events first.
+
+Before you rely on the widget
+Review the preview, validate totals or dates with a small known example, and approve only necessary access. A live widget normally refreshes when iOS permits; Anthropic describes about 15 to 60 minutes for frequently viewed widgets, not continuous real-time updates. Open Claude regularly to maintain connected widgets. A normal widget can use one connected app; a scheduled task can combine apps. The morning dashboard uses the latter. The plan's usage limit and enabled paid usage credits apply to Claude requests and scheduled runs, even while the app is closed. If you want to stop a scheduled update, remove the task from Scheduled as well as the widget. Local inputs may be lost when you sign out, delete the app or switch devices; keep important records separately. Lock Screen widgets can expose private values; avoid sensitive data and review device privacy settings.
+
+These prompts were checked against Claude's documentation. Device testing is still pending. Beta features and connector availability may vary.
+
+Official setup and limits:
+https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
+https://claude.com/changelog/home-screen-widgets-from-claude

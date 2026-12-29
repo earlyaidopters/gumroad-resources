@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-29T20:57:56.834189+00:00",
-  "source_index_observed_at": "2026-12-29T20:55:26Z",
-  "run_url": "https://github.com/earlyaidopters/gumroad-resources/actions/runs/52611762895",
-  "published_products": 223,
-  "mirrored_products": 223,
-  "attachments_verified": 412,
+  "verified_at": "2026-12-29T21:39:12.233054+00:00",
+  "source_index_observed_at": "2026-12-29T21:36:47Z",
+  "run_url": "https://github.com/earlyaidopters/gumroad-resources/actions/runs/52618925047",
+  "published_products": 225,
+  "mirrored_products": 225,
+  "attachments_verified": 416,
   "oversized_attachments_on_gumroad": 1,
-  "manifest_sha256": "50556cc16959d8316d6417d49ad89df43c17cdd3eea91a13c2d7ba4e543d55cd",
-  "video_pairing_status": "current"
+  "manifest_sha256": "0d8c8d29f882abb592243bb33d24e45a0ba784ff296141e55453de34748dd8fd",
+  "video_pairing_status": "failed"
 }

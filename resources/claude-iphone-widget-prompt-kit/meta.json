@@ -1,0 +1,34 @@
+{
+  "name": "Claude iPhone Widget Prompt Kit",
+  "external_id": "pMT_7rnO7o29EPrnevrmPA==",
+  "permalink": "sf-ig-claude-iphone-widgets",
+  "unique_permalink": "sf-ig-claude-iphone-widgets",
+  "custom_permalink": "sf-ig-claude-iphone-widgets",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-claude-iphone-widgets",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Build five useful Claude widgets for your iPhone. Get ready-to-paste prompts and quick setup steps for a morning briefing, monthly spending tracker, daily habit streak, vacation countdown, and a bonus focus window that finds the longest gap in your calendar.\nIncludes a PDF and a copyable text file. Start with sample data and preview your widget before connecting your accounts.\nRequires the latest Claude app, iOS 26.4 or later, and a Pro, Max or Ultra plan.",
+  "files": [
+    {
+      "file": "Claude-iPhone-Widget-Prompt-Kit.pdf",
+      "source_revision": "122f22149562eccc84b73a2de44069955d7058199eae0c2660f069ee444c8009",
+      "expected_bytes": 8098,
+      "status": "downloaded",
+      "bytes": 8098,
+      "source_sha256": "930642dc22f69098bd565c3d75c1d6a47c5701af78b44a08310ec283b13e302d",
+      "local_sha256": "930642dc22f69098bd565c3d75c1d6a47c5701af78b44a08310ec283b13e302d"
+    },
+    {
+      "file": "Claude-iPhone-Widget-Prompts.txt",
+      "source_revision": "6e34cb7ddb24682c23285dab3ea5fee732bcfdd58c84e5633dd70e3f6f2c6f19",
+      "expected_bytes": 5857,
+      "status": "downloaded",
+      "bytes": 5857,
+      "source_sha256": "68b4040e86dab9ba9ef822ec97eff7e3e4c28c95d6da26bb646d5539ec6f9d3b",
+      "local_sha256": "68b4040e86dab9ba9ef822ec97eff7e3e4c28c95d6da26bb646d5539ec6f9d3b"
+    }
+  ],
+  "has_rich_content": true
+}
