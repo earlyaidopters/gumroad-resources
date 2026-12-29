@@ -15,7 +15,7 @@
       "file": "Claude-iPhone-Widget-Prompt-Kit.pdf",
       "source_revision": "122f22149562eccc84b73a2de44069955d7058199eae0c2660f069ee444c8009",
       "expected_bytes": 8098,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 8098,
       "source_sha256": "930642dc22f69098bd565c3d75c1d6a47c5701af78b44a08310ec283b13e302d",
       "local_sha256": "930642dc22f69098bd565c3d75c1d6a47c5701af78b44a08310ec283b13e302d"
@@ -24,7 +24,7 @@
       "file": "Claude-iPhone-Widget-Prompts.txt",
       "source_revision": "6e34cb7ddb24682c23285dab3ea5fee732bcfdd58c84e5633dd70e3f6f2c6f19",
       "expected_bytes": 5857,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 5857,
       "source_sha256": "68b4040e86dab9ba9ef822ec97eff7e3e4c28c95d6da26bb646d5539ec6f9d3b",
       "local_sha256": "68b4040e86dab9ba9ef822ec97eff7e3e4c28c95d6da26bb646d5539ec6f9d3b"

@@ -15,7 +15,7 @@
       "file": "Google-Flow-Product-Ad-Prompt-Kit.pdf",
       "source_revision": "e80a45f4cc6e70d54729a0dc184da89aa67154dec19089e2f471e25167c756b2",
       "expected_bytes": 9348,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 9348,
       "source_sha256": "97fb1c74db89735d3ef68a22d355de1e4ee3e7b36a286ba8b71399852f1ae19a",
       "local_sha256": "97fb1c74db89735d3ef68a22d355de1e4ee3e7b36a286ba8b71399852f1ae19a"
@@ -24,7 +24,7 @@
       "file": "Google-Flow-Product-Ad-Prompts.txt",
       "source_revision": "9672dca4ea0d037d7181af03249ce612702cf74279af52a9987c0b10868fe50d",
       "expected_bytes": 5509,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 5509,
       "source_sha256": "7ba1fe8a335affd55cd27d1667c7a35178bf872e98e469e8196362ab395030c9",
       "local_sha256": "7ba1fe8a335affd55cd27d1667c7a35178bf872e98e469e8196362ab395030c9"
