@@ -2,7 +2,7 @@
 
 **Get it on Gumroad → https://markkashef.gumroad.com/l/sf-ig-claude-connectors-setup**
 
-`archived` · CAD$0+
+`published` · CAD$0+
 
 ## About
 

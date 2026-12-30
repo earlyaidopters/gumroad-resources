@@ -1,6 +1,21 @@
 {
-  "count": 226,
+  "count": 227,
   "products": [
+    {
+      "slug": "magnitude-local-model-quickstart",
+      "permalink": "sf-ig-magnitude-local-setup",
+      "numeric_id": 0,
+      "name": "Magnitude Local Model Quickstart",
+      "status": "published",
+      "archived": false,
+      "category": "Other",
+      "content_hash": "7d92d18c99f53eca",
+      "files": [
+        "Magnitude-Local-Model-Quickstart.pdf",
+        "Magnitude-Local-Model-Quickstart.md"
+      ],
+      "has_content": true
+    },
     {
       "slug": "google-flow-product-ad-prompt-kit",
       "permalink": "sf-ig-google-flow-product-ads",
@@ -3300,7 +3315,7 @@
       "numeric_id": 0,
       "name": "Claude Connectors Setup Guide",
       "status": "published",
-      "archived": true,
+      "archived": false,
       "category": "Other",
       "content_hash": "94c900529bb8b095",
       "files": [

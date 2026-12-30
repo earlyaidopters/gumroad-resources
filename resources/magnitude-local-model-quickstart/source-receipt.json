@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product_id": "Or8ump3qpCwDl18QqTMhRg==",
+  "fingerprint": "64fbc9f10ec4599bf0e12acce55334da616724a9b02fb83cfe0158265eb520bd",
+  "source_saved_at": "2026-12-30T21:38:13.717868+00:00",
+  "source": "private-original-package",
+  "files": [
+    {
+      "file": "Magnitude-Local-Model-Quickstart.pdf",
+      "source_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48",
+      "mirrored_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48",
+      "status": "downloaded"
+    },
+    {
+      "file": "Magnitude-Local-Model-Quickstart.md",
+      "source_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2",
+      "mirrored_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2",
+      "status": "downloaded"
+    }
+  ]
+}

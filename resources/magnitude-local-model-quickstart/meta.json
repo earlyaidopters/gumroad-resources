@@ -1,0 +1,34 @@
+{
+  "name": "Magnitude Local Model Quickstart",
+  "external_id": "Or8ump3qpCwDl18QqTMhRg==",
+  "permalink": "sf-ig-magnitude-local-setup",
+  "unique_permalink": "sf-ig-magnitude-local-setup",
+  "custom_permalink": "sf-ig-magnitude-local-setup",
+  "url": "https://markkashef.gumroad.com/l/sf-ig-magnitude-local-setup",
+  "status": "published",
+  "archived": false,
+  "kind": "products",
+  "price_formatted": "CAD$0+",
+  "description_md": "Run your first local model on your Mac or Windows PC, then use it inside Claude Code or Codex.\n\n- Pick the right installer and check which hardware Magnitude detected.\n\n- Choose a model that fits, then verify it with a short test.\n\n- Connect your coding agent and confirm it’s using the downloaded model.\n\nFree download. Three-page PDF and copyable setup notes.",
+  "files": [
+    {
+      "file": "Magnitude-Local-Model-Quickstart.pdf",
+      "source_revision": "5735a084d135abed998e98fd9a33141aa8bc7b3449ebde3afd9f9e000cbfb6a6",
+      "expected_bytes": 8708,
+      "status": "downloaded",
+      "bytes": 8708,
+      "source_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48",
+      "local_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48"
+    },
+    {
+      "file": "Magnitude-Local-Model-Quickstart.md",
+      "source_revision": "a48bc6871640ee6e040de6b138bbf4db2c2e6201b8bd6a2afd6a8e06c31c931d",
+      "expected_bytes": 3915,
+      "status": "downloaded",
+      "bytes": 3915,
+      "source_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2",
+      "local_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2"
+    }
+  ],
+  "has_rich_content": true
+}
