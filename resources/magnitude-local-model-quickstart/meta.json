@@ -15,7 +15,7 @@
       "file": "Magnitude-Local-Model-Quickstart.pdf",
       "source_revision": "5735a084d135abed998e98fd9a33141aa8bc7b3449ebde3afd9f9e000cbfb6a6",
       "expected_bytes": 8708,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 8708,
       "source_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48",
       "local_sha256": "e5307b78a164460d2f70f667e61c16c4dfe0191072b8690732cdc82a90e56c48"
@@ -24,7 +24,7 @@
       "file": "Magnitude-Local-Model-Quickstart.md",
       "source_revision": "a48bc6871640ee6e040de6b138bbf4db2c2e6201b8bd6a2afd6a8e06c31c931d",
       "expected_bytes": 3915,
-      "status": "downloaded",
+      "status": "cached",
       "bytes": 3915,
       "source_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2",
       "local_sha256": "bf9f786b1c1d8e75afbaefcbfc7191fad1935db24fbb1b3df2671cc2a100aac2"

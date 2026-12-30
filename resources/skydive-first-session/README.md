@@ -1,5 +1,7 @@
 # Skydive First Session
 
+![cover](https://public-files.gumroad.com/jjwdzjk3xx7u4dt6wmoze4xuj5oi)
+
 **Get it on Gumroad → https://markkashef.gumroad.com/l/sf-ig-skydive-first-session**
 
 `published` · CAD$0+

@@ -1,5 +1,7 @@
 # Freefall | Your first voice command
 
+![cover](https://public-files.gumroad.com/h71b2oy6a9wguiwfatebjcu0iwwg)
+
 **Get it on Gumroad → https://markkashef.gumroad.com/l/sf-ig-freefall-setup**
 
 `published` · CAD$0+
