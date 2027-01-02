@@ -5,7 +5,7 @@ Every free resource from the Early AI-dopters Gumroad, mirrored here and kept in
 **226 published resources**, grouped by topic and newest-first within each. Sync scheduled hourly. See the latest verified check below.
 
 <!-- sync-status:start -->
-[**Last verified sync: January 01, 2027 at 11:08 PM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/53245946247) · 226/226 published resources accounted for; 418 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
+[**Last verified sync: January 02, 2027 at 12:08 AM EST**](https://github.com/earlyaidopters/gumroad-resources/actions/runs/53251992295) · 226/226 published resources accounted for; 418 mirrored attachments verified. Oversized attachments available on Gumroad: 1. [Sync details](sync-status.json).
 
 <!-- sync-status:end -->
 
